@@ -12,9 +12,9 @@
    - [Complete this worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet. **ONLY POST CODE YOU WROTE.**
    - Create a "self" portrait using 2D primitive shapes. Play with symmetry in your portrait. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's an example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
    - Write **a few sentences** about how computation applies to *your* interests, **due 24 hours before the next class**.  Pick one of the following: 
-   1. A subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  
-   1. Describe one project you imagine making this term. Why do you want to make it?  
-   1. Describe a project your love. What do you appreciate about it that others don't always immediately get? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2026-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+      1. A subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  
+      1. Describe one project you imagine making this term. Why do you want to make it?  
+      1. Describe a project your love. What do you appreciate about it that others don't always immediately get? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2026-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
    - Post it in a Google doc - Give everyone with an NYU account access to comment on it.
    - Read your partner's post - Add a comment and ask a follow-up question.
 
