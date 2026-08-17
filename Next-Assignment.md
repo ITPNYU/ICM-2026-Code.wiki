@@ -16,7 +16,7 @@
       1. Describe a project you want to make. Why do you want to make it?  
       1. Describe a project your love. What do you appreciate about it that others don't always immediately get? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2026-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
    - Post it in a Google doc - Give everyone with an NYU account access to comment on it.
-   - Read your partner's post - Add a comment and ask a follow-up question.
+   - Read your partner's post - Add a comment to ask a follow-up question.
 
 * READ AND WATCH:
    - Follow the **TO THE LESSON** Link:
