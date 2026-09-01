@@ -9,7 +9,7 @@
    - Log into [a p5.js web editor account](http://editor.p5js.org) with your github account.
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet. **ONLY POST CODE YOU HAVE QUESTIONS ABOUT**
+   - [Complete this worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet. **ONLY POST CODE YOU WROTE BY HAND AND/OR IF YOU HAVE QUESTIONS ABOUT IT**
    - Create a "self" portrait using 2D primitive shapes. Play with symmetry in your portrait. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's an example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
    - Write no more than 5 sentences about how computation applies to *your* interests, **due 24 hours before the next class**.  Pick one of the following to address (a,b, or c): 
       1. Something you studied, a job, a hobby, or a cause you care about.  
