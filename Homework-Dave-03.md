@@ -3,6 +3,7 @@
    - [p5 Editor](https://editor.p5js.org/) 
    - [p5 Reference](https://p5js.org/reference/)
    - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
+   - [My notion notes](https://colonelpanix.notion.site/ICM-Fall-2026-Week-1-2631fa2e49d9812e881be83c0c6575eb?source=copy_link)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
