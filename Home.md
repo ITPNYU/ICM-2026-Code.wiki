@@ -1,1 +1,33 @@
-Welcome to the ICM-2026-Code wiki!
+# Week 1
+* RESOURCES FROM CLASS:
+   - [p5 Editor](https://editor.p5js.org/) 
+   - [p5 Reference](https://p5js.org/reference/)
+   - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
+
+* SET UP:
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Log into [a p5.js web editor account](http://editor.p5js.org) with your github account.
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1IlZGuLzdnrUZO75BkwIOVlWTEb5Zt9r5/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet. **ONLY POST WORK YOU WANT ME TO LOOK AT**
+   - Create a "self" portrait using 2D primitive shapes. Play with symmetry in your portrait. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's an example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+   - Write no more than 5 sentences about how computation applies to *your* interests, **due 24 hours before the next class**.  Pick one of the following to address (a,b, or c): 
+      1. Something you studied, a job, a hobby, or a cause you care about.  
+      1. Describe a project you want to make. Why do you want to make it?  
+      1. Describe a project your love. What do you appreciate about it that others don't always immediately get? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2026-Code/wiki/Inspiration)). 
+   - In the same post (or a new one), point to one thing in your code that you'd like us to talk about in class. Cite the line number(s). Be prepared to talk about why it's interesting to you.
+
+* READ AND WATCH:
+   - Follow the **TO THE LESSON** Link:
+      - Watch *before* HW: [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
+      - Watch *after* HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
+   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+* ASK
+   - Write at least 1 question to include in your homework post. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+* SUBMIT
+   - [Assignment submission form](https://docs.google.com/forms/d/e/1FAIpQLScGqB0cqCAFKWgXMTIzJGxWQqRigSXid_uzSTo3JzcAmEYDVA/viewform?usp=publish-editor)
+                                                                                                                     
+
+
