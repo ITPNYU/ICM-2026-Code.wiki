@@ -20,7 +20,7 @@
       - Watch *after* HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
-* SUBMIT
-   - [Submit your assignments using this form] (https://docs.google.com/forms/d/e/1FAIpQLScGqB0cqCAFKWgXMTIzJGxWQqRigSXid_uzSTo3JzcAmEYDVA/viewform?usp=dialog). 
+* SUBMIT:
+   - [Submit your assignments using this form](https://docs.google.com/forms/d/e/1FAIpQLScGqB0cqCAFKWgXMTIzJGxWQqRigSXid_uzSTo3JzcAmEYDVA/viewform?usp=dialog). 
 
                                                                                                                      
