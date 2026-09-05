@@ -33,3 +33,4 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Kai Chang -- [Notion Blog Post](https://app.notion.com/p/ICM-Class-Dave-2b381d2cbc2780e48a42c1c683eb7c03?source=copy_link), [Self portrait](https://editor.p5js.org/kc6538/sketches/VL_HNs279) --
