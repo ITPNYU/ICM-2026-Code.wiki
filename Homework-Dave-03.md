@@ -38,7 +38,7 @@
    * Kai Chang -- [Notion Blog Post](https://app.notion.com/p/ICM-Class-Dave-2b381d2cbc2780e48a42c1c683eb7c03?source=copy_link), [Self portrait](https://editor.p5js.org/kc6538/sketches/VL_HNs279) --
    * Kaisheng Cheng -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d3633737af68027b8e3d8d68db5c857?source=copy_link), ["Self portrait"](https://editor.p5js.org/hbfs666/sketches/2-QjDqqvf) -- [Full](https://app.notion.com/p/Intro-to-Comp-Media-3d0633737af6809eb787c166e6deaaed)
    * Pia -- [Week 1 How computation applies to my interests](https://gusty-skateboard-f06.notion.site/Week-1-How-computation-applies-to-my-interests-3d22f384fa4c8069a479e4315a3bab36?source=copy_link), [week1-Matchaaa](https://editor.p5js.org/PiaCha/full/b9JhqiOu9)
-
+   * Alex Zhou -- [Blog1: Geometric Van Gogh](https://app.notion.com/p/Week-1-Blog-3d395f6db7328060a416cb72e2b1a0e9?source=copy_link), [Portrait](https://editor.p5js.org/rootallroot/full/NMg_lRNN-)
 
 
    * Mason Li -- [Week 1 Blog](https://app.notion.com/p/week1-3d3d91e0118a80e8b438d636f2250062?source=copy_link), [self portrait](https://editor.p5js.org/Masonli1203/sketches/OH47SApXY)
