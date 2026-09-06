@@ -35,6 +35,6 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Kai Chang -- [Notion Blog Post](https://app.notion.com/p/ICM-Class-Dave-2b381d2cbc2780e48a42c1c683eb7c03?source=copy_link), [Self portrait](https://editor.p5js.org/kc6538/sketches/VL_HNs279) --
    * Kaisheng Cheng -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d3633737af68027b8e3d8d68db5c857?source=copy_link), ["Self portrait"](https://editor.p5js.org/hbfs666/sketches/2-QjDqqvf) -- [Full](https://app.notion.com/p/Intro-to-Comp-Media-3d0633737af6809eb787c166e6deaaed)
-   * Pia -- 
+   * Pia -- [Week 1 How computation applies to my interests](https://gusty-skateboard-f06.notion.site/Week-1-How-computation-applies-to-my-interests-3d22f384fa4c8069a479e4315a3bab36?source=copy_link), [week1-Matchaaa](https://editor.p5js.org/PiaCha/full/b9JhqiOu9)
 
 
