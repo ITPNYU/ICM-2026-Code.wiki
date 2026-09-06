@@ -39,3 +39,5 @@
    * Pia -- [Week 1 How computation applies to my interests](https://gusty-skateboard-f06.notion.site/Week-1-How-computation-applies-to-my-interests-3d22f384fa4c8069a479e4315a3bab36?source=copy_link), [week1-Matchaaa](https://editor.p5js.org/PiaCha/full/b9JhqiOu9)
 
 
+
+   * Mason Li -- [Week 1 Blog](https://app.notion.com/p/week1-3d3d91e0118a80e8b438d636f2250062?source=copy_link), [self portrait](https://editor.p5js.org/Masonli1203/sketches/OH47SApXY)
