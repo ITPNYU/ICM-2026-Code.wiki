@@ -27,6 +27,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
+   - How can I precisely move or scale all the points of a shape, such as a triangle, at the same time? For example, if I want to move the whole triangle to the right or make it bigger, how can I do that without changing every point manually?
    - Why is background() sometimes placed under function setup() and other times under function draw()?
    - In which case would you use arc() instead of bezier()?
 
