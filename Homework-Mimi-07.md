@@ -32,4 +32,4 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Qinjie Chen -- [Blog Post Week 1]([text](url)), [Portrait]([text](url))
+   * Qinjie Chen -- [Blog Post Week 1]([text](https://aquatic-parcel-29f.notion.site/Intro-to-Comp-Media-5b6b2b9f19b7828d9b4381f918ab9cf3)), [Portrait]([text](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq))
