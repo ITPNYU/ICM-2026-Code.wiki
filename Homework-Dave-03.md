@@ -44,3 +44,4 @@
 
    * Mason Li -- [Week 1 Blog](https://app.notion.com/p/week1-3d3d91e0118a80e8b438d636f2250062?source=copy_link), [self portrait](https://editor.p5js.org/Masonli1203/sketches/OH47SApXY)
    * Yuhang Zhang -- [Week1 Blog](https://wide-baron-587.notion.site/ICM-Class-week-1-David-Stein-3d40d66bb9d08095aeb6fd230b7dee43), [portrait](https://editor.p5js.org/YuhangZhang116/full/yUNEZW7Na)
+   * Jin -- [Week 1 blog: https://docs.google.com/document/d/1NG4PQxR47uAu5AJm2P7CMJTCf9ekhqt-UH8i8M4GERA/edit?tab=t.0]
