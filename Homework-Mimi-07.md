@@ -32,3 +32,4 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Qinjie Chen -- [Blog Post Week 1]([text](url)), [Portrait]([text](url))
