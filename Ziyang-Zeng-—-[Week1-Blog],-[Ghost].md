@@ -1,3 +1,5 @@
+Ziyang Zeng — [Week1 Blog](https://github.com/ITPNYU/ICM-2026-Code/wiki/Ziyang-Zeng-%E2%80%94-%5BWeek1-Blog%5D,-%5BGhost%5D), [Ghost](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
+
 A: My background is in industrial design, but due to the limited resources at my school, our projects tended to lean towards graphic design, branding, and service design; consequently, I had never done any coding exercises before. However, I am very open to trying new things, and ICM represents exactly that kind of new experience for me.
 p5.js feels a bit like TouchDesigner—it’s as if I’m creating my own TouchDesigner components from scratch. That said, the process of watching the introductory videos over and over again was quite a struggle. I’m really looking forward to mastering this technology so I can use it to create something fun.
 
