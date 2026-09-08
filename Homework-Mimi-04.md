@@ -28,6 +28,7 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - Kate -- What's the difference of putting "let x = 50;" inside and outside of draw()?
    - Colin -- What commands can be typed to rotate a shape, or an image?
+   - Doha -- Is there a way to group multiple shapes together so that you can move or resize the entire object at once instead of changing each shape individually?
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -36,3 +37,4 @@
    * Kate -- [ICM Week 1 Blog](https://app.notion.com/p/kateju/ICM-Week-1-Blog-3d53d290f79480b9b122da5715371b00?source=copy_link), [Self portrait](https://editor.p5js.org/kakateju/sketches/GlcQD99Ha)
    * Colin -- [ICM Week 1 Blog](https://app.notion.com/p/Colin-s-ICM-Blog-W1-3d508175b219801a904dcfc155300668?source=copy_link), [Self Portrait](https://editor.p5js.org/ColinTP/full/SVIfEp-mT) (In the Works)
    * Steven -- [ICM Week 1 Blog](https://app.notion.com/p/Steven-s-ICM-Blog-Week-1-3d524063963f803d80a2c3d12d0a0068?source=copy_link), [Self portarit](https://editor.p5js.org/x530312536/sketches/w-dL0Ypym)
+   * Doha -- [[1st] ICM_Week 1_090326](https://picayune-hose-5bb.notion.site/1st-ICM_Week-1_090326-3d52ecda61108081ac79f0f50d21d368?source=copy_link), [Self Portrait](https://editor.p5js.org/doha5021dh/full/PqGgO5cYG)
