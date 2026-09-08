@@ -3,7 +3,7 @@
 # Week 1
 
 * SET UP:
-   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Sign up for a [Github Account](http://github.com). 
    - Log into [a p5.js web editor account](http://editor.p5js.org) with your github account.
 
 * DO:
