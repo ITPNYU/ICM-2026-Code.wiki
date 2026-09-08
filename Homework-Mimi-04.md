@@ -40,3 +40,4 @@
    * Steven -- [ICM Week 1 Blog](https://app.notion.com/p/Steven-s-ICM-Blog-Week-1-3d524063963f803d80a2c3d12d0a0068?source=copy_link), [Self portarit](https://editor.p5js.org/x530312536/sketches/w-dL0Ypym)
    * Doha -- [[1st] ICM_Week 1_090326](https://picayune-hose-5bb.notion.site/1st-ICM_Week-1_090326-3d52ecda61108081ac79f0f50d21d368?source=copy_link), [Self Portrait](https://editor.p5js.org/doha5021dh/full/PqGgO5cYG)
    * Shelby -- [ICM Week 1](https://shelbyarnolddesign.com/blog/icm/week1.php), [ICM: Week 1 Assignment - Self Portrait](https://editor.p5js.org/sa-ITP/full/8RdbR_odj)
+   * Yuyuan-- [ICM Week 1 Blog](https://app.notion.com/p/Week1-38433caa0afd8367ad9e01e67ae49c68?source=copy_link), [Self Portrait](https://editor.p5js.org/yj3612/sketches/KLGj0qxKC)
