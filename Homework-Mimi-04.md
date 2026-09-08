@@ -29,6 +29,7 @@
    - Kate -- What's the difference of putting "let x = 50;" inside and outside of draw()?
    - Colin -- What commands can be typed to rotate a shape, or an image?
    - Doha -- Is there a way to group multiple shapes together so that you can move or resize the entire object at once instead of changing each shape individually?
+   - Shelby -- Why does the "arc" function use radians and not degrees? 
                                                                                                                      
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
