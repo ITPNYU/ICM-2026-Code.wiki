@@ -34,3 +34,4 @@
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Kate -- [ICM Week 1 Blog](https://app.notion.com/p/kateju/ICM-Week-1-Blog-3d53d290f79480b9b122da5715371b00?source=copy_link), [Self portrait](https://editor.p5js.org/kakateju/sketches/GlcQD99Ha)
+   * Colin -- [ICM Week 1 Blog](https://app.notion.com/p/Colin-s-ICM-Blog-W1-3d508175b219801a904dcfc155300668?source=copy_link), [Self Portrait](https://editor.p5js.org/)
