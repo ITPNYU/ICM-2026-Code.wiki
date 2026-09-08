@@ -46,7 +46,7 @@
    * Yuhang Zhang -- [Week1 Blog](https://wide-baron-587.notion.site/ICM-Class-week-1-David-Stein-3d40d66bb9d08095aeb6fd230b7dee43), [portrait](https://editor.p5js.org/YuhangZhang116/full/yUNEZW7Na)
    * Jin -- [[Week 1 Blog](https://docs.google.com/document/d/1NG4PQxR47uAu5AJm2P7CMJTCf9ekhqt-UH8i8M4GERA/edit?tab=t.0)]
    * Liang -- [Week 1 Blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-1-3d0db2bf01c0801683aadca27687b1b2?source=copy_link), [Draw Me Like You're Three](https://editor.p5js.org/Liang_hahaha/sketches/BvT6Bijnq)
-   * Hailey Park -- [Week 1 Blog](https://app.notion.com/p/ICM-2026-Homework-3d4397d761ad80768c78fa3f88c4a747?source=copy_link ), [Self Portrait] (https://editor.p5js.org/hp3062/full/nrEWpMLmm )
+   * Hailey Park -- [Week 1 Blog](https://app.notion.com/p/ICM-2026-Homework-3d4397d761ad80768c78fa3f88c4a747?source=copy_link ), [Self Portrait](https://editor.p5js.org/hp3062/full/nrEWpMLmm )
 
 
 
