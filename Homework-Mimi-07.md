@@ -33,3 +33,4 @@
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Qinjie Chen -- [Blog Post Week 1](https://aquatic-parcel-29f.notion.site/Intro-to-Comp-Media-5b6b2b9f19b7828d9b4381f918ab9cf3), [Portrait](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq)
+   * Isabelle Wang -- [0903 Week 01 Blog](https://app.notion.com/p/0903-Week-01-Blog-3d40884699478081af77d05f8ef262e6?source=copy_link), [Felyne cat portrait](https://editor.p5js.org/lwang62/sketches/QSY_Rd9y0)
