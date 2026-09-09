@@ -32,6 +32,7 @@
    - Shelby -- Why does the "arc" function use radians and not degrees? 
    - Steven -- Why does putting x++; in a different place cause the square to stop moving?
    - Yulan -- Why does the square seem to disappear when I move the if (mouseX > x && mouseX < x + 50) statement before rect(x, 200, 50, 50), but reappear when the mouse reaches it?
+   - Hanna --When making a symmetrical drawing, is there a way to use the center of the canvas as a reference instead of calculating the left and right coordinates separately?
 
                                                                             
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
