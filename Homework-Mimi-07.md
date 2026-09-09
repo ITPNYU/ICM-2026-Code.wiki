@@ -43,3 +43,4 @@
    * Yi Zhou -- [Week 1 Blog](https://held-kilometer-678.notion.site/ICM-Week1-BLOG-3d45d59661858095a192c102d8f37796), [Portrait](https://editor.p5js.org/zy13140119008/sketches/6e7H2G_RW)
    * You WENJING -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d6da9e3a0c58066a123d0a9b0548373?source=copy_link)
    * Sumru Deniz -- [Week 1 Blog](https://app.notion.com/p/1st-week-HW-3d36ea97e8fe80c5b1f5f4b71b750325?source=copy_link) [Self-Portrait](https://editor.p5js.org/sd6424-stack/sketches/gY5OIyNLo)
+   * Shuyu Lin -- Intro to Comp Media: Week 1 (https://app.notion.com/p/Intro-to-Comp-Media-Week-1-3d6c2fddfb2b804cbef0dd1327764622?source=copy_link), Week 1 Self Portrait (https://editor.p5js.org/LinSHU0901/full/o4hqfaHM_)
