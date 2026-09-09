@@ -32,6 +32,7 @@
    - Shelby -- Why does the "arc" function use radians and not degrees? 
    - Steven -- Why does putting x++; in a different place cause the square to stop moving?
    - Yulan -- Why does the square seem to disappear when I move the if (mouseX > x && mouseX < x + 50) statement before rect(x, 200, 50, 50), but reappear when the mouse reaches it?
+
                                                                             
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -44,3 +45,4 @@
    * Shelby -- [ICM Week 1](https://shelbyarnolddesign.com/blog/icm/week1.php), [ICM: Week 1 Assignment - Self Portrait](https://editor.p5js.org/sa-ITP/full/8RdbR_odj)
    * Yuyuan-- [ICM Week 1 Blog](https://app.notion.com/p/Week1-38433caa0afd8367ad9e01e67ae49c68?source=copy_link), [Self Portrait](https://editor.p5js.org/yj3612/full/KLGj0qxKC)
    * Yulan -- [ICM Week1](https://app.notion.com/p/ICM-week1-3d6a9d86cfd8806ca182d12cff25a1c4?source=copy_link), [Self Portrait](https://editor.p5js.org/YulanS/full/vaGlCxr6H)
+   * Hanna -- [ICM Week 1](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-1-3d571b99e407804098e8cfcd971c0bad?source=copy_link), [Self Portrait](https://editor.p5js.org/zw3122/sketches/KBqYZrYk0)
