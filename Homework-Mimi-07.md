@@ -42,3 +42,4 @@
    * Tianxu Li -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d5ed30db346806ba809e9fce16494f5?source=copy_link), [Minion Bruce](https://editor.p5js.org/Bruce04117/sketches/UalHg7COH)
    * Yi Zhou -- [Week 1 Blog](https://held-kilometer-678.notion.site/ICM-Week1-BLOG-3d45d59661858095a192c102d8f37796), [Portrait](https://editor.p5js.org/zy13140119008/sketches/6e7H2G_RW)
    * You WENJING -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d6da9e3a0c58066a123d0a9b0548373?source=copy_link)
+   * Sumru Deniz -- [Week 1 Blog](https://app.notion.com/p/1st-week-HW-3d36ea97e8fe80c5b1f5f4b71b750325?source=copy_link) [Self-Portrait](https://editor.p5js.org/sd6424-stack/sketches/gY5OIyNLo)
