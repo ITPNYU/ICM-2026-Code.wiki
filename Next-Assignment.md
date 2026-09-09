@@ -1,7 +1,7 @@
 # Week 2
 
 * RESOURCES FROM CLASS:
-   * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
+   * [Positive-Negative Brushstroke](https://editor.p5js.org/icm4.0/sketches/L8dbpVgDL)
 
 * TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)
 [Worksheet](https://docs.google.com/document/d/1kdM6Oj3WDzRu40k4JBJ06BHpU0jQgYR9/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) **ONLY POST WORK YOU WANT ME TO LOOK AT**
