@@ -29,7 +29,7 @@
   * Isabelle Wang--I can't understand how to use Bézier curves, even though I've read the reference.
   * Qinjie Chen-- curve() always can't run. Showing'ReferenceError: curve is not defined'.
   * Samuel Goldman - How can you create a large number copies with slight variation? For example, blades of grass, hair, or clouds.
- * Kimberly Wee - Is there a more efficient way to assign attributes to primitives (fill, stroke width etc) in batches? feels like a lot of repetition
+  * Kimberly Wee - Is there a more efficient way to assign attributes to primitives (fill, stroke width etc) in batches? feels like a lot of repetition
 
 
                                                                                                                      
