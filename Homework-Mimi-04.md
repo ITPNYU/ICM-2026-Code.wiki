@@ -2,7 +2,7 @@
 
 * RESOURCES FROM CLASS:
    * [Positive-Negative Brushstroke](https://editor.p5js.org/icm4.0/sketches/L8dbpVgDL)
-   * bezier()[Interactive Example](https://editor.p5js.org/icm4.0/sketches/EOm6SEPkl) | [moving bezier](https://editor.p5js.org/move.mimi/sketches/ry_zasINz)[Reference](https://p5js.org/reference/p5/bezier/) 
+   * bezier() [Interactive Example](https://editor.p5js.org/icm4.0/sketches/EOm6SEPkl) | [moving bezier](https://editor.p5js.org/move.mimi/sketches/ry_zasINz)[Reference](https://p5js.org/reference/p5/bezier/) 
 
 * TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)
 [Worksheet](https://docs.google.com/document/d/1HgjH_aLJQj1cm_s1VXYezN5eC0LeqDU9/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) **ONLY POST WORK YOU WANT ME TO LOOK AT**
