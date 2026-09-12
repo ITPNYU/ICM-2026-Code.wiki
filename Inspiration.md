@@ -60,7 +60,7 @@
 ### Installations
 * [Oasis](http://everyware.kr/portfolio/contents/09_oasis/) by Yunsil Heo, Hyunwoo Bang
 * [Mud Tub](http://tomgerhardt.com/mudtub/), [mud tub video](https://www.youtubeeducation.com/watch?v=4kb0u2jPotU)
-* [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/) (ITP alum)
+* [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/), [scrollables video](https://vimeo.com/11482851) (ITP alum)
 * [Key fleas](http://www.creativeapplications.net/processing/keyfleas-interactive-augmented-projection-by-miles-peyton/), Miles Peyton
 * [Color the Temple](https://www.youtube.com/watch?v=coef0Mk_xCU&feature=youtu.be)
 * [Recalling 1993](http://www.adweek.com/adfreak/droga5s-recalling-1993-project-turns-nyc-pay-phones-geo-located-time-capsules-148159)
