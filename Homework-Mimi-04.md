@@ -31,6 +31,9 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - Kate: when I set width of rect to correlate to sin, why is it not a smooth change, but stepped
+<img width="1450" height="676" alt="image" src="https://github.com/user-attachments/assets/9bcc55ce-288b-43bb-b9a5-4b7d8468b838" />
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
