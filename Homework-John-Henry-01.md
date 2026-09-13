@@ -97,9 +97,9 @@ talking about your work and the code behind it.
   you did and tried to do, and gives the people supporting you the context to
   help. Think of it as a reference guide for your future self.
 - Submit the creative exercises using [our assignment
-  form](https://forms.gle/zhjy1qiPfzH5SvqG6)\*.
+  form](https://forms.gle/w3gvkGhtxdb3g6N66)\*.
 - A big part of learning at ITP is learning from each other. Here is the
-  spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1NWMoXxqP8zw5zHWzdMCaefp8diYqIBZ4tjqIJrRqysU/edit?usp=sharing)\*.
+  spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1vk8YIO0GnkYVhIAmOtOu1IzODF5CAywfib3d_QqJ6HE/edit?usp=sharing)\*.
 
 \*Log in to your NYU account to access the document.
 
