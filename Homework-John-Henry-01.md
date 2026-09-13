@@ -126,17 +126,29 @@ The field of creative technology thrives on community and the open sharing of co
 
 ### Resources
 
-- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/01_intro.md)
-
-- [p5 getting started](https://editor.p5js.org/)
-
+- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/01_intro.md)
 - [p5 Reference](https://p5js.org/reference/)
-
-<!-- - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz) -->
-
+- [Learning to Learn (to
+  program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/)
+  by Paul Curzon
+- Getting started with color
+  - [Digital Color
+  Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on
+  Macs
+  <!-- - [RGB mixer tool](https://editor.p5js.org/enickles/full/uB9PBM-w4) -->
+- Drawing arcs and curves
+  <!-- - [p5 Learn: Arcs and Curves](https://archive.p5js.org/learn/curves.html) -->
+  - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
+  <!-- - Sam Heckle's [Drawing curves in p5 visualization
+    tool](https://editor.p5js.org/samheckle/sketches/VIr36n9gq) -->
+  - Allison Parrish's [`quadraticVertex()`](https://editor.p5js.org/allison.parrish/sketches/HysPl9FT7) and [`bezier()`](https://editor.p5js.org/allison.parrish/sketches/H1QQ3Nt67) demos
+  - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down)
 - [Nun's CLASS NOTES](https://icm-nun-f24.notion.site/Week-1-Notes-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)
 
-- [Digital Color Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on Macs
+### Examples
+
+- HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/e8AtoA_BQ)
 
 ### Assignment due the night before our next class:
 
