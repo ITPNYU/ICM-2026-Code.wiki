@@ -45,8 +45,7 @@ detail.**
 ### How to Succeed in Our Course
 
 - Show up on time
-- participate in class by sharing and discussing your work, asking your peers
-  questions, asking Ellen questions, giving feedback, and helping others when you can
+- participate in class by sharing and discussing your work, and asking questions.
 - and submit homework on time and document your process (see below)
 
 Here’s the [evaluation breakdown](https://github.com/ITPNYU/ICM-2026-Code?tab=readme-ov-file#grading) on our syllabus, but if you are engaged in ways described here, you’ll be on your way!
