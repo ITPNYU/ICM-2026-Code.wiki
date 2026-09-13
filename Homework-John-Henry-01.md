@@ -105,7 +105,7 @@ talking about your work and the code behind it.
 
 #### AI Use
 
-- AI use is evolving, may follow Ellen recommendations: [AI Use from Ellen](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#ai-use)
+- Dont' AI use for your work in this class for first 7 weeks, we are following [AI Use as recommended by Ellen](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#ai-use)
 
 ### Citing Sources
 
