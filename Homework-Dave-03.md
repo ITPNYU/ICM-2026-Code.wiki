@@ -34,7 +34,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Jin Ma -- [blog post](https://docs.google.com/document/d/1yoFUUvfWgRkUkR2i6vqYrsh3jbzgs66zsaP9mze-pdw/edit?tab=t.0)
-   * Kaisheng Cheng -- [blog post],[Catch me if you can](https://editor.p5js.org/hbfs666/sketches/4WbFM6Igx)
+   * Kaisheng Cheng -- [blog post](https://app.notion.com/p/Week-2-Blog-3da633737af68066b071fd7627a5ce2d?source=copy_link), [Catch me if you can](https://editor.p5js.org/hbfs666/sketches/4WbFM6Igx)
 
 
 
