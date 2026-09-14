@@ -31,7 +31,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
-   - Mason Li -- Question: How can I make a shape follow a path that I design, instead of moving randomly or following the mouse? For example, how could I make the star move along a curved path around my portrait?
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
