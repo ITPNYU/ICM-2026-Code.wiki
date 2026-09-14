@@ -197,7 +197,7 @@ The field of creative technology thrives on community and the open sharing of co
     - [self-portrait
     drawing](https://drive.google.com/file/d/1pgOmZB941Nlkcv6Q59pVL5cQvY55stlW/view?usp=sharing)
     | [self-portrait p5
-    sketch](https://drive.google.com/file/d/1bpsC4mdn9QvzALZmA1E4forQJq2Y8EyH/view?usp=sharing)
+    sketch](https://editor.p5js.org/enickles/sketches/BebCG6qZB)
     - [example walkthrough video of another self-portrait](https://drive.google.com/file/d/1bpsC4mdn9QvzALZmA1E4forQJq2Y8EyH/view) (my video is a bit longer to review points from class 🙂)
 - WATCH (AFTER EXERCISES)
   - [Coding Train Videos
