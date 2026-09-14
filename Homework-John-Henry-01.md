@@ -1,4 +1,3 @@
-## Week 1 • Sept 14 • Introduction and Drawing in p5.js
 | Section 01 Info   | ICM Section 01 with JHT |
 | :---------------- | -------- |
 | Meeting Time      | Monday 9:30am - 12:00pm  |
