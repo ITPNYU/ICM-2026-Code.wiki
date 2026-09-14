@@ -21,6 +21,8 @@
 
 ## About Our Section
 
+- [My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+
 - [from Ellen](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#about-our-section)
 
 Please read the [ICM Code Syllabus](https://github.com/ITPNYU/ICM-2026-Code)
