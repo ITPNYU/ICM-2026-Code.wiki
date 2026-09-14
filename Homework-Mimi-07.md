@@ -31,10 +31,10 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-
+   - Isabelle：When we use ‘fill,’ we always specify RGB values, which allows us to fill with a specific color. Is there a way to fill with a gradient in p5js?
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-
+   - Isabelle -- [blog post](https://app.notion.com/p/e0f08846994782ff868e81d27089bb02?v=ac9088469947822db9970841ca2c08d5&p=3d408846994780348671de38d291ad18&pm=s), p5[[zoog](https://editor.p5js.org/lwang62/sketches/ss3oSYQVM)]
 ***
 
 # Week 1
