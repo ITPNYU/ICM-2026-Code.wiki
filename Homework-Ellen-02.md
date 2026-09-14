@@ -157,3 +157,52 @@ The field of creative technology thrives on community and the open sharing of co
 - p5 functions
 - Syllabus + schedule
 - Assignment
+
+### Resources
+
+- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/01_intro.md)
+- [Digital Color
+  Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on
+  Macs
+- [RGB mixer tool](https://editor.p5js.org/enickles/full/uB9PBM-w4)
+
+### Examples
+
+- HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/p7sHeRCKU)
+
+### Assignment due the night before our next class
+
+- DO (if you haven't already)
+  - Complete a *very quick* [pre-class
+    survey](https://forms.gle/ZpprVwkSijmtU3Pn9) (NYU login required) to tell me
+    a little bit about yourself.
+  - Create a [p5 web editor](https://editor.p5js.org/) account.
+  - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
+- WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
+- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1hsGI9o76aiokb49xXzVUOOKsX_JjV_qg0A6FA1Ewz8A/edit?tab=t.0)
+- CREATE • SELF-PORTRAIT
+  - Draw a simple “self-portrait” with a pen/pencil on paper.
+  - Then, try your best to recreate it in code using p5.
+  - Think about what a self-portrait means to you. Is it a depiction of what you
+    look like? A bridge between your private and public regard? Or a collection
+    of your lived experiences?
+  - Consult the [p5 Reference](https://p5js.org/reference/).
+  - Add comments to your code to describe the different parts.
+  - Reflect a little on the process: How did it feel to translate an idea into
+    code? What’s the difference between sketching something with pen and paper,
+    and drawing with code?
+  - Submit your documentation on [our assignment form](https://forms.gle/zhjy1qiPfzH5SvqG6).
+  - Here are Ellen's examples:
+    - [self-portrait
+    drawing](https://drive.google.com/file/d/1pgOmZB941Nlkcv6Q59pVL5cQvY55stlW/view?usp=sharing)
+    | [self-portrait p5
+    sketch](https://editor.p5js.org/enickles/sketches/BebCG6qZB)
+    - [example walkthrough video of another self-portrait](https://drive.google.com/drive/u/1/folders/1F8nA41S111Tj6oG9LpzsZHP8Yf1E97sD) (my video is a bit longer to review points from class 🙂)
+- WATCH (AFTER EXERCISES)
+  - [Coding Train Videos
+    2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about variables, `random()`, and `map()` ~1hr
+  - Optional:
+    [Variable](https://www.pattvira.com/intro-to-creative-coding/variable) by
+    Patt Vira ~9min
