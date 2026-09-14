@@ -31,12 +31,15 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
+   - Mason Li -- Question: How can I make a shape follow a path that I design, instead of moving randomly or following the mouse? For example, how could I make the star move along a curved path around my portrait?
+
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Jin Ma -- [blog post](https://docs.google.com/document/d/1yoFUUvfWgRkUkR2i6vqYrsh3jbzgs66zsaP9mze-pdw/edit?tab=t.0)
    * Kaisheng Cheng -- [blog post](https://app.notion.com/p/Week-2-Blog-3da633737af68066b071fd7627a5ce2d?source=copy_link), [Catch me if you can](https://editor.p5js.org/hbfs666/sketches/4WbFM6Igx)
    * Pia -- [Blog](https://app.notion.com/p/Week-2-Relationship-between-objects-3d72f384fa4c8067874de8d829e834fc?source=copy_link), [3circles](https://editor.p5js.org/PiaCha/full/bNyM2bB5u)
 
+   * Mason Li -- [Week 2 Blog](https://app.notion.com/p/Week2-3d6d91e0118a802ba189c1ab5f14d500), [Self-Portrait in Motion](https://editor.p5js.org/Masonli1203/sketches/ZQ6gSPz6R)
 
 
 
