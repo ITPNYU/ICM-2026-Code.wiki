@@ -51,49 +51,8 @@ Here’s the [evaluation breakdown](https://github.com/ITPNYU/ICM-2026-Code?tab=
 ### Weekly Assignment Guidelines
 
 All assignments will be posted on this page, and all are required. Unless
-otherwise stated, assignments are **due the night before class** so that I have
-a chance to review your questions before we meet. All assignments are expected
-to be submitted by the stated deadline. If you anticipate any challenges meeting
-the deadline, please reach out to me so that we can consider your options
-together.
+otherwise stated, assignments are **due the night before class**.
 
-Submitted assignments will be marked as complete (full credit), partially
-complete (half credit), or incomplete (no credit) in accordance with the [Assignment Policy](https://github.com/ITPNYU/ICM-2026-Code/blob/master/README.md#assignments).
-
-**Video Tutorials**
-
-Before class, watch the assigned tutorials about fundamental coding concepts and
-creative programming techniques to practice together when we meet in class.
-
-**Worksheets**
-
-There are worksheets\* to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents.
-
-**Creative Exercise and Video Walkthrough**
-
-Each week there's an open-ended exercise to apply the concepts we practice in
-class. You'll record a short video walkthrough of your sketch to practice
-talking about your work and the code behind it.
-
-- Record a ~3-5 minute screen recording where you share your sketch and answer the following:
-  1. **What did you do?**
-  2. **How is your program structured?** What is the story of your code? Walk
-     through the parts and how they relate to one another, using the
-     vocabulary we've been building in class (functions, variables,
-     conditionals, loops, arrays, etc.) Name what you used and why.
-  3. **What didn’t work, and what steps did you take to try to solve the issue?**
-- A couple easy ways to record:
-  [QuickTime](https://support.apple.com/guide/quicktime-player/record-your-screen-qtp97b08e666/mac)
-  for screen recording on Mac (or the equivalent for Windows) or even your
-  phone pointed at your screen is fine as long as the code is clearly readable.
-  Keep it casual: no script and no editing needed, and you don't have to be on
-  camera. If recording is a barrier for any reason, reach out and we'll
-  find an alternative.
-- If you are struggling with the exercise, put your energy into talking through
-  what didn't work and how you tried to solve it. It is totally okay to vent
-  your frustrations. Narrating where you got stuck can help you synthesize what
-  you did and tried to do, and gives the people supporting you the context to
-  help. Think of it as a reference guide for your future self.
 - Submit the creative exercises using [our assignment
   form](https://forms.gle/w3gvkGhtxdb3g6N66)\*.
 - A big part of learning at ITP is learning from each other. Here is the
