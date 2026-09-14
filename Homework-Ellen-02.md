@@ -169,7 +169,7 @@ The field of creative technology thrives on community and the open sharing of co
 ### Examples
 
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
-- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/p7sHeRCKU)
+- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/YuJ1i8QMW)
 
 ### Assignment due the night before our next class
 
