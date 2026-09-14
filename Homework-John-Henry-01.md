@@ -3,7 +3,7 @@
 | Meeting Time      | Monday 9:30am - 12:00pm  |
 | Location          | Room 412 |
 | Contact           | jht9629@nyu.edu   |
-| Student Hours     | Tuesday & Wednesday [Sign up here](https://calendar.app.google/5nCCZmxPQipKhbPP8) |
+| My Office Hours     | Tuesday & Wednesday [Sign up here](https://calendar.app.google/5nCCZmxPQipKhbPP8) |
 | Extra Support     | ICM Help Sessions ???? <br>[Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions) |
 | Our Section       | [Submit assignments here](https://forms.gle/w3gvkGhtxdb3g6N66)<br>[See everyone's responses](https://docs.google.com/spreadsheets/d/1vk8YIO0GnkYVhIAmOtOu1IzODF5CAywfib3d_QqJ6HE/edit?resourcekey=&gid=1504175443#gid=1504175443)<br> [Course syllabus](https://github.com/ITPNYU/ICM-2026-Code)   |
 | General Resources | p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/) |
@@ -107,12 +107,10 @@ The field of creative technology thrives on community and the open sharing of co
 ### Assignment due the night before our next class:
 
 - DO
-  - Create a [p5 web editor](https://editor.p5js.org/) account.
-
+  - Create a [p5 web editor](https://editor.p5js.org/) account
   - Have a place online to document your creative assignments.
     This could be a website/blog, Notion page, or even a Google document.
     If you’re not sure what to use, please reach out to me for help.
-
 - WATCH (BEFORE EXERCISES):
   - [Coding Train videos 1.1 intro](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)
   - [Coding Train videos 1.2 web-editor](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/2-web-editor)
@@ -121,18 +119,13 @@ The field of creative technology thrives on community and the open sharing of co
   - [Coding Train videos 1.5 errors](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/5-errors)
   - [Coding Train videos 1.6 comments](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/6-comments)
     - time: ~1hr 20min
-
 - (OPTIONAL) if you prefer to READ:
   - [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon
-
   - [First steps - by Allison Parrish](http://creative-coding.decontextualize.com/first-steps/)
-
   - Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material.
     Log into the NYU network
     [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
-
 - PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1Y_4r3aZc5UnEXFwwbLX_kv5VcGsS-EPM/edit#heading=h.gjdgxs)
-
 - CREATE • SELF-PORTRAIT
   - Draw a simple “self-portrait” with a pen/pencil on paper.
   - Then, try your best to recreate it in code using p5.
@@ -144,9 +137,7 @@ The field of creative technology thrives on community and the open sharing of co
   - Reflect a little on the process: How did it feel to translate an idea into
     code? What’s the difference between sketching something with pen and paper,
     and drawing with code?
-
   - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
-
 - WATCH (and code along!) (AFTER EXERCISES):
   - [Coding Train Videos 2.1 mouseX-mouseY](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)
   - [Coding Train Videos 2.2 define-variables](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/2-define-variables)
@@ -156,11 +147,9 @@ The field of creative technology thrives on community and the open sharing of co
     - time: ~1hr
   - (Optional)
     [Coding Train Videos 2.6 createGraphics](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/6-createGraphics)
-
 - (Optional) WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375)
   - UNRULY APPROACHES TO EMPOWERMENT, PLAY, AND PROGRAMMING
   - genesis of Scratch programming environment and mention of my Lingo programming language.
-
   - time: ~40min
 
 2026-09-14 08:40:09
