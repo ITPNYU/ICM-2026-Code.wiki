@@ -146,7 +146,7 @@ The field of creative technology thrives on community and the open sharing of co
   - [Coding Train Videos 2.3 incrementation](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/3-incrementation)
   - [Coding Train Videos 2.4 random](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/4-random)
   - [Coding Train Videos 2.5 map](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/5-map)
-    - time: ~1hr
+    - time: ~1hr Watch with active attention. Take notes. Dont multitask.
   - (Optional)
     [Coding Train Videos 2.6 createGraphics](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/6-createGraphics)
 - (Optional) WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375)
