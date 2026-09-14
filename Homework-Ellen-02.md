@@ -178,7 +178,6 @@ The field of creative technology thrives on community and the open sharing of co
     survey](https://forms.gle/ZpprVwkSijmtU3Pn9) (NYU login required) to tell me
     a little bit about yourself.
   - Create a [p5 web editor](https://editor.p5js.org/) account.
-  - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
 - WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
 - PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1hsGI9o76aiokb49xXzVUOOKsX_JjV_qg0A6FA1Ewz8A/edit?tab=t.0)
 - CREATE • SELF-PORTRAIT
