@@ -6,6 +6,7 @@
 
 * TEST YOURSELF: (Only use what we've learned so far: calling p5 functions and variables.)
 [Worksheet](https://docs.google.com/document/d/1dR60mJyE147xNUFCsuO4p2mHxkyNUUg2/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) **ONLY POST WORK YOU WANT ME TO LOOK AT**
+- [Isabelle's worksheet](https://docs.google.com/document/d/1KWR6ucWz68TaTDzPOyLvUVHqLSjUmkbsDM1PG6R38aA/edit?tab=t.0)
 
 * DO: 
    * Consider the following cliches / pearls of wisdom: [No man is an island.](https://web.cs.dal.ca/~johnston/poetry/island.html) [There is no such thing as a new idea.](https://www.goodreads.com/quotes/843880-there-is-no-such-thing-as-a-new-idea-it) [Everything is related to everything else.](https://gisgeography.com/tobler-first-law-of-geography/) [It’s all relative.](https://www.amnh.org/exhibitions/einstein/time/its-all-relative) The world is defined through relationships and those relationships shape our perspectives. Use variables to build in some relationships between two or more elements in your sketch and think about how the perception of what’s happening is different depending on which element's perspective you take on. Think about:
