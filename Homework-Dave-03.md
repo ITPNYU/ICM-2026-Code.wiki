@@ -41,6 +41,7 @@
 
    * Mason Li -- [Week 2 Blog](https://app.notion.com/p/Week2-3d6d91e0118a802ba189c1ab5f14d500), [Self-Portrait in Motion](https://editor.p5js.org/Masonli1203/sketches/ZQ6gSPz6R)
  * Liang L -- [Week2 blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-3dbdb2bf01c08006be60eeb0bd022612?source=copy_link), [You look happy...or not?](https://editor.p5js.org/Liang_hahaha/sketches/d6Y4mWZAG)
+   * Yuhang Zhang --  [Week 2 Blog](https://app.notion.com/p/ICM-Week-2-Notes-and-Homework-3d60d66bb9d080769591d94de0e7a1c6?source=copy_link),[big ⚪](https://editor.p5js.org/YuhangZhang116/full/YGa5ieqJf)
 
 
 
