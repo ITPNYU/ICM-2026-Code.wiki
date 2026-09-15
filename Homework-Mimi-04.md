@@ -40,7 +40,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Shelby Arnold -- [blog post](https://www.shelbyarnolddesign.com/blog/icm/ICM_week2.php), [sketch](https://editor.p5js.org/sa-ITP/sketches/_CsYy-HCT)
-
+   * Colin T-P --[ColinTP Blog Week 2](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668)
 
 ***
 
