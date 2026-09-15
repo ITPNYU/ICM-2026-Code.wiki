@@ -40,6 +40,7 @@
    * Pia -- [Blog](https://app.notion.com/p/Week-2-Relationship-between-objects-3d72f384fa4c8067874de8d829e834fc?source=copy_link), [3circles](https://editor.p5js.org/PiaCha/full/bNyM2bB5u)
 
    * Mason Li -- [Week 2 Blog](https://app.notion.com/p/Week2-3d6d91e0118a802ba189c1ab5f14d500), [Self-Portrait in Motion](https://editor.p5js.org/Masonli1203/sketches/ZQ6gSPz6R)
+ * Liang L -- [Week2 blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-3dbdb2bf01c08006be60eeb0bd022612?source=copy_link), [You look happy...or not?](https://editor.p5js.org/Liang_hahaha/sketches/d6Y4mWZAG)
 
 
 
