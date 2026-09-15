@@ -36,6 +36,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    - Isabelle -- [blog post](https://app.notion.com/p/e0f08846994782ff868e81d27089bb02?v=ac9088469947822db9970841ca2c08d5&p=3d408846994780348671de38d291ad18&pm=s), p5[[zoog](https://editor.p5js.org/lwang62/sketches/ss3oSYQVM)]
+   - Sumru Deniz [blog](https://app.notion.com/p/2ndWeek-HW-3db6ea97e8fe80718ba8dd5a97e0b343?source=copy_link), [self-portrait trial1](https://editor.p5js.org/sd6424-stack/sketches/BPpJkwG42) [self portrait trial2](https://editor.p5js.org/sd6424-stack/sketches/hNOl0RE0G) [self portrait trial3](https://editor.p5js.org/sd6424-stack/sketches/XPtpgS1IB)
 ***
 
 # Week 1
