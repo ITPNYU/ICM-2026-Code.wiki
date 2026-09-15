@@ -88,3 +88,4 @@
    * Kimberly Wee -- [Reverse Designing, computing data](https://wp.nyu.edu/tischschoolofthearts-lcimberly/2026/09/10/reverse-designing/),[Self Portrait](https://editor.p5js.org/yupokok/full/KWHARzxLd)
    * Shuyu Lin -- Intro to Comp Media: Week 1 (https://app.notion.com/p/Intro-to-Comp-Media-Week-1-3d6c2fddfb2b804cbef0dd1327764622?source=copy_link), Week 1 Self Portrait (https://editor.p5js.org/LinSHU0901/full/o4hqfaHM_)
    * Jiani Wu -- [Week1 Blog](https://app.notion.com/p/Week1-3db966f7ab2e8057939fc14e589a848d?source=copy_link), [Week 1 Self Portrait](https://editor.p5js.org/jw10271/sketches/3dG8luj1i)
+* Siyin Yan-- https://editor.p5js.org/ade-triphosphate/sketches/XpjSfnqL5 
