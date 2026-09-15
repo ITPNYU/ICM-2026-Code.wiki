@@ -35,7 +35,7 @@
 <img width="1450" height="676" alt="image" src="https://github.com/user-attachments/assets/9bcc55ce-288b-43bb-b9a5-4b7d8468b838" />
    - Shelby: Is there a "dist();" for angles? OR can "dist" work with angles? (I have a feeling I still have a fundamental misunderstanding about PI and ellipses, lol.) Basically, I'm wondering if there's a simple way to calculate the locations of the intersections of the two ellipses here: [https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE](https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE)
    
-   - Colin: How do the the 5th or 8th arguments that a rect() function can have work? Furthermore, the triangle() function mooves weirdly compared to ellipse() and even more so than rect(), why is that?
+   * Colin: What's the purpose for having the 5th or 8th arguments in a rect() function? Furthermore, the triangle() function moves weirdly compared to ellipse() and even more so than rect(), why is that?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
