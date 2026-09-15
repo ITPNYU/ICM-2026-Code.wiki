@@ -33,7 +33,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Kate: when I set width of rect to correlate to sin, why is it not a smooth change, but stepped
 <img width="1450" height="676" alt="image" src="https://github.com/user-attachments/assets/9bcc55ce-288b-43bb-b9a5-4b7d8468b838" />
-   - Shelby: Is there a "dist();" for angles? Or can dist work with angles? I'm wondering if there's a simple way to calculate the locations of the intersections of the two ellipses here: [https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE](https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE)
+   - Shelby: Is there a "dist();" for angles? OR can "dist" work with angles? I'm wondering if there's a simple way to calculate the locations of the intersections of the two ellipses here: [https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE](https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE)
 
 
 #### Homework Links
