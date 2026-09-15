@@ -1,4 +1,5 @@
 - All in-class notes are [here](https://docs.google.com/document/d/10D0VTNbmZrBQ71ymiH7Oz0us4tnvKmF8GuONDTJFFoQ/edit?tab=t.0)
+- [Submit your assignments using this form](https://docs.google.com/forms/d/e/1FAIpQLScGqB0cqCAFKWgXMTIzJGxWQqRigSXid_uzSTo3JzcAmEYDVA/viewform?usp=dialog). 
 
 # Week 1 (Sept 8)
 
