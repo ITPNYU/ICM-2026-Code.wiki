@@ -42,7 +42,7 @@
    * Shelby Arnold -- [blog post](https://www.shelbyarnolddesign.com/blog/icm/ICM_week2.php), [sketch](https://editor.p5js.org/sa-ITP/sketches/_CsYy-HCT)
    * Colin T-P -- [ColinTP Blog Week 2](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668)
    * Yuyuan Jia --[ICM Week1 Blog](https://app.notion.com/p/Week2-3d733caa0afd80f7a51bdff9518adf5f?source=copy_link), [self portrait2.0](https://editor.p5js.org/yj3612/sketches/ITa2O9bzi)
-   * Kate -- Blog, [Relatively Mondrian] (https://editor.p5js.org/kakateju/sketches/FLyMoEesP)
+   * Kate -- Blog, [Relatively Mondrian](https://editor.p5js.org/kakateju/sketches/FLyMoEesP)
 
 ***
 
