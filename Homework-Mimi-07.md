@@ -43,6 +43,7 @@
    - Leyto [blog week2](https://app.notion.com/p/ICM-week2-Blog-3dcf18411fac80918482dfda7abca4ca?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
    - Zoe Zhou [blog](https://held-kilometer-678.notion.site/WEEK-2-BLOG-3e05d596618583d6b1928119d6346856), [portrait](https://editor.p5js.org/zy13140119008/sketches/ekCGidDUA)
    - Bruce [Week 2 Blog](https://app.notion.com/p/Week-2-Blog-3dded30db346804da4f3e5a3dd5d62c0?source=copy_link), [Portrait](https://editor.p5js.org/Bruce04117/sketches/c2a-0WPpJ)
+   - Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz),[Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
 
 # Week 1
 * RESOURCES FROM CLASS:
@@ -94,6 +95,6 @@
    * Kimberly Wee -- [Reverse Designing, computing data](https://wp.nyu.edu/tischschoolofthearts-lcimberly/2026/09/10/reverse-designing/),[Self Portrait](https://editor.p5js.org/yupokok/full/KWHARzxLd)
    * Shuyu Lin -- Intro to Comp Media: Week 1 (https://app.notion.com/p/Intro-to-Comp-Media-Week-1-3d6c2fddfb2b804cbef0dd1327764622?source=copy_link), Week 1 Self Portrait (https://editor.p5js.org/LinSHU0901/full/o4hqfaHM_)
    * Jiani Wu -- [Week1 Blog](https://app.notion.com/p/Week1-3db966f7ab2e8057939fc14e589a848d?source=copy_link), [Week 1 Self Portrait](https://editor.p5js.org/jw10271/sketches/3dG8luj1i)
-   * Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz),[Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
+
 
  
