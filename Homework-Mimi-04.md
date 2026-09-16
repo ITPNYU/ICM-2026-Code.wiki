@@ -48,8 +48,9 @@
    * Kate -- [Blog](https://app.notion.com/p/kateju/ICM-Week-2-Variables-3dd3d290f7948003ad98d3411999f52d?source=copy_link), [Relatively Mondrian](https://editor.p5js.org/kakateju/sketches/FLyMoEesP)
 * Doha -- [Doha's Blog W2](https://app.notion.com/p/1st-ICM_Week-2_090926-3dd2ecda611080e7b90cd8128800471c?source=copy_link), [Self Portrait 2](https://editor.p5js.org/doha5021dh/sketches/R2J5_sR-z)
  * Hanna -- [Hanna's ICM Blog — Week 2](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-2-3dd71b99e407804aa488e525be223721?source=copy_link), [[Week 2 - Self Portrait](https://editor.p5js.org/zw3122/sketches/f3J6wiUrv)]
+* Yulan -- [Blog][https://app.notion.com/p/ICM-week2-3dda9d86cfd880e3b1b0da2f376399c6?source=copy_link), [self portrait][https://editor.p5js.org/YulanS/sketches/ktPbLvxfe)
 ***
- * Yulan -- [Blog][https://app.notion.com/p/ICM-week2-3dda9d86cfd880e3b1b0da2f376399c6?source=copy_link), [self portrait][https://editor.p5js.org/YulanS/sketches/ktPbLvxfe)
+ 
 
 # Week 1
 * RESOURCES FROM CLASS:
