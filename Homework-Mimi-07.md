@@ -33,7 +33,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Isabelle：When we use ‘fill,’ we always specify RGB values, which allows us to fill with a specific color. Is there a way to fill with a gradient in p5js?
-   - Siyin: How do I create a line rotating according to the direction of the mouse while not changing the length of that object? 
+  
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
