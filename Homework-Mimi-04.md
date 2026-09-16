@@ -31,7 +31,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-   - Kate: when I set width of rect to correlate to sin, why is it not a smooth change, but stepped
+   - Kate: when I set width of rect to correlate to sin, why is it not a smooth change, but stepped (I figured out)
 <img width="1450" height="676" alt="image" src="https://github.com/user-attachments/assets/9bcc55ce-288b-43bb-b9a5-4b7d8468b838" />
    - Shelby: Is there a "dist();" for angles? OR can "dist" work with angles? (I have a feeling I still have a fundamental misunderstanding about PI and ellipses, lol.) Basically, I'm wondering if there's a simple way to calculate the locations of the intersections of the two ellipses here: [https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE](https://editor.p5js.org/sa-ITP/sketches/urIh2_VfE)
    
@@ -42,6 +42,7 @@
    * Shelby Arnold -- [blog post](https://www.shelbyarnolddesign.com/blog/icm/ICM_week2.php), [sketch](https://editor.p5js.org/sa-ITP/sketches/_CsYy-HCT)
    * Colin T-P -- [ColinTP Blog Week 2](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668)
    * Yuyuan Jia --[ICM Week1 Blog](https://app.notion.com/p/Week2-3d733caa0afd80f7a51bdff9518adf5f?source=copy_link), [self portrait2.0](https://editor.p5js.org/yj3612/sketches/ITa2O9bzi)
+   * Kate -- Blog, [Relatively Mondrian] (https://editor.p5js.org/kakateju/sketches/FLyMoEesP)
 
 ***
 
