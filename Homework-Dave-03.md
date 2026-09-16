@@ -45,7 +45,7 @@
 * Alex -- [Week 2 blog](https://app.notion.com/p/Week-2-Blog-3d695f6db73280868e47ce5e18d21069?source=copy_link), [My world keeps raining](https://editor.p5js.org/rootallroot/full/6kcX-lE1S)
 * Hailey -- [Week 2 bolg](https://app.notion.com/p/Week-2-3dc397d761ad8061b0a0d0d58bf9649e), [Love](https://editor.p5js.org/hp3062/sketches/GiyR7Phff) , [Love-speed ver.](https://editor.p5js.org/hp3062/sketches/wIHphIITB)
 * Kai --[Week Two blog](https://app.notion.com/p/0909-Week-02-3d281d2cbc2780c7940fcfc3fe935f8e?source=copy_link), [sketch](https://editor.p5js.org/kc6538/sketches/IBhugxJH3)
-* Zihuan --[Week Two blog]（https://app.notion.com/p/Brooklyn-s-Blog-3dc65c570df6809baf52e85e0ac83545?source=copy_link）
+* Zihuan --[Week Two blog](https://app.notion.com/p/Brooklyn-s-Blog-3dc65c570df6809baf52e85e0ac83545?source=copy_link）
 
 ***
 
