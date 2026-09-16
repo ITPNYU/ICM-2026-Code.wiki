@@ -26,6 +26,9 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+
+***
+
 # Week 2
 
 * RESOURCES FROM CLASS:
