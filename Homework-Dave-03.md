@@ -43,7 +43,7 @@
  * Liang L -- [Week2 blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-3dbdb2bf01c08006be60eeb0bd022612?source=copy_link), [You look happy...or not?](https://editor.p5js.org/Liang_hahaha/sketches/d6Y4mWZAG)
 * Yuhang Zhang --  [Week 2 Blog](https://app.notion.com/p/ICM-Week-2-Notes-and-Homework-3d60d66bb9d080769591d94de0e7a1c6?source=copy_link),[big ⚪](https://editor.p5js.org/YuhangZhang116/full/YGa5ieqJf)
 * Alex -- [Week 2 blog](https://app.notion.com/p/Week-2-Blog-3d695f6db73280868e47ce5e18d21069?source=copy_link), [My world keeps raining](https://editor.p5js.org/rootallroot/full/6kcX-lE1S)
-* Hailey -- [Week 2 bolg](https://app.notion.com/p/Week-2-3dc397d761ad8061b0a0d0d58bf9649e), [Love](https://editor.p5js.org/hp3062/sketches/GiyR7Phff)
+* Hailey -- [Week 2 bolg](https://app.notion.com/p/Week-2-3dc397d761ad8061b0a0d0d58bf9649e), [Love](https://editor.p5js.org/hp3062/sketches/GiyR7Phff) , [Love-speed ver.](https://editor.p5js.org/hp3062/sketches/wIHphIITB)
 * Kai --[Week Two blog](https://app.notion.com/p/0909-Week-02-3d281d2cbc2780c7940fcfc3fe935f8e?source=copy_link), [sketch](https://editor.p5js.org/kc6538/sketches/IBhugxJH3)
 
 ***
