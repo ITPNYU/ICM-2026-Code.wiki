@@ -77,7 +77,7 @@
 * Hailey -- [Week 2 bolg](https://app.notion.com/p/Week-2-3dc397d761ad8061b0a0d0d58bf9649e), [Love](https://editor.p5js.org/hp3062/sketches/GiyR7Phff) , [Love-speed ver.](https://editor.p5js.org/hp3062/sketches/wIHphIITB)
 * Kai --[Week Two blog](https://app.notion.com/p/0909-Week-02-3d281d2cbc2780c7940fcfc3fe935f8e?source=copy_link), [sketch](https://editor.p5js.org/kc6538/sketches/IBhugxJH3)
 * Zihuan -- [Week 2 bolg](https://app.notion.com/p/Brooklyn-s-Blog-3dc65c570df6809baf52e85e0ac83545?source=copy_link), [Moon]
-
+* Shelia -- [Week 2 blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [quirky cat](https://editor.p5js.org/Shelia/sketches/rWjDgWudM)
 ***
 
 # Week 1
