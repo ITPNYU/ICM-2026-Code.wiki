@@ -39,6 +39,7 @@
 
    *Doha — In the tutorial videos, I noticed that sometimes `let` is used to declare a variable, while other times `var` is used. Is there an important difference between them? The videos seemed to suggest that they work slightly differently, but I am still not sure exactly how they are different or when I should use each one.
    * Hanna — Why does my transparent light look different when background() is in draw() instead of setup()?
+   * Yulan - When a circle moves diagonally by changing both its x and y positions, why does it appear to move faster than a circle moving only horizontally or vertically? How can I make all the circles move at the same actual speed?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
