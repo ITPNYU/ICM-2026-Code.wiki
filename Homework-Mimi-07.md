@@ -33,6 +33,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Isabelle：When we use ‘fill,’ we always specify RGB values, which allows us to fill with a specific color. Is there a way to fill with a gradient in p5js?
+   - Samuel Goldman: How can you think about moving an object around the outline of an arc.
   
 
 #### Homework Links
