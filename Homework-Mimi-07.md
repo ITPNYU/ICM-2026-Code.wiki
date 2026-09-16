@@ -43,7 +43,7 @@
    - Leyto [blog week2](https://app.notion.com/p/ICM-week2-Blog-3dcf18411fac80918482dfda7abca4ca?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
    - Zoe Zhou [blog](https://held-kilometer-678.notion.site/WEEK-2-BLOG-3e05d596618583d6b1928119d6346856), [portrait](https://editor.p5js.org/zy13140119008/sketches/ekCGidDUA)
    - Bruce [Week 2 Blog](https://app.notion.com/p/Week-2-Blog-3dded30db346804da4f3e5a3dd5d62c0?source=copy_link), [Portrait](https://editor.p5js.org/Bruce04117/sketches/c2a-0WPpJ)
-   - Siyin [Animation 1](https://editor.p5js.org/ade-triphosphate/sketches/P48GadpRe)[blog(not fully done)](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?usp=sharing)
+   - Siyin [Animation 1](https://editor.p5js.org/ade-triphosphate/sketches/P48GadpRe), [blog(not fully done)](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?usp=sharing)
 
 # Week 1
 * RESOURCES FROM CLASS:
