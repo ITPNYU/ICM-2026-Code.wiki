@@ -53,6 +53,8 @@
  * Yulan -- [Blog](https://app.notion.com/p/ICM-week2-3dda9d86cfd880e3b1b0da2f376399c6?source=copy_link), [self portrait](https://editor.p5js.org/YulanS/sketches/ktPbLvxfe)
 * Shengzhe Xu -- [Blog](https://app.notion.com/p/Steven-s-ICM-Blog-Week-2-3ddabbb9195a800ea2fffc9f6d336153?source=copy_link)
 ***
+   - Siyin [Animation 1](https://editor.p5js.org/ade-triphosphate/sketches/P48GadpRe), [blog(not fully done)](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?usp=sharing)
+
  
 
 # Week 1
@@ -104,4 +106,4 @@
    * Yuyuan-- [ICM Week 1 Blog](https://app.notion.com/p/Week1-38433caa0afd8367ad9e01e67ae49c68?source=copy_link), [Self Portrait](https://editor.p5js.org/yj3612/full/KLGj0qxKC)
    * Yulan -- [ICM Week1](https://app.notion.com/p/ICM-week1-3d6a9d86cfd8806ca182d12cff25a1c4?source=copy_link), [Self Portrait](https://editor.p5js.org/YulanS/full/vaGlCxr6H)
    * Hanna -- [ICM Week 1](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-1-3d571b99e407804098e8cfcd971c0bad?source=copy_link), [Self Portrait](https://editor.p5js.org/zw3122/sketches/KBqYZrYk0)
-   
+  * Siyin Yan-- https://editor.p5js.org/ade-triphosphate/sketches/XpjSfnqL5 
