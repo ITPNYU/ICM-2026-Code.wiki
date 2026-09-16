@@ -45,6 +45,7 @@
    * Colin T-P -- [ColinTP Blog Week 2](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668)
    * Yuyuan Jia --[ICM Week1 Blog](https://app.notion.com/p/Week2-3d733caa0afd80f7a51bdff9518adf5f?source=copy_link), [self portrait2.0](https://editor.p5js.org/yj3612/sketches/ITa2O9bzi)
    * Kate -- [Blog](https://app.notion.com/p/kateju/ICM-Week-2-Variables-3dd3d290f7948003ad98d3411999f52d?source=copy_link), [Relatively Mondrian](https://editor.p5js.org/kakateju/sketches/FLyMoEesP)
+* Doha -- [Doha's Blog W2](https://app.notion.com/p/1st-ICM_Week-2_090926-3dd2ecda611080e7b90cd8128800471c?source=copy_link), [Self Portrait 2](https://editor.p5js.org/doha5021dh/sketches/R2J5_sR-z)
 
 ***
 
