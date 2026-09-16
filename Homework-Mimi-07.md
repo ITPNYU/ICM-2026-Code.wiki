@@ -43,7 +43,7 @@
    - Leyto [blog week2](https://app.notion.com/p/ICM-week2-Blog-3dcf18411fac80918482dfda7abca4ca?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
    - Zoe Zhou [blog](https://held-kilometer-678.notion.site/WEEK-2-BLOG-3e05d596618583d6b1928119d6346856), [portrait](https://editor.p5js.org/zy13140119008/sketches/ekCGidDUA)
    - Bruce [Week 2 Blog](https://app.notion.com/p/Week-2-Blog-3dded30db346804da4f3e5a3dd5d62c0?source=copy_link), [Portrait](https://editor.p5js.org/Bruce04117/sketches/c2a-0WPpJ)
-   - Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz),[Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
+   - Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz), [Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
 
 # Week 1
 * RESOURCES FROM CLASS:
