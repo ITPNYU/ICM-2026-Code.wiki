@@ -38,6 +38,7 @@
    - Isabelle -- [blog post](https://app.notion.com/p/e0f08846994782ff868e81d27089bb02?v=ac9088469947822db9970841ca2c08d5&p=3d408846994780348671de38d291ad18&pm=s), p5[[zoog](https://editor.p5js.org/lwang62/sketches/ss3oSYQVM)]
    - Sumru Deniz [blog](https://app.notion.com/p/2ndWeek-HW-3db6ea97e8fe80718ba8dd5a97e0b343?source=copy_link), [self-portrait trial1](https://editor.p5js.org/sd6424-stack/sketches/BPpJkwG42),[self portrait trial2](https://editor.p5js.org/sd6424-stack/sketches/XPtpgS1IB)
 ***
+   - Leyto [blog week2](https://app.notion.com/p/ICM-week2-Blog-3dcf18411fac80918482dfda7abca4ca?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
 
 # Week 1
 * RESOURCES FROM CLASS:
