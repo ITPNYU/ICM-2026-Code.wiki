@@ -39,7 +39,7 @@
    - Sumru Deniz [blog](https://app.notion.com/p/2ndWeek-HW-3db6ea97e8fe80718ba8dd5a97e0b343?source=copy_link), [self-portrait trial1](https://editor.p5js.org/sd6424-stack/sketches/BPpJkwG42),[self portrait trial2](https://editor.p5js.org/sd6424-stack/sketches/XPtpgS1IB)
 ***
    - Leyto [blog week2](https://app.notion.com/p/ICM-week2-Blog-3dcf18411fac80918482dfda7abca4ca?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
-   — Zoe Zhou -- [blog](https://held-kilometer-678.notion.site/WEEK-2-BLOG-3e05d596618583d6b1928119d6346856), [portrait](https://editor.p5js.org/zy13140119008/sketches/ekCGidDUA)
+   - Zoe Zhou [blog](https://held-kilometer-678.notion.site/WEEK-2-BLOG-3e05d596618583d6b1928119d6346856), [portrait](https://editor.p5js.org/zy13140119008/sketches/ekCGidDUA)
 
 # Week 1
 * RESOURCES FROM CLASS:
