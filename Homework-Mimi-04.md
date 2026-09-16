@@ -37,7 +37,8 @@
    
    * Colin: What's the purpose for having the 5th or 8th arguments in a rect() function? Furthermore, the triangle() function moves weirdly compared to ellipse() and even more so than rect(), why is that?
 
-*Doha — In the tutorial videos, I noticed that sometimes `let` is used to declare a variable, while other times `var` is used. Is there an important difference between them? The videos seemed to suggest that they work slightly differently, but I am still not sure exactly how they are different or when I should use each one.
+   *Doha — In the tutorial videos, I noticed that sometimes `let` is used to declare a variable, while other times `var` is used. Is there an important difference between them? The videos seemed to suggest that they work slightly differently, but I am still not sure exactly how they are different or when I should use each one.
+   * Hanna — Why does my transparent light look different when background() is in draw() instead of setup()?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
