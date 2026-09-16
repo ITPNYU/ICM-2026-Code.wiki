@@ -49,6 +49,7 @@
 * Doha -- [Doha's Blog W2](https://app.notion.com/p/1st-ICM_Week-2_090926-3dd2ecda611080e7b90cd8128800471c?source=copy_link), [Self Portrait 2](https://editor.p5js.org/doha5021dh/sketches/R2J5_sR-z)
  * Hanna -- [Hanna's ICM Blog — Week 2](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-2-3dd71b99e407804aa488e525be223721?source=copy_link), [[Week 2 - Self Portrait](https://editor.p5js.org/zw3122/sketches/f3J6wiUrv)]
 ***
+ * Yulan -- [Blog][https://app.notion.com/p/ICM-week2-3dda9d86cfd880e3b1b0da2f376399c6?source=copy_link), [self portrait][https://editor.p5js.org/YulanS/sketches/ktPbLvxfe)
 
 # Week 1
 * RESOURCES FROM CLASS:
@@ -99,3 +100,4 @@
    * Yuyuan-- [ICM Week 1 Blog](https://app.notion.com/p/Week1-38433caa0afd8367ad9e01e67ae49c68?source=copy_link), [Self Portrait](https://editor.p5js.org/yj3612/full/KLGj0qxKC)
    * Yulan -- [ICM Week1](https://app.notion.com/p/ICM-week1-3d6a9d86cfd8806ca182d12cff25a1c4?source=copy_link), [Self Portrait](https://editor.p5js.org/YulanS/full/vaGlCxr6H)
    * Hanna -- [ICM Week 1](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-1-3d571b99e407804098e8cfcd971c0bad?source=copy_link), [Self Portrait](https://editor.p5js.org/zw3122/sketches/KBqYZrYk0)
+   
