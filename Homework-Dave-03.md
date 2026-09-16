@@ -1,5 +1,7 @@
 # Week 3
 
+* [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2026-Week-3-Expressions-Conditions-2631fa2e49d981fd9f92ccee845fc577?pvs=74)
+
 * RESOURCES FROM CLASS:
    * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/lFDDYWtnI)
    * [3 columns](https://editor.p5js.org/icm4.0/sketches/dwXop30AH)
