@@ -48,6 +48,7 @@
    - Jiani Wu -- [moving self-portrait ](https://editor.p5js.org/jw10271/sketches/-qDKUZ96y), [Week 2: Blog Post](https://app.notion.com/p/Week2-3de966f7ab2e80a5a85cde2bfc02bf6a?source=copy_link)
    - Qinjie Chen -- [blog week2](https://aquatic-parcel-29f.notion.site/Week-2-35bb2b9f19b7820f85f701c25b0ebc21),[portrait move version](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq)
    - Wenjing You -- [Blog week2](https://app.notion.com/p/Week2-Blog-3dada9e3a0c580398ac7eb49cbef3715?source=copy_link), [Portrait](https://editor.p5js.org/Jocelyn678/sketches/N6zoMcexM)
+   - Kimberly Wee -- [Blog post!! Help!](https://wp.nyu.edu/tischschoolofthearts-lcimberly/2026/09/17/very-stuck-relationships/), [Portrait](https://editor.p5js.org/yupokok/sketches/KWHARzxLd)
 
 # Week 1
 * RESOURCES FROM CLASS:
@@ -99,6 +100,8 @@
    * Kimberly Wee -- [Reverse Designing, computing data](https://wp.nyu.edu/tischschoolofthearts-lcimberly/2026/09/10/reverse-designing/),[Self Portrait](https://editor.p5js.org/yupokok/full/KWHARzxLd)
    * Shuyu Lin -- Intro to Comp Media: Week 1 (https://app.notion.com/p/Intro-to-Comp-Media-Week-1-3d6c2fddfb2b804cbef0dd1327764622?source=copy_link), Week 1 Self Portrait (https://editor.p5js.org/LinSHU0901/full/o4hqfaHM_)
    * Jiani Wu -- [Week1 Blog](https://app.notion.com/p/Week1-3db966f7ab2e8057939fc14e589a848d?source=copy_link), [Week 1 Self Portrait](https://editor.p5js.org/jw10271/sketches/3dG8luj1i)
+
+
 
 
  
