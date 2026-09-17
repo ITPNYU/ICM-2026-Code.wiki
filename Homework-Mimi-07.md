@@ -46,6 +46,7 @@
    - Bruce [Week 2 Blog](https://app.notion.com/p/Week-2-Blog-3dded30db346804da4f3e5a3dd5d62c0?source=copy_link), [Portrait](https://editor.p5js.org/Bruce04117/sketches/c2a-0WPpJ)
    - Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz), [Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
    - Jiani Wu -- [moving self-portrait ](https://editor.p5js.org/jw10271/sketches/-qDKUZ96y), [Week 2: Blog Post](https://app.notion.com/p/Week2-3de966f7ab2e80a5a85cde2bfc02bf6a?source=copy_link)
+   - Qinjie Chen -- [blog week2](https://aquatic-parcel-29f.notion.site/Week-2-35bb2b9f19b7820f85f701c25b0ebc21),[portrait move version](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq)
 # Week 1
 * RESOURCES FROM CLASS:
    - [p5 Editor](https://editor.p5js.org/) 
