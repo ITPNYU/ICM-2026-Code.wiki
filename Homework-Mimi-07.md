@@ -34,7 +34,7 @@
    - Isabelle：When we use ‘fill,’ we always specify RGB values, which allows us to fill with a specific color. Is there a way to fill with a gradient in p5js?
    - Samuel Goldman: I have been using sin as a function for a consistent pattern of motion. Is it possible to adjust it to make it more unpredictable?
    - Qinjie Chen: For the video'3.2 the bouncing ball', why does 'speed= -3' still work even if x < width ?
-  
+   - Kimberly Wee: Can I group a few primitives together to make complex shapes and move them together? (Such as in Challenge 6 when moving all lines as a rect held in place)
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
@@ -47,6 +47,8 @@
    - Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz), [Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
    - Jiani Wu -- [moving self-portrait ](https://editor.p5js.org/jw10271/sketches/-qDKUZ96y), [Week 2: Blog Post](https://app.notion.com/p/Week2-3de966f7ab2e80a5a85cde2bfc02bf6a?source=copy_link)
    - Qinjie Chen -- [blog week2](https://aquatic-parcel-29f.notion.site/Week-2-35bb2b9f19b7820f85f701c25b0ebc21),[portrait move version](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq)
+
+
 # Week 1
 * RESOURCES FROM CLASS:
    - [p5 Editor](https://editor.p5js.org/) 
