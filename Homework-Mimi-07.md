@@ -34,6 +34,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Isabelle：When we use ‘fill,’ we always specify RGB values, which allows us to fill with a specific color. Is there a way to fill with a gradient in p5js?
    - Samuel Goldman: I have been using sin as a function for a consistent pattern of motion. Is it possible to adjust it to make it more unpredictable?
+   - Qinjie Chen: For the video'3.2 the bouncing ball', why does 'speed= -3' still work even if x < width ?
   
 
 #### Homework Links
