@@ -23,6 +23,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Why do we need a while loop if the draw() function itself already kind of acts like a loop function? What's the exact difference that might require a while loop instead of using an if statement in draw()?
 
  
 #### Homework Links: 1 Sketch Per Pair
