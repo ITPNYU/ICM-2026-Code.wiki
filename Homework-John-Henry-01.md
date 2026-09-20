@@ -12,7 +12,7 @@
 
 - [About Our Section](#about-our-section)
 - [Week 1 • Sept 14 • Introduction and Drawing in p5.js](#week-1--sept-14--introduction-and-drawing-in-p5js)
-- Week 2 • Sept 21 • Animation with Variables
+- [Week 2 • Sept 21 • Animation with Variables](#week-2--sept-21--animation-with-variables)
 - Week 3 • Sept 28 • Interaction with Conditionals
 - Week 4 • Oct 5 • Repetition with Loops
 - Week 5 • Oct 14 • Organization with Functions
@@ -154,4 +154,68 @@ The field of creative technology thrives on community and the open sharing of co
   - genesis of Scratch programming environment and mention of my Lingo programming language.
   - time: ~40min
 
-2026-09-14 08:40:09
+## Week 2 • Sept 21 • Animation with Variables
+
+### [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/02_animation.md)
+
+### In class:
+
+- Homework review and Questions
+- Logging values to the Console
+- Introduction to variables
+- Animating shapes
+- p5's system variables
+
+### Video Examples:
+
+- [p5js Code! - 2.1 - mouseX,mouseY](https://editor.p5js.org/codingtrain/sketches/IeblvUQrf)
+- [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
+- [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
+
+### Variables and Expressions
+
+- [circleX remainder](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
+- [circleX buttons](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK) Buttons to change variables
+- [circleX follow](https://editor.p5js.org/jht9629-nyu/sketches/qmtBJEwMe) An algorithm to follow the mouse
+- [2.2.3 circleX width ui](https://editor.p5js.org/jht9629-nyu/sketches/rXhPgZ1k6)
+- reporting variable values, cooridinates and colors
+- TRY: adding specific colors using Color Meter.app
+- remix to demonstrate
+  - global variables
+  - local variables
+  - expressions
+  - defining your own function
+  - object literals
+  - parameter variables
+
+### Functions + object literals
+
+Grouping variables into object literals and passing to functions as parameter variables.
+- [two circles object literal](https://editor.p5js.org/jht1493/sketches/LpHeTo9Hl)
+- [many circles object literal](https://editor.p5js.org/jht9629-nyu/sketches/mupQOIvCw)
+
+### Animation using computation
+
+- [Allison sin animation examples](https://creative-coding.decontextualize.com/changes-over-time/)
+
+### Assignment due the 24-hours before our next class:
+
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/17UY2dmwA29h8uel7T44LZ5OpeIFcXpv_/edit)
+- CREATE • Assignment #2
+  Create a sketch that includes (all of these):
+  - One element controlled by the mouse.
+  - One element that changes over time, independently of the mouse.
+  - One element that is different every time you run the sketch.
+  You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+  - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
+- WATCH, READ, RUN CODE:
+  - [Coding Train Videos 3.1 conditionals](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)
+  - [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing)
+  - [Coding Train Videos 3.3 else-if-and-or](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/3-else-if-and-or)
+  - [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
+  - total time: ~1hour | **Watch with active attention. Take notes. Exclusive focus - no multitasking.**
+    - [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+    - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
+  - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+  - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+
