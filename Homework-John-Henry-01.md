@@ -166,7 +166,7 @@ The field of creative technology thrives on community and the open sharing of co
 - Animating shapes
 - p5's system variables
 
-### Video Examples:
+### Sketches From Coding Train Videos:
 
 - [p5js Code! - 2.1 - mouseX,mouseY](https://editor.p5js.org/codingtrain/sketches/IeblvUQrf)
 - [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
@@ -214,6 +214,9 @@ Grouping variables into object literals and passing to functions as parameter va
   - [Coding Train Videos 3.3 else-if-and-or](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/3-else-if-and-or)
   - [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
   - total time: ~1hour | **Watch with active attention. Take notes. Exclusive focus - no multitasking.**
+
+  ### Get Code
+
     - [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
     - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
