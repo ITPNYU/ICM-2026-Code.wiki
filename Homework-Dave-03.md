@@ -30,6 +30,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Alex -- [Week 3 Blog](https://chisel-notebook-1aa.notion.site/Week-3-blog-3dd95f6db73280939596e33ac3c70495?source=copy_link), [Trolley Problems](https://editor.p5js.org/rootallroot/sketches/C7Aph6yCY) 
    * jiN -- [Week 3 Blog](https://docs.google.com/document/d/1QjoK7J-EcpMWytGTrrU9wKBuH-TQl5rxAKaDo4se41g/edit?tab=t.0)
+   * Pia -- [Week 3 blog],[The buttons](https://editor.p5js.org/PiaCha/full/_00Cvpstv)
 
 
 # Week 2
