@@ -172,6 +172,12 @@ The field of creative technology thrives on community and the open sharing of co
 - [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
 - [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
 
+### Review
+
+- Execution Flow
+- Order of Operations
+- What is an Algorithm
+
 ### Variables and Expressions
 
 - [circleX remainder](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
