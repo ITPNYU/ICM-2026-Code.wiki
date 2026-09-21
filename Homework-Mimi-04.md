@@ -22,11 +22,20 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+Siyin- How to comment out multiple rolls of codes at once? I tried to highlight multiple rolls and type "//", it didn't work. 
+
+in one attempt, I declared and initialized a variable in two lines: 
+let ON;
+let ON=false. 
+there's a false notification saying "this variable is already been declared". Why is that so? 
+
 
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-
+   * Siyin-- [Week 4 blog, very inspired!](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.bwr98sr3oj94), [Charging Laptop], (https://editor.p5js.org/ade-triphosphate/sketches/NLcwILKvc). I'm very inspired by this week's boolean variables. It means a state, and it is more abstract than numeric coordinates, shapes, or colors. Also, console.log is very useful when it comes to using multiple boolean variables to create things. 
+   * Kate - [Blog](https://app.notion.com/p/kateju/ICM-Week-3-Conditionals-9e63d290f794834f85c5010d09b59b76?source=copy_link)
+   * Yuyuan -[ICM Week3 Blog](https://app.notion.com/p/Week3-3e233caa0afd80539ae5d879b01cc0dd?source=copy_link)
 ***
 
 # Week 2
