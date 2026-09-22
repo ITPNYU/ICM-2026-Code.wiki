@@ -33,7 +33,7 @@
    * Pia -- [Week 3 blog],[The buttons](https://editor.p5js.org/PiaCha/full/_00Cvpstv)
    * Mason -- [Week 3 blog](https://app.notion.com/p/Week3-3e1d91e0118a8077aea5ec3690a4d6ff?source=copy_link), [Life or Death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
 * Yuhang Zhang -- [Week 3 blog](https://app.notion.com/p/ICM-week3-notes-and-homework-3dd0d66bb9d08094950aeb03b3bb9603?source=copy_link),[ teamwork:life or death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
- * Shelia, Kaisheng Cheng-- [Week 3 Blog Post (Shelia)](https://evergreen-package-8e4.notion.site/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [team work - love me not](https://editor.p5js.org/kc5049/sketches/-cwEkGzh0)
+ * Shelia, Kaisheng Cheng-- [Week 3 Blog Post (Shelia)](https://evergreen-package-8e4.notion.site/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [Kai's Week 3 Blog](https://app.notion.com/p/Week-3-Blog-3e3633737af6800581a4ed6e2eea52f4), [team work - love me not](https://editor.p5js.org/kc5049/sketches/-cwEkGzh0)
  * Liang -- [Week 3 blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-3-3e3db2bf01c080d0b1f8f6bc4fb10728?source=copy_link), [What Kind of Person Are You?](https://editor.p5js.org/Liang_hahaha/sketches/6EoOfikb-)
  * Hailey -- [Week 3 blog](https://app.notion.com/p/Week-3-3e3397d761ad80a886b2e10ab93a6f82?source=copy_link), [Two Roads Diverged: Mindset Over Choice](https://editor.p5js.org/hp3062/sketches/xHRPKE-fa)
 
