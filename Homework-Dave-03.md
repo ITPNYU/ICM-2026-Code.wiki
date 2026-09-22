@@ -33,7 +33,7 @@
    * Pia -- [Week 3 blog],[The buttons](https://editor.p5js.org/PiaCha/full/_00Cvpstv)
    * Mason -- [Week 3 blog](https://app.notion.com/p/Week3-3e1d91e0118a8077aea5ec3690a4d6ff?source=copy_link), [Life or Death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
 * Yuhang Zhang -- [Week 3 blog](https://app.notion.com/p/ICM-week3-notes-and-homework-3dd0d66bb9d08094950aeb03b3bb9603?source=copy_link),[ teamwork:life or death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
- * Shelia, Kaisheng Cheng-- [Week 3 Blog Post](https://evergreen-package-8e4.notion.site/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [team work - love me not](https://editor.p5js.org/kc5049/sketches/-cwEkGzh0)
+ * Shelia, Kaisheng Cheng-- [Week 3 Blog Post (Shelia)](https://evergreen-package-8e4.notion.site/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [team work - love me not](https://editor.p5js.org/kc5049/sketches/-cwEkGzh0)
 
 # Week 2
 
