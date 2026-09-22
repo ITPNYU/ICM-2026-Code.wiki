@@ -26,7 +26,7 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-Isabelle and Qinjie [Blog](https://app.notion.com/p/09-21-Week-03-Blog-3d40884699478056b8bbdc31de8e024f?source=copy_link), [NS-XYAB](https://editor.p5js.org/lw3981/sketches/zGfnNZSWEA)
+       -Isabelle and Qinjie [Blog](https://app.notion.com/p/09-21-Week-03-Blog-3d40884699478056b8bbdc31de8e024f?source=copy_link), [NS-XYAB](https://editor.p5js.org/lw3981/sketches/zGfnNZSWEA)
 ***
 
 # Week 2
