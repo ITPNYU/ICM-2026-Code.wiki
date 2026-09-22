@@ -32,7 +32,7 @@
    * jiN -- [Week 3 Blog](https://docs.google.com/document/d/1QjoK7J-EcpMWytGTrrU9wKBuH-TQl5rxAKaDo4se41g/edit?tab=t.0)
    * Pia -- [Week 3 blog],[The buttons](https://editor.p5js.org/PiaCha/full/_00Cvpstv)
    * Mason -- [Week 3 blog](https://app.notion.com/p/Week3-3e1d91e0118a8077aea5ec3690a4d6ff?source=copy_link), [Life or Death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
-* Yuhang Zhang -- [Week 3 blog] (https://app.notion.com/p/ICM-week3-notes-and-homework-3dd0d66bb9d08094950aeb03b3bb9603?source=copy_link),,[ teamwork:life or death Door)[https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701]
+* Yuhang Zhang -- [Week 3 blog](https://app.notion.com/p/ICM-week3-notes-and-homework-3dd0d66bb9d08094950aeb03b3bb9603?source=copy_link),[ teamwork:life or death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
 
 # Week 2
 
