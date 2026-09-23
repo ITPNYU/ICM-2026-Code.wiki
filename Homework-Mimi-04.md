@@ -28,6 +28,7 @@ in one attempt, I declared and initialized a variable in two lines:
 let ON;
 let ON=false. 
 there's a false notification saying "this variable is already been declared". Why is that so? 
+
 Yuyuan- For worksheet Q2 I use reset = !reset, the state keeps toggling every frame while the mouse stays over the column, causing flickering. Is there a way to make it change only once each time the mouse enters the area?
 
  
