@@ -33,6 +33,9 @@ Jiani [Week3 Blog](https://app.notion.com/p/Week3-3e3966f7ab2e80d482c4cb516bf5a8
 Isabelle and Qinjie [Blog](https://app.notion.com/p/09-21-Week-03-Blog-3d40884699478056b8bbdc31de8e024f?source=copy_link), [NS-XYAB](https://editor.p5js.org/lw3981/sketches/zGfnNZSWEA)
 
 Wenjing You & Yi Zhou[Blog](https://held-kilometer-678.notion.site/Week3-Group-work-by-Jocelyn-and-Zoe-6885d596618582c1967481529ee05cb2), [The Biggest Ear of Wheat](https://editor.p5js.org/Jocelyn678/sketches/Kolc8ftB0)
+
+  * Sam and Leyto -- [Week 3: Blog Post](https://wp.nyu.edu/samuelgoldman/week-3-intro-to-comp-media/)[p5.js Collaborative Assignment](https://editor.p5js.org/samuelgoldman/sketches/DlndekLh-)
+
 ***
 
 # Week 2
