@@ -38,6 +38,7 @@
  * Liang -- [Week 3 blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-3-3e3db2bf01c080d0b1f8f6bc4fb10728?source=copy_link), [What Kind of Person Are You?](https://editor.p5js.org/Liang_hahaha/sketches/6EoOfikb-)
  * Hailey -- [Week 3 blog](https://app.notion.com/p/Week-3-3e3397d761ad80a886b2e10ab93a6f82?source=copy_link), [Two Roads Diverged: Mindset Over Choice](https://editor.p5js.org/hp3062/sketches/xHRPKE-fa)
  * Kai -- [Week 3 blog](https://app.notion.com/p/0916-Week-03-3d281d2cbc2780dcb3f0ea5dab87bdc5?source=copy_link), [The Tortoise and the Hare](https://editor.p5js.org/kc6538/sketches/-Eh5W6Fgz)
+ * Madina -- [Week 3 blog](https://app.notion.com/p/0916-Week-03-3d281d2cbc2780dcb3f0ea5dab87bdc5?source=copy_link), [Random Background if Button Pressed](https://editor.p5js.org/madina_nyu/sketches/Mu-INf6sv)
 
 # Week 2
 
