@@ -40,6 +40,7 @@
  * Kai -- [Week 3 blog](https://app.notion.com/p/0916-Week-03-3d281d2cbc2780dcb3f0ea5dab87bdc5?source=copy_link), [The Tortoise and the Hare](https://editor.p5js.org/kc6538/sketches/-Eh5W6Fgz)
  * Madina -- [Week 3 blog](https://app.notion.com/p/0916-Week-03-3d281d2cbc2780dcb3f0ea5dab87bdc5?source=copy_link), [Random Background if Button Pressed](https://editor.p5js.org/madina_nyu/sketches/Mu-INf6sv)
 * Zihuan -- [Week 3 blog](https://app.notion.com/p/Week-3-9e88cf1797c642f89cb1a87937a55d92?source=copy_link), [Two Roads in a Yellow Wood](https://editor.p5js.org/Zihuanyang/sketches/smmhVP1ia)
+* Riya -- [Week 3 catch up blog](https://app.notion.com/p/ICM-week-3-catchup-blogCatching-up-with-class-aa80edd9c845829d8a6b01eed7b4e7d9?source=copy_link)
 
 # Week 2
 
