@@ -1,4 +1,7 @@
 ## Week 4
+* NOTES FROM CLASS:
+   [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2026-Week-4-Loops-Perlin-Noise-2631fa2e49d981f7bc92cc24944a1856?source=copy_link)
+
 * RESOURCES FROM CLASS:
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
    * [Hand-coded map()](https://editor.p5js.org/icm4.0/sketches/zl_Ibcc-I)
