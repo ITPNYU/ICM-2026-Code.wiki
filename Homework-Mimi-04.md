@@ -44,6 +44,7 @@ Yuyuan- For worksheet Q2 I use reset = !reset, the state keeps toggling every fr
 - Shengzhe & Shelby - [Group Work](https://editor.p5js.org/x530312536/sketches/6aA51Bygt)
 - Hanna [Week 3 Blog](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-3-3dd71b99e40780c59c17e79b57c4b19d?source=copy_link)
 ***
+   * Yulan -- [ICM week3](https://app.notion.com/p/ICM-week3-3e4a9d86cfd880f68fdfe76fa18af6a9?source=copy_link),[Charging Laptop], (https://editor.p5js.org/YulanS/sketches/n1VkcXTcx)
 
 
 # Week 2
