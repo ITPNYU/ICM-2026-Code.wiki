@@ -66,7 +66,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Alex -- [Week 3 Blog](https://chisel-notebook-1aa.notion.site/Week-3-blog-3dd95f6db73280939596e33ac3c70495?source=copy_link), [Trolley Problems](https://editor.p5js.org/rootallroot/sketches/C7Aph6yCY) 
    * jiN -- [Week 3 Blog](https://docs.google.com/document/d/1QjoK7J-EcpMWytGTrrU9wKBuH-TQl5rxAKaDo4se41g/edit?tab=t.0)
-   * Pia -- [Week 3 blog],[The buttons](https://editor.p5js.org/PiaCha/full/_00Cvpstv)
+   * Pia -- [Week 3 blog](https://app.notion.com/p/Week-3-3dd2f384fa4c803fb5dad625045bf016?source=copy_link),[The buttons](https://editor.p5js.org/PiaCha/full/_00Cvpstv)
    * Mason -- [Week 3 blog](https://app.notion.com/p/Week3-3e1d91e0118a8077aea5ec3690a4d6ff?source=copy_link), [Life or Death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
 * Yuhang Zhang -- [Week 3 blog](https://app.notion.com/p/ICM-week3-notes-and-homework-3dd0d66bb9d08094950aeb03b3bb9603?source=copy_link),[ teamwork:life or death Door](https://editor.p5js.org/YuhangZhang116/sketches/V8ftr2701)
  * Shelia, Kaisheng Cheng-- [Week 3 Blog Post (Shelia)](https://evergreen-package-8e4.notion.site/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [Week 3 Blog (Kai)](https://app.notion.com/p/Week-3-Blog-3e3633737af6800581a4ed6e2eea52f4), [team work - love me not](https://editor.p5js.org/kc5049/sketches/-cwEkGzh0)
