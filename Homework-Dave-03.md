@@ -25,6 +25,8 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Why do we need a while loop if the draw() function itself already kind of acts like a loop function? What's the exact difference that might require a while loop instead of using an if statement in draw()?
    - I’m still a little confused about how the changingframe variable works in the second sketch for HW3. (I think I understand but) I’m not fully sure why I need changingframe to store the previous frame, and how this helps detect when the mouse first enters the rectangle. Could you explain a bit more on the relationship in quesiton 2 of HW3?
+   - Why doesnt the circle move with the mouse even though all my if statements are declared- task 3
+ 
 
  
 #### Homework Links: 1 Sketch Per Pair
