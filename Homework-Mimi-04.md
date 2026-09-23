@@ -32,6 +32,8 @@ there's a false notification saying "this variable is already been declared". Wh
 Yuyuan- For worksheet Q2 I use reset = !reset, the state keeps toggling every frame while the mouse stays over the column, causing flickering. Is there a way to make it change only once each time the mouse enters the area?
 
    * Colin - What's the difference between using "var x = 0" and "let x = 0"? Both "var" and "let" seem to function very similarly.
+
+-Doha : Is it possible to include a clickable hyperlink in a code comment? I like to leave references in my homework so I can remember where I learned a particular part of the code. It would be helpful if I could click the URL in the comment and go directly to the source.
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
