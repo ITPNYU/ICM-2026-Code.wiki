@@ -41,7 +41,7 @@ Yuyuan- For worksheet Q2 I use reset = !reset, the state keeps toggling every fr
    * Kate - [Blog](https://app.notion.com/p/kateju/ICM-Week-3-Conditionals-9e63d290f794834f85c5010d09b59b76?source=copy_link) Kate & Hannah sketch: [Pick your gift](https://editor.p5js.org/zw3122/sketches/IBVvl2nLb)
    * Yuyuan -[ICM Week3 Blog](https://app.notion.com/p/Week3-3e233caa0afd80539ae5d879b01cc0dd?source=copy_link), [moon&sun](https://editor.p5js.org/LinSHU0901/sketches/OBz2va7f7)
 - Doha [Blog](https://wp.nyu.edu/dohal_itp/w3_icm_doing-nothing-is-the-choice-we-regret-most/) [Colin&Doha](https://editor.p5js.org/doha5021dh/sketches/fywsBvb8Y) 
-   * Shengzhe & Shelby - [Group Work](https://editor.p5js.org/x530312536/sketches/6aA51Bygt)
+  * Shengzhe & Shelby - [Group Work](https://editor.p5js.org/x530312536/sketches/6aA51Bygt)
 ***
 
 
