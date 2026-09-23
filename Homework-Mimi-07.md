@@ -28,7 +28,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
 
 Jiani Wu & Sumru Deniz [Adventure to ICM homework](https://editor.p5js.org/jw10271/sketches/otWFnl5VA) 
-Jiani [Week3 Blog](https://app.notion.com/p/Week3-3e3966f7ab2e80d482c4cb516bf5a873?source=copy_link)
+Jiani [Week3 Blog](https://app.notion.com/p/Week3-3e3966f7ab2e80d482c4cb516bf5a873?source=copy_link) [Sumru's Blog](https://app.notion.com/p/Sumru-s-ITP-Blog-5e36ea97e8fe83f78020816a23df222f?source=copy_link)
 
 Isabelle and Qinjie [Blog](https://app.notion.com/p/09-21-Week-03-Blog-3d40884699478056b8bbdc31de8e024f?source=copy_link), [NS-XYAB](https://editor.p5js.org/lw3981/sketches/zGfnNZSWEA)
 ***
