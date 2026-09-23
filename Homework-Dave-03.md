@@ -39,6 +39,7 @@
  * Hailey -- [Week 3 blog](https://app.notion.com/p/Week-3-3e3397d761ad80a886b2e10ab93a6f82?source=copy_link), [Two Roads Diverged: Mindset Over Choice](https://editor.p5js.org/hp3062/sketches/xHRPKE-fa)
  * Kai -- [Week 3 blog](https://app.notion.com/p/0916-Week-03-3d281d2cbc2780dcb3f0ea5dab87bdc5?source=copy_link), [The Tortoise and the Hare](https://editor.p5js.org/kc6538/sketches/-Eh5W6Fgz)
  * Madina -- [Week 3 blog](https://app.notion.com/p/0916-Week-03-3d281d2cbc2780dcb3f0ea5dab87bdc5?source=copy_link), [Random Background if Button Pressed](https://editor.p5js.org/madina_nyu/sketches/Mu-INf6sv)
+* Zihuan -- [Week 3 blog](https://app.notion.com/p/Week-3-9e88cf1797c642f89cb1a87937a55d92?source=copy_link), [Two Roads in a Yellow Wood](https://editor.p5js.org/Zihuanyang/sketches/smmhVP1ia)
 
 # Week 2
 
