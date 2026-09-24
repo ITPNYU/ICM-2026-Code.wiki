@@ -22,7 +22,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - Sam Goldman: In our sketch this week, we used a timing-based conditional to trigger wind every few seconds. How could we make an event like that happen at irregular times, while still having control over frequency?
+   - Sam Goldman: In our sketch this week, we used a timing-based conditional to trigger wind every few seconds. How can we make an action like that happen at irregular times while still having control over frequency?
 
  
 #### Homework Links: 1 Sketch Per Pair
