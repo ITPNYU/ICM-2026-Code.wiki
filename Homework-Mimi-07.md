@@ -1,8 +1,8 @@
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
-   * [Hand-coded map()](https://editor.p5js.org/icm4.0/sketches/zl_Ibcc-I)
    * [Hand-coded Slider](https://editor.p5js.org/icm4.0/sketches/LKWpmfdnz)
+   * [Bouncing / Fading Ball](https://editor.p5js.org/icm4.0/sketches/EXGDlh8lP)
    * [Basic Loop](https://editor.p5js.org/icm4.0/sketches/HgPOfua41)
    * [10-column Loop](https://editor.p5js.org/icm4.0/sketches/_UivP8nE5)
      
