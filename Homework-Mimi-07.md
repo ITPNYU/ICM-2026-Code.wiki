@@ -35,6 +35,9 @@ Isabelle and Qinjie [Blog](https://app.notion.com/p/09-21-Week-03-Blog-3d4088469
 Wenjing You & Yi Zhou[Blog](https://held-kilometer-678.notion.site/Week3-Group-work-by-Jocelyn-and-Zoe-6885d596618582c1967481529ee05cb2), [The Biggest Ear of Wheat](https://editor.p5js.org/Jocelyn678/sketches/Kolc8ftB0)
 
   * Sam and Leyto -- [Week 3: Blog Post](https://wp.nyu.edu/samuelgoldman/week-3-intro-to-comp-media/), [week3Blog](https://app.notion.com/p/week3-3e4f18411fac8080ba55d3f9af49053c?source=copy_link), [p5.js Collaborative Assignment](https://editor.p5js.org/samuelgoldman/sketches/DlndekLh-)
+  * Kim and Bruce -- [Blog](https://wp.nyu.edu/tischschoolofthearts-lcimberly/2026/09/24/the-road-not-taken/), [p5.js Collaborative Assignment](XXX)
+
+
 
 ***
 
