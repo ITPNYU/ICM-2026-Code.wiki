@@ -37,6 +37,7 @@ Wenjing You & Yi Zhou[Blog](https://held-kilometer-678.notion.site/Week3-Group-w
 
   * Sam and Leyto -- [Week 3: Blog Post](https://wp.nyu.edu/samuelgoldman/week-3-intro-to-comp-media/), [week3Blog](https://app.notion.com/p/week3-3e4f18411fac8080ba55d3f9af49053c?source=copy_link), [p5.js Collaborative Assignment](https://editor.p5js.org/samuelgoldman/sketches/DlndekLh-)
   * Kim and Bruce -- [Blog](https://wp.nyu.edu/tischschoolofthearts-lcimberly/2026/09/24/the-road-not-taken/), [p5.js Collaborative Assignment](XXX) Sorry this is late we bit off way more than we could chew!!!
+[Bruce Blog](https://app.notion.com/p/Week-3-Blog-3e3ed30db3468072ab82cc8aa4e64c79?source=copy_link)
 [Bruce Version](https://editor.p5js.org/Bruce04117/sketches/vivMrwxmw)
 
 
