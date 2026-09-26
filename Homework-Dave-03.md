@@ -29,6 +29,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Jin - [week 3 blog](https://docs.google.com/document/d/1wLMPmMIzUF9G1wXsiPWAKA52vM4G7MHEqbFl_GHMIS4/edit?tab=t.0)
+   * Mason -- [week 4 blog](https://app.notion.com/p/Week5-3e7d91e0118a80fd93b2d6c0a895bad8?source=copy_link), [Pink Cafe Wall](https://editor.p5js.org/Masonli1203/sketches/MnxyaeUWd)
 ***
 
 # Week 3
