@@ -28,7 +28,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
+   * Jin - [week 3 blog](https://docs.google.com/document/d/1wLMPmMIzUF9G1wXsiPWAKA52vM4G7MHEqbFl_GHMIS4/edit?tab=t.0)
 ***
 
 # Week 3
