@@ -239,32 +239,26 @@ Grouping variables into object literals and passing to functions as parameter va
 
 ### Resources
 
-
 - [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/03_interaction.md)
-
 - [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 - [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
   - Make your own!
 - Modulo Operator
   - example: a % b
   - [Guest Tutorial #6: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
-  -
 - Object Literals
   - example: let a = { b: 1, c: "two" }
   - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
   - [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
   - [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
-  -
 - Remix Examples:
   - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
   - [DOM Slider UI - 3.5 circleX slider](https://editor.p5js.org/jht9629-nyu/sketches/h64xxtnIM)
-  -
 - Boolean logic truth tables
   - AND &&
   - OR ||
   - NOT !
   - [Boolean Algebra Truth Tables](https://www.electronics-tutorials.ws/boolean/bool_7.html)
-  -
 
 ### Remix class activity
 
