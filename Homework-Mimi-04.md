@@ -25,7 +25,7 @@
       * Shelby: For the 'while' loop, why did I have to put the c variable's initial value where I did (line 35), instead of where I originally thought I should put it (in the setup loop on line 26)? https://editor.p5js.org/sa-ITP/sketches/tocpUSo5X 
  
 #### Homework Links
-   * Your Name -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
+   * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
 -- any other comments
 
 ***
