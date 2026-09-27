@@ -21,9 +21,9 @@
 
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-      * Name (optional): Question
-      * Shelby: For the 'while' loop, why did I have to put the c variable's initial value where I did (line 35), instead of where I originally thought I should put it (in the setup loop on line 26)? https://editor.p5js.org/sa-ITP/sketches/tocpUSo5X 
-      * Kate: I have a [question on my blog](https://app.notion.com/p/kateju/ICM-Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link#3e83d290f794808f9727dd6545f0d484) about which way of writing code is better
+   * Name (optional): Question
+   * Shelby: For the 'while' loop, why did I have to put the c variable's initial value where I did (line 35), instead of where I originally thought I should put it (in the setup loop on line 26)? https://editor.p5js.org/sa-ITP/sketches/tocpUSo5X 
+   * Kate: I have a [question on my blog](https://app.notion.com/p/kateju/ICM-Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link#3e83d290f794808f9727dd6545f0d484) about which way of writing code is better
  
 #### Homework Links
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
