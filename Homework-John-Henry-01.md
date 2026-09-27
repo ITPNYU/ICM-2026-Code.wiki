@@ -13,11 +13,12 @@
 - [About Our Section](#about-our-section)
 - [Week 1 • Sept 14 • Introduction and Drawing in p5.js](#week-1--sept-14--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 21 • Animation with Variables](#week-2--sept-21--animation-with-variables)
-- Week 3 • Sept 28 • Interaction with Conditionals
+- [Week 3 • Sept 28 • Interaction with Conditionals](#week-3--sept-28--interaction-with-conditionals)
 - Week 4 • Oct 5 • Repetition with Loops
 - Week 5 • Oct 14 • Organization with Functions
 - Week 6 • Oct 19 • More Repetition with Classes
-- Week 7 • Oct 26 • Share Assignments / AI-Assisted Coding
+- Week 7 • Oct 26 • The DOM: HTML and CSS
+- Week 8 - 14 • Media
 
 ## About Our Section
 
@@ -69,6 +70,8 @@ otherwise stated, assignments are **due the night before class**.
 - [from Ellen](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#citing-sources)
 
 The field of creative technology thrives on community and the open sharing of code. You are encouraged to learn from the work of others and leverage existing tutorials, examples, libraries, and documentation like the [p5.js language reference](https://p5js.org/reference/) as you build. The purpose of our exercises, however, is to demonstrate your own problem-solving, creative thinking, and technical understanding. Whenever something outside your own work helps you, cite it: provide a link along with a quick note on how it helped, so we can learn from each other’s sources. The same goes for AI tools.
+
+# --
 
 ## Week 1 • Sept 14 • Introduction and Drawing in p5.js
 
@@ -154,6 +157,8 @@ The field of creative technology thrives on community and the open sharing of co
   - genesis of Scratch programming environment and mention of my Lingo programming language.
   - time: ~40min
 
+# --
+
 ## Week 2 • Sept 21 • Animation with Variables
 
 ### [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/02_animation.md)
@@ -227,4 +232,64 @@ Grouping variables into object literals and passing to functions as parameter va
     - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
   - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+
+# --
+
+## Week 3 • Sept 28 • Interaction with Conditionals
+
+### Resources
+
+
+- [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/03_interaction.md)
+
+- [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+- [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
+  - Make your own!
+- Modulo Operator
+  - example: a % b
+  - [Guest Tutorial #6: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+  -
+- Object Literals
+  - example: let a = { b: 1, c: "two" }
+  - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
+  - [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
+  - [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
+  -
+- Remix Examples:
+  - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+  - [DOM Slider UI - 3.5 circleX slider](https://editor.p5js.org/jht9629-nyu/sketches/h64xxtnIM)
+  -
+- Boolean logic truth tables
+  - AND &&
+  - OR ||
+  - NOT !
+  - [Boolean Algebra Truth Tables](https://www.electronics-tutorials.ws/boolean/bool_7.html)
+  -
+
+### Remix class activity
+
+- [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing)
+  - [the bouncing ball](https://editor.p5js.org/codingtrain/sketches/Xm4cmQvU)
+- [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
+
+  - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
+
+### Assignment due the 24-hours before our next class:
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/10jGQV7raTgqE4HQJYaYSqsAx2ZFB6Van/edit#heading=h.gjdgxs)
+- CREATE • Assignment #3
+  - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences.
+  - Which choices are easier, harder? Which choices are false choices?
+  - What internal or external factors influence the choice? How do others’ choices affect your choices?
+  - What choices surprise you with unexpected outcomes?
+  - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
+  - _Work in Pairs_ Can you divide an idea into two parts and combine those parts? (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
+- WATCH, READ, RUN CODE:
+  - [Coding Train Videos 4.1 - while for ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)
+  - [Coding Train Videos 4.1 - loop nested](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/2-nested)
+    - ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+  - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
 
