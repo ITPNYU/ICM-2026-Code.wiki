@@ -27,8 +27,9 @@
  
 #### Homework Links
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
-   * Yuyuan--[ICM Week4](https://app.notion.com/p/Week4-3e733caa0afd80739034f33efcc0457f?source=copy_link), [Bird Patern]
-(https://editor.p5js.org/yj3612/sketches/7B_3e_WKi)
+   * Yuyuan--[ICM Week4](https://app.notion.com/p/Week4-3e733caa0afd80739034f33efcc0457f?source=copy_link),[Bird Patern](https://editor.p5js.org/yj3612/sketches/7B_3e_WKi)
+
+
 -- any other comments
    
 
