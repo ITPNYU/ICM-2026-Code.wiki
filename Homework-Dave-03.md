@@ -33,6 +33,7 @@
    * Kaisheng Cheng --  [Week 4 blog](https://app.notion.com/p/Week-4-Blog-3e7633737af6809e97a4e51d62562044), [I cant sleep](https://editor.p5js.org/kc5049/sketches/ekL32mJXp)
    * Alex -- [Week 4 Blog](https://app.notion.com/p/Week-4-Blog-3e495f6db732807d8397fec00439a7ce?source=copy_link), [Full Color Butterfly](https://editor.p5js.org/rootallroot/sketches/7UVpdQrUy) 
    * Kai -- [Week 4 Blog](https://app.notion.com/p/0923-Week-04-3d281d2cbc2780d59525d1627ab9ba7b?source=copy_link), [Expandaball](https://editor.p5js.org/kc6538/sketches/PtGaSGqUD)
+ * Shelia -- [Week 4 Blog)(https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [monster teeth](https://editor.p5js.org/Shelia/sketches/iqJbVOTVL) 
 ***
 
 # Week 3
