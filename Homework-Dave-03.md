@@ -31,6 +31,7 @@
    * Jin - [week 3 blog](https://docs.google.com/document/d/1wLMPmMIzUF9G1wXsiPWAKA52vM4G7MHEqbFl_GHMIS4/edit?tab=t.0)
    * Mason -- [week 4 blog](https://app.notion.com/p/Week-4-3e4d91e0118a8025b77aea61f6a13455?source=copy_link), [Pink Cafe Wall](https://editor.p5js.org/Masonli1203/sketches/MnxyaeUWd)
    * Kaisheng Cheng --  [Week 4 blog](https://app.notion.com/p/Week-4-Blog-3e7633737af6809e97a4e51d62562044), [I cant sleep](https://editor.p5js.org/kc5049/sketches/ekL32mJXp)
+   * Alex -- [Week 4 Blog](https://app.notion.com/p/Week-4-Blog-3e495f6db732807d8397fec00439a7ce?source=copy_link), [Full Color Butterfly](https://editor.p5js.org/rootallroot/sketches/7UVpdQrUy) 
 ***
 
 # Week 3
