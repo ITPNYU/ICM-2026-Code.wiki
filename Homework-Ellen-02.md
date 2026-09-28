@@ -275,9 +275,12 @@ The field of creative technology thrives on community and the open sharing of co
 
 ### Examples
 
+- [problem decomposition 1](https://editor.p5js.org/enickles/sketches/MjOaXf0V7)
+- [problem decomposition 2](https://editor.p5js.org/enickles/sketches/v_PQyoAZs)
 - [random number generator](https://editor.p5js.org/enickles/sketches/HfM0Bp00r)
 - [opposites: order vs chaos with reset](https://editor.p5js.org/enickles/sketches/VhW7Xwawg)
-- [checking multiple conditions, hover columns](https://editor.p5js.org/enickles/sketches/Wyb-49IsZ)
+- [checking multiple conditions, hover columns](https://editor.p5js.org/enickles/sketches/Wyb-49IsZ) 
+- [another way to draw columns - thanks, Oliver!](https://editor.p5js.org/enickles/sketches/AC_G-E0VY)
 - [Boolean variables with if
   statements](https://editor.p5js.org/enickles/sketches/pIUzGXfhC)
 - [light switch](https://editor.p5js.org/enickles/sketches/Ur_IxdHyA)
