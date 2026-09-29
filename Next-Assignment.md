@@ -1,20 +1,14 @@
 ## Week 5
 * RESOURCES FROM CLASS:
+   * [Counting Columns v Pixels](https://editor.p5js.org/icm4.0/sketches/PTurI-lAo)
+   * [Worksheet Q2] (https://editor.p5js.org/icm4.0/sketches/Pt38Ke7yH)
    * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
    * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
    * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
 
-* REQUIRED ASSESSMENT ON LOOPS (1 of 2):
-   * Location: Common Area outside of Room 426
-   * There is no time-limit, however give yourself at least 30 minutes.
-   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
-   * Available windows of time:
-      * Friday Oct 3 1-4PM
-      * Monday Oct 6 3 - 6PM
-
 * TEST YOURSELF
-   - Complete the [Worksheet](https://docs.google.com/document/d/197gr_uCDPcPRNYUQZ6TzOqQhOUr0EB9H/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   - Complete the [Worksheet](https://docs.google.com/document/d/1xLy3BK2L0ZS0vlUqaBtA3fa3c96gzfQ6/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
 * DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
    * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
