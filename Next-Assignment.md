@@ -1,7 +1,7 @@
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Counting Columns v Pixels](https://editor.p5js.org/icm4.0/sketches/PTurI-lAo)
-   * [Worksheet Q2] (https://editor.p5js.org/icm4.0/sketches/Pt38Ke7yH)
+   * [Worksheet Q2](https://editor.p5js.org/icm4.0/sketches/Pt38Ke7yH)
    * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
    * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
    * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
