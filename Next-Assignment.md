@@ -11,8 +11,8 @@
    - Complete the [Worksheet](https://docs.google.com/document/d/1xLy3BK2L0ZS0vlUqaBtA3fa3c96gzfQ6/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
 * DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
+   * **Take time to name your functions well.** In class we will comment out function calls one at a time and see if we can predict what will stop working.
    * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
-   * Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
    * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
 
 * READ / WATCH
