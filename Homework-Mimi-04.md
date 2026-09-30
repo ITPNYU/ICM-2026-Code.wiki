@@ -43,6 +43,7 @@
 * Shengzhe -- [Week 4 Blog](https://app.notion.com/p/Steven-s-ICM-Blog-Week-4-3ebabbb9195a80e1bedfebee864d0579?source=copy_link), [P5](https://editor.p5js.org/x530312536/sketches/_oFne2K30)
 * Colin [Blog4](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668?source=copy_link)
 * Yulan -- [Blog Week 4](https://app.notion.com/p/ICM-week3-3eba9d86cfd880e2b134cde78c804d74?source=copy_link), [Mushroom](https://editor.p5js.org/YulanS/sketches/VfUTaKjVq)
+* Shuyu --[Blog Week 4](https://app.notion.com/p/Week-4-Blog-3ebc2fddfb2b80b29b1ed3c60455b389?v=3eac2fddfb2b80769a09000ca588c7b3&source=copy_link). [Random Face] (https://editor.p5js.org/LinSHU0901/sketches/enyEYBhlC)
 
 -- any other comments
    
