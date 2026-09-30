@@ -38,6 +38,8 @@
    * Madina -- [Week 4 Blog],[CentralAsianCarpetPattern](https://editor.p5js.org/madina_nyu/sketches/EeC9qWHFy)
    * Liang -- [Week 4 Blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-4-3eadb2bf01c08059991dfd3d7ca738c5?source=copy_link),[Sticky board](https://editor.p5js.org/Liang_hahaha/sketches/AgUEBBvcW)
    * Yuhang Zhang [week4 blog](https://app.notion.com/p/ICM-week4-3e40d66bb9d080888a6af2784ba3bf2d?source=copy_link), [pointppoinntt](https://editor.p5js.org/YuhangZhang116/sketches/nFYvn27U3)
+   * Brooklyn [week4 blog](https://app.notion.com/p/Week-4-3dc65c570df680d4b0c1eab843322145?source=copy_link), [Controlled Chaos](https://editor.p5js.org/Zihuanyang/sketches/LKy8bdzHC)
+
 
 # Week 3
 
