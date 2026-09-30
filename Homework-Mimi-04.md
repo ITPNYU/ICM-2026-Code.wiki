@@ -34,7 +34,7 @@
             Question: 1. When I want shapes/behaviors to change according to both mouseX and mouseY, how to divide up the conditionals? currently I have if (x<400) { if (y<400){do A}; if (y>400){do B} }; else if (x>400) { if (y<400){do C}; if (y>400){do D} }; which feels redundant. Is there a way to simplify this logic? This question is related to my creative assignment. 
             2. As our functions become more complicated, could we clarify when to console.log? eg. inside/ outside a loop, inside/ outside a conditionals. 
    * Shelby -- [Week 4: Alphabet Pattern](https://editor.p5js.org/sa-ITP/sketches/B3G8zzNZC), [expanding on an interesting mistake from the worksheet](https://editor.p5js.org/sa-ITP/sketches/HpvYJFpbN)
-- Doha [blog](https://app.notion.com/p/W4_ICM_OUR-WISH-3eb2ecda61108091b8e0dce0cc7a56d1?source=copy_link) [OUR WISH](https://editor.p5js.org/doha5021dh/sketches/_SZEwE1FB)
+* Doha [blog](https://app.notion.com/p/W4_ICM_OUR-WISH-3eb2ecda61108091b8e0dce0cc7a56d1?source=copy_link) [OUR WISH](https://editor.p5js.org/doha5021dh/sketches/_SZEwE1FB)
 
 
 
