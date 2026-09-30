@@ -28,6 +28,10 @@
 #### Homework Links
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
    * Yuyuan--[ICM Week4](https://app.notion.com/p/Week4-3e733caa0afd80739034f33efcc0457f?source=copy_link),[Bird Patern](https://editor.p5js.org/yj3612/sketches/7B_3e_WKi)
+   * Siyin- [Blog](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.bwr98sr3oj94)
+            [creative- put on your smile](https://editor.p5js.org/ade-triphosphate/sketches/RHvDa-kb6)
+            Question: 1. When I want shapes/behaviors to change according to both mouseX and mouseY, how to divide up the conditionals? currently I have if (x<400) { if (y<400){do A}; if (y>400){do B} }; else if (x>400) { if (y<400){do C}; if (y>400){do D} }; which feels redundant. Is there a way to simplify this logic? This question is related to my creative assignment. 
+
 
 
 -- any other comments
