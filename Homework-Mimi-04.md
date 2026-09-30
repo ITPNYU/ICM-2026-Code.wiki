@@ -28,14 +28,15 @@
 
    *Doha: If shapes follow a clear pattern, you can easily arrange them with a loop. But what if you want to create an irregular arrangement? You can use random(), but then you don't have much control over the composition. Is there a way to use a loop to create irregular positions or shapes while still having control over the result?
   * Colin: A fill effect happens when I change addition to multiplication in line 21 of my FOR Loop link (if(mouseX>=C*20 && mouseX<=C*20+20) -> if(mouseX>=C*20 && mouseX<=C*20*20)) (https://editor.p5js.org/ColinTP/sketches/Vsj2AHJ2a) why does this happen?
+  * Siyin:  Question: 1. When I want shapes/behaviors to change according to both mouseX and mouseY, how to divide up the conditionals? currently I have if (x<400) { if (y<400){do A}; if (y>400){do B} }; else if (x>400) { if (y<400){do C}; if (y>400){do D} }; which feels redundant. Is there a way to simplify this logic? This question is related to my creative assignment. 
+            2. As our functions become more complicated, could we clarify when to console.log? eg. inside/ outside a loop, inside/ outside a conditionals. 
 
 #### Homework Links
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
    * Yuyuan--[ICM Week4](https://app.notion.com/p/Week4-3e733caa0afd80739034f33efcc0457f?source=copy_link),[Bird Patern](https://editor.p5js.org/yj3612/sketches/7B_3e_WKi)
    * Siyin- [Blog](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.bwr98sr3oj94),   
             [creative- all we dreamt of is your smile](https://editor.p5js.org/ade-triphosphate/sketches/VoyqzGZye)
-            Question: 1. When I want shapes/behaviors to change according to both mouseX and mouseY, how to divide up the conditionals? currently I have if (x<400) { if (y<400){do A}; if (y>400){do B} }; else if (x>400) { if (y<400){do C}; if (y>400){do D} }; which feels redundant. Is there a way to simplify this logic? This question is related to my creative assignment. 
-            2. As our functions become more complicated, could we clarify when to console.log? eg. inside/ outside a loop, inside/ outside a conditionals. 
+           
    * Shelby -- [Week 4: Alphabet Pattern](https://editor.p5js.org/sa-ITP/sketches/B3G8zzNZC), [expanding on an interesting mistake from the worksheet](https://editor.p5js.org/sa-ITP/sketches/HpvYJFpbN)
 * Doha [blog](https://app.notion.com/p/W4_ICM_OUR-WISH-3eb2ecda61108091b8e0dce0cc7a56d1?source=copy_link) [OUR WISH](https://editor.p5js.org/doha5021dh/sketches/_SZEwE1FB)
 * Hanna [Week 4 blog](https://app.notion.com/p/Hanna-s-ICM-Blog-Week-4-3eb71b99e40780cda6e3db073972cdd8?source=copy_link) [Pumpkin Parade](https://editor.p5js.org/zw3122/sketches/ifebieshO)
