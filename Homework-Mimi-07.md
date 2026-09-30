@@ -25,7 +25,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   - Isabelle [p5], [[text](url)](https://editor.p5js.org/lwang62/sketches/h4U2lMPlJ)
+   - Isabelle [p5], (url)](https://editor.p5js.org/lwang62/sketches/h4U2lMPlJ)
 
 
 ***
