@@ -1,4 +1,6 @@
 ## Week 5
+* Notes from Class:
+  * [Dave's Notes](https://colonelpanix.notion.site/ICM-Fall-2026-Week-5-Functions-Transformations-Review-2631fa2e49d9818a888bcf74b1b9d6c7?pvs=74)
 * RESOURCES FROM CLASS:
    * [Counting Columns v Pixels](https://editor.p5js.org/icm4.0/sketches/PTurI-lAo)
    * [Worksheet Q2](https://editor.p5js.org/icm4.0/sketches/Pt38Ke7yH)
