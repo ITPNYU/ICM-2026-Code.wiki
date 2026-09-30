@@ -35,7 +35,7 @@
    * Kai -- [Week 4 Blog](https://app.notion.com/p/0923-Week-04-3d281d2cbc2780d59525d1627ab9ba7b?source=copy_link), [Expandaball](https://editor.p5js.org/kc6538/sketches/PtGaSGqUD)
    * Shelia -- [Week 4 Blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [monster teeth](https://editor.p5js.org/Shelia/sketches/iqJbVOTVL) 
    * Pia -- [Week 4 Blog](https://app.notion.com/p/Week-4-For-Loop-3e42f384fa4c80ae8896ff487166c785?source=copy_link),[Aurora](https://editor.p5js.org/PiaCha/full/99SqBZAZH)
-   * Madina -- [Week 4 Blog],[CentralAsianCarpetPattern](https://editor.p5js.org/madina_nyu/sketches/EeC9qWHFy)
+   * Madina -- [Week 4 Blog](https://docs.google.com/presentation/d/10Ee2YpYK4CQPGpx_3AR04-WPaS1ZFrTaqNhjqqMuSfw/edit?usp=sharing),[CentralAsianCarpetPattern](https://editor.p5js.org/madina_nyu/sketches/EeC9qWHFy)
    * Liang -- [Week 4 Blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-4-3eadb2bf01c08059991dfd3d7ca738c5?source=copy_link),[Sticky board](https://editor.p5js.org/Liang_hahaha/sketches/AgUEBBvcW)
    * Yuhang Zhang [week4 blog](https://app.notion.com/p/ICM-week4-3e40d66bb9d080888a6af2784ba3bf2d?source=copy_link), [pointppoinntt](https://editor.p5js.org/YuhangZhang116/sketches/nFYvn27U3)
    * Brooklyn [week4 blog](https://app.notion.com/p/Week-4-3dc65c570df680d4b0c1eab843322145?source=copy_link), [Controlled Chaos](https://editor.p5js.org/Zihuanyang/sketches/LKy8bdzHC)
