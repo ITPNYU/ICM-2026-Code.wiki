@@ -32,6 +32,7 @@
             [creative- all we dreamt of is your smile](https://editor.p5js.org/ade-triphosphate/sketches/VoyqzGZye)
             Question: 1. When I want shapes/behaviors to change according to both mouseX and mouseY, how to divide up the conditionals? currently I have if (x<400) { if (y<400){do A}; if (y>400){do B} }; else if (x>400) { if (y<400){do C}; if (y>400){do D} }; which feels redundant. Is there a way to simplify this logic? This question is related to my creative assignment. 
             2. As our functions become more complicated, could we clarify when to console.log? eg. inside/ outside a loop, inside/ outside a conditionals. 
+    * Shelby -- [Week 4. Pattern] (https://editor.p5js.org/sa-ITP/sketches/B3G8zzNZC), [expanding on an interesting mistake from the worksheet] (https://editor.p5js.org/sa-ITP/sketches/HpvYJFpbN)
 
 
 
