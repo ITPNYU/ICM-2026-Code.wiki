@@ -27,6 +27,8 @@
    * Yuyuan: For worksheet Q2(a), I was trying to skip column #7. I expected the 7th row to be skipped when columnN == 7 and on == false, but instead, nothing was displayed. Here is my [incorrect code](https://editor.p5js.org/yj3612/sketches/AHcIF-LEU) .
 
    *Doha: If shapes follow a clear pattern, you can easily arrange them with a loop. But what if you want to create an irregular arrangement? You can use random(), but then you don't have much control over the composition. Is there a way to use a loop to create irregular positions or shapes while still having control over the result?
+  * Colin: There's a fill effect when I change addition to multiplication in line 21 in my FOR Loop link (if(mouseX>=C*20 && mouseX<=C*20+20) -> if(mouseX>=C*20 && mouseX<=C*20*20)) [https://editor.p5js.org/ColinTP/sketches/Vsj2AHJ2a]. why does this happen?
+
 #### Homework Links
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
    * Yuyuan--[ICM Week4](https://app.notion.com/p/Week4-3e733caa0afd80739034f33efcc0457f?source=copy_link),[Bird Patern](https://editor.p5js.org/yj3612/sketches/7B_3e_WKi)
