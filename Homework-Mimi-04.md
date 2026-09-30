@@ -25,6 +25,7 @@
    * Shelby: For the 'while' loop, why did I have to put the c variable's initial value where I did (line 35), instead of where I originally thought I should put it (in the setup loop on line 26)? https://editor.p5js.org/sa-ITP/sketches/tocpUSo5X 
    * Kate: I have a [question on my blog](https://app.notion.com/p/kateju/ICM-Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link#3e83d290f794808f9727dd6545f0d484) about which way of writing code is better
    * Yuyuan: For worksheet Q2(a), I was trying to skip column #7. I expected the 7th row to be skipped when columnN == 7 and on == false, but instead, nothing was displayed. Here is my [incorrect code](https://editor.p5js.org/yj3612/sketches/AHcIF-LEU) .
+-Doha: If shapes follow a clear pattern, you can easily arrange them with a loop. But what if you want to create an irregular arrangement? You can use random(), but then you don't have much control over the composition. Is there a way to use a loop to create irregular positions or shapes while still having control over the result?
 #### Homework Links
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-4-Repetition-3e83d290f79480d1b0b0dfe5a007af95?source=copy_link), [Tomato farm](https://editor.p5js.org/kakateju/sketches/DXJ8xcLqs) 
    * Yuyuan--[ICM Week4](https://app.notion.com/p/Week4-3e733caa0afd80739034f33efcc0457f?source=copy_link),[Bird Patern](https://editor.p5js.org/yj3612/sketches/7B_3e_WKi)
@@ -33,6 +34,7 @@
             Question: 1. When I want shapes/behaviors to change according to both mouseX and mouseY, how to divide up the conditionals? currently I have if (x<400) { if (y<400){do A}; if (y>400){do B} }; else if (x>400) { if (y<400){do C}; if (y>400){do D} }; which feels redundant. Is there a way to simplify this logic? This question is related to my creative assignment. 
             2. As our functions become more complicated, could we clarify when to console.log? eg. inside/ outside a loop, inside/ outside a conditionals. 
    * Shelby -- [Week 4: Alphabet Pattern](https://editor.p5js.org/sa-ITP/sketches/B3G8zzNZC), [expanding on an interesting mistake from the worksheet](https://editor.p5js.org/sa-ITP/sketches/HpvYJFpbN)
+- Doha [blog](https://app.notion.com/p/W4_ICM_OUR-WISH-3eb2ecda61108091b8e0dce0cc7a56d1?source=copy_link) [OUR WISH](https://editor.p5js.org/doha5021dh/sketches/_SZEwE1FB)
 
 
 
