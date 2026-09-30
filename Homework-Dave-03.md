@@ -35,7 +35,7 @@
    * Kai -- [Week 4 Blog](https://app.notion.com/p/0923-Week-04-3d281d2cbc2780d59525d1627ab9ba7b?source=copy_link), [Expandaball](https://editor.p5js.org/kc6538/sketches/PtGaSGqUD)
    * Shelia -- [Week 4 Blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [monster teeth](https://editor.p5js.org/Shelia/sketches/iqJbVOTVL) 
    * Pia -- [Week 4 Blog](https://app.notion.com/p/Week-4-For-Loop-3e42f384fa4c80ae8896ff487166c785?source=copy_link),[Aurora](https://editor.p5js.org/PiaCha/full/99SqBZAZH)
-   * Madina -- [Week 4 Blog],[CentralAsianCarpetPattern](https://editor.p5js.org/madina_nyu/sketches/1gufEn6V5)
+   * Madina -- [Week 4 Blog],[CentralAsianCarpetPattern](https://editor.p5js.org/madina_nyu/sketches/EeC9qWHFy)
    * Liang -- [Week 4 Blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-4-3eadb2bf01c08059991dfd3d7ca738c5?source=copy_link),[Sticky board](https://editor.p5js.org/Liang_hahaha/sketches/AgUEBBvcW)
 
 # Week 3
