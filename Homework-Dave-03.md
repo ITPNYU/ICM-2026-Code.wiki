@@ -37,6 +37,7 @@
    * Pia -- [Week 4 Blog](https://app.notion.com/p/Week-4-For-Loop-3e42f384fa4c80ae8896ff487166c785?source=copy_link),[Aurora](https://editor.p5js.org/PiaCha/full/99SqBZAZH)
    * Madina -- [Week 4 Blog],[CentralAsianCarpetPattern](https://editor.p5js.org/madina_nyu/sketches/EeC9qWHFy)
    * Liang -- [Week 4 Blog](https://app.notion.com/p/Intro-to-Comp-Media-Week-4-3eadb2bf01c08059991dfd3d7ca738c5?source=copy_link),[Sticky board](https://editor.p5js.org/Liang_hahaha/sketches/AgUEBBvcW)
+   * Yuhang Zhang [week4 blog], [pointppoinntt](https://editor.p5js.org/YuhangZhang116/sketches/nFYvn27U3)
 
 # Week 3
 
