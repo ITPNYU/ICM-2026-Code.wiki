@@ -10,7 +10,7 @@
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
 
 * TEST YOURSELF
-   - Complete the [Worksheet]()
+   - Complete the [Worksheet](https://docs.google.com/document/d/1GJXDSOT9QWC7dXD2CtLb_91TaptFWrfe/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
 
 * DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
    * **Take time to name your functions well.** In class we will comment out function calls one at a time and see if we can predict what will stop working.
