@@ -22,8 +22,7 @@
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
-        Qinjie:For the worksheet Q3(Create a grid of 100 cells that turn red when you hover over them)
-               The first row of my grid never works, and I have no idea why.
+      * Qinjie:For the worksheet Q3(Create a grid of 100 cells that turn red when you hover over them),the first row of my grid never works, and I have no idea why.
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
