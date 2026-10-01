@@ -32,6 +32,7 @@
    - Zoe Zhou -- [Week4 BLOG](https://held-kilometer-678.notion.site/Week4-7185d5966185829cb09001139de83267), [Portrait](https://editor.p5js.org/zy13140119008/sketches/ADMpM73UP)
   - Jiani Wu -- [Week4 BLOG](https://app.notion.com/p/Week4-3ec966f7ab2e806a8316de8b23a49f46?source=copy_link), [Portrait](https://editor.p5js.org/jw10271/sketches/wIuCpNq7L)
   - Leyto -- [week4 blog](https://app.notion.com/p/[week4](https://app.notion.com/p/week4-3ecf18411fac80a5a55bf735dbd0684f?source=copy_link)-3ecf18411fac80a5a55bf735dbd0684f?source=copy_link),[pattern](https://editor.p5js.org/Leyto0325/sketches/tisoRARFx)
+  - Qinjie -- [week4 blog](https://aquatic-parcel-29f.notion.site/Week4-3ecb2b9f19b780348465cf3eecf2b465),[portrait](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq)
 
 ***
 
