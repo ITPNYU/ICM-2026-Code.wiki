@@ -29,7 +29,7 @@
    - You Wenjing, [portrait](https://editor.p5js.org/Jocelyn678/sketches/N6zoMcexM)
    - Samuel Goldman -- [Week 4: Blog Post](https://wp.nyu.edu/samuelgoldman/week-4-intro-to-comp-media/), [Sketch A](https://editor.p5js.org/samuelgoldman/sketches/vGNOLKoEo), [Sketch B](https://editor.p5js.org/samuelgoldman/sketches/iBYfG2-vd)
    - Bruce [Blog](https://app.notion.com/p/Week-4-Blog-3eced30db346804a96fac874739df2bc?source=copy_link) [Pattern](https://editor.p5js.org/Bruce04117/sketches/VvykFYqfi)
-
+   - Zoe Zhou -- [Week4 BLOG](https://held-kilometer-678.notion.site/Week4-7185d5966185829cb09001139de83267), [Portrait](https://editor.p5js.org/zy13140119008/sketches/ADMpM73UP)
 
 
 ***
