@@ -62,7 +62,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   - Isabelle [p5], (url)](https://editor.p5js.org/lwang62/sketches/h4U2lMPlJ)
+   - Isabelle [p5], ([url](https://editor.p5js.org/lw3981/sketches/YiXO-FTCS))]
    - You Wenjing, [portrait](https://editor.p5js.org/Jocelyn678/sketches/N6zoMcexM)
    - Samuel Goldman -- [Week 4: Blog Post](https://wp.nyu.edu/samuelgoldman/week-4-intro-to-comp-media/), [Sketch A](https://editor.p5js.org/samuelgoldman/sketches/vGNOLKoEo), [Sketch B](https://editor.p5js.org/samuelgoldman/sketches/iBYfG2-vd)
    - Bruce [Blog](https://app.notion.com/p/Week-4-Blog-3eced30db346804a96fac874739df2bc?source=copy_link) [Pattern](https://editor.p5js.org/Bruce04117/sketches/VvykFYqfi)
