@@ -33,7 +33,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Colin -- [CTP BLOG W5](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668?source=copy_link)
-   * Yuyuan --[ICM BolG](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link),[reorganized code](https://editor.p5js.org/yj3612/sketches/_tFJnv8T0)
+   * Yuyuan --[ICM Bolg](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link),[reorganized code](https://editor.p5js.org/yj3612/sketches/_tFJnv8T0)
 ***
 
 ## Week 4
