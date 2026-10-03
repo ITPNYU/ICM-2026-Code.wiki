@@ -28,6 +28,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   * Yuyuan -- For worksheet Q3 ,Why can a function return  result of an operation, such as a + b, directly without first creating a variable such as Sum? [Detailed question in blog](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
