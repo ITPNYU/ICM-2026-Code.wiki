@@ -35,7 +35,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Colin -- [CTP BLOG W5](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668?source=copy_link)
    * Yuyuan --[ICM Bolg](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link),[reorganized code](https://editor.p5js.org/yj3612/sketches/_tFJnv8T0)
-   * Kate -- [Blog](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link), [Tomato] (https://editor.p5js.org/kakateju/sketches/1BBHh_LmF)
+   * Kate -- [Blog](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link), [Tomato](https://editor.p5js.org/kakateju/sketches/1BBHh_LmF)
 ***
 
 ## Week 4
