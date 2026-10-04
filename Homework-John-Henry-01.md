@@ -14,7 +14,7 @@
 - [Week 1 • Sept 14 • Introduction and Drawing in p5.js](#week-1--sept-14--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 21 • Animation with Variables](#week-2--sept-21--animation-with-variables)
 - [Week 3 • Sept 28 • Interaction with Conditionals](#week-3--sept-28--interaction-with-conditionals)
-- Week 4 • Oct 5 • Repetition with Loops
+- [Week 4 • Oct 5 • Repetition with Loops](#week-4--oct-5--repetition-with-loops)
 - Week 5 • Oct 14 • Organization with Functions
 - Week 6 • Oct 19 • More Repetition with Classes
 - Week 7 • Oct 26 • The DOM: HTML and CSS
@@ -285,4 +285,57 @@ Grouping variables into object literals and passing to functions as parameter va
     - ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
   - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
+
+# --
+
+## Week 4 • Oct 5 • Repetition with Loops
+
+### In class:
+
+- Review worksheet
+- Share our homework
+- Review conditional statements
+- Introduction to loops
+- Preview of functions
+
+### Examples :
+
+- [Future Sketches - Exploring the essence of code as a creative medium](https://www.media.mit.edu/groups/future-sketches/overview/)
+- [aperiodic monotile hatviz h7h8 - sketch](https://editor.p5js.org/jht9629-nyu/sketches/U03P1q0bJ)
+  - [aperiodic-monotile-animation video](https://jht1493.net/MoGallery/mov/aperiodic-monotile-animation.mp4)
+  - [An aperiodic monotile - article](https://cs.uwaterloo.ca/~csk/hat/)
+  - [03-jht-hatviz - sketch](https://editor.p5js.org/jht9629-nyu/sketches/7hzeHDSIl)
+- [truchet tiles pause](https://editor.p5js.org/jht9629-nyu/sketches/ZU4qwXI2E)
+- [maze spin in p5VideoKit](https://jht1493.net/p5VideoKit/demo/index.html)
+- [Recommended by Ellen](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#examples-3)
+  - [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/) ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE))
+  - [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1)
+  - [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/)
+
+What could the code look like?
+
+### Patterns with Loops
+
+- Resources :
+  - [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/04_loops.md)
+  - [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+  - [p5 Tutorial: A Field Guide to Debugging](https://archive.p5js.org/learn/debugging.html)
+  - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 4 Worksheet](https://docs.google.com/document/d/1-5bSEtSfnXZV3xoWD4TT0st_lb1PbqES/edit#heading=h.rt60cb35rcc)
+- CREATE • PATTERNS
+  - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge.
+  - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
+  - Think about how you can tell the unique story of the pattern using code.
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
+- WATCH
+  - [Coding Train Videos 5.1 - Function Basics](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)
+  - [Coding Train Videos 5.2 - Function Parameters and Arguments](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/2-arguments)
+  - [Coding Train Videos 5.3 - Functions & Return](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/3-return)
+  - [Coding Train Videos 7.1 - Arrays](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays)
+  - [Coding Train Videos 7.2 - Arrays and Loops](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/2-arrays-loops)
+    - ~55 min  | **Watch with active attention. Take notes. Exclusive focus - no multitasking.**
 
