@@ -29,11 +29,13 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    * Yuyuan -- For worksheet Q3 ,Why can a function return  result of an operation, such as a + b, directly without first creating a variable such as Sum? [Detailed question in blog](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link)
+   * Kate - [Question regarding flickering tomato](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link#3ef3d290f79480ae8a30ca5bcd30450b), [Question regardindg bouncing ball](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link#3ef3d290f79480888771ee5a0cf1a79a)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Colin -- [CTP BLOG W5](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668?source=copy_link)
    * Yuyuan --[ICM Bolg](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link),[reorganized code](https://editor.p5js.org/yj3612/sketches/_tFJnv8T0)
+   * Kate -- [Blog](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link), [Tomato] (https://editor.p5js.org/kakateju/sketches/1BBHh_LmF)
 ***
 
 ## Week 4
