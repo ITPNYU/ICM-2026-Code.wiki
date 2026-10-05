@@ -11,7 +11,7 @@
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
-* DO: LIVE-CODE A THING. 
+* DO: BREAK YOUR CODE 
    * Prepare a 5-minute live coded demo of your sketch.
    * Make at least 3 code changes during your demo that helps you (and us) understand what is making this 
    * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch.
