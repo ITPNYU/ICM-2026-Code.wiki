@@ -13,7 +13,7 @@
 
 * DO: BREAK YOUR CODE 
    * Prepare a 5-minute live coded demo of your sketch.
-   * Make at least 3 code changes during your demo that helps you (and us) understand what is making this 
+   * Make 3 code changes during your demo that helps you (and us) understand what is making this 
    * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch.
    * Articulate a question you have or someone might have about how it works: Why does it...? How does it...? What about this is making...?
    * Picking a single line of code to unpack is A-OK! In fact it's preferable.
