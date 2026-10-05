@@ -328,7 +328,9 @@ The field of creative technology thrives on community and the open sharing of co
   - [Flatten Loops](https://editor.p5js.org/subairui/sketches/t76wG-PTQ)
   - [Arranging rectangles into a triangle](https://editor.p5js.org/subairui/sketches/4625L1_D6)
   - [While Loop and for loop](https://p5js.org/reference/p5/while/)
-- Extra! [Bubble Sort ASMR | Cozy Generated Sorting Sounds](https://www.youtube.com/watch?v=JxQsidfaDY4) (we'll start arrays next week)
+- Extra! 
+  - Working with multiple [JavaScript Files in the p5.js Web Editor](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/4-editor-js-files)
+  - [Bubble Sort ASMR | Cozy Generated Sorting Sounds](https://www.youtube.com/watch?v=JxQsidfaDY4) (we'll start arrays next week)
 
 ### Examples
 
