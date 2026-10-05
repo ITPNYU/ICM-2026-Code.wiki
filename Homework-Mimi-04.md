@@ -36,7 +36,7 @@
    * Colin -- [CTP BLOG W5](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668?source=copy_link)
    * Yuyuan --[ICM Bolg](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link),[reorganized code](https://editor.p5js.org/yj3612/sketches/_tFJnv8T0)
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link), [Tomato](https://editor.p5js.org/kakateju/sketches/1BBHh_LmF)
-   *Doha --[Blog](https://app.notion.com/p/W5_ICM_From-Line-298-to-Line-169-3f02ecda6110800e8d89d93619163b2b?source=copy_link),[Self-Portrait Revision](https://editor.p5js.org/doha5021dh/sketches/oFdADs0Eo)
+   * Doha -- [Blog](https://app.notion.com/p/W5_ICM_From-Line-298-to-Line-169-3f02ecda6110800e8d89d93619163b2b?source=copy_link),[Self-Portrait Revision](https://editor.p5js.org/doha5021dh/sketches/oFdADs0Eo)
 ***
 
 ## Week 4
