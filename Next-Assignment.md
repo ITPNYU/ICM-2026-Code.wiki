@@ -13,8 +13,8 @@
 
 * DO: BREAK YOUR CODE 
    * Prepare a 5-minute live coded demo of your sketch.
-   * Make 3 code changes during your demo that helps you (and us) understand what is making this 
-   * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch.
+   * Make 3 code changes during your demo that help you (and us) understand what makes your sketch work the way it does. 
+   * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch that is interesting to you.
    * Articulate a question you have or someone might have about how it works: Why does it...? How does it...? What about this is making...?
    * Picking a single line of code to unpack is A-OK! In fact it's preferable.
    * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
