@@ -81,7 +81,7 @@
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
-## Week 5 (Oct 6)
+# Week 5 (Oct 6)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/15lYgsMF9vXZHM_EynV3ovcrxMJXIN22R/edit#heading=h.gjdgxs)
