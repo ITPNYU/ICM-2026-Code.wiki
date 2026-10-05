@@ -322,8 +322,13 @@ The field of creative technology thrives on community and the open sharing of co
 
 - [Week 4 Syllabus
   Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/04_loops.md)
-- [Nested For Loop Visualization Designed and Coded by Roy
-  Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+- p5 Reference: [for loop](https://p5js.org/reference/p5/for/) and [while loop](https://p5js.org/reference/p5/while/)
+- Recent ICM Help Session (thank you, Bairui!):
+  - [Nested loops](https://editor.p5js.org/subairui/sketches/SdlPGCM5W)
+  - [Flatten Loops](https://editor.p5js.org/subairui/sketches/t76wG-PTQ)
+  - [Arranging rectangles into a triangle](https://editor.p5js.org/subairui/sketches/4625L1_D6)
+  - [While Loop and for loop](https://p5js.org/reference/p5/while/)
+- Extra! [Bubble Sort ASMR | Cozy Generated Sorting Sounds](https://www.youtube.com/watch?v=JxQsidfaDY4) (we'll start arrays next week)
 
 ### Examples
 
