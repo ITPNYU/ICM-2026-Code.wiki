@@ -308,3 +308,65 @@ The field of creative technology thrives on community and the open sharing of co
     Loop](https://www.pattvira.com/intro-to-creative-coding/nested-loop), [2D
     Grid with Nested
     Loop](https://www.pattvira.com/coding-tutorials/v/2d-grid-nested-loop) ~28min
+
+## Week 4 • Oct 5 • Repetition with Loops
+
+### In class
+
+- Share our homework
+- More with conditional statements
+- Introduction to loops
+- Creative coding examples
+
+### Resources
+
+- [Week 4 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/04_loops.md)
+- [Nested For Loop Visualization Designed and Coded by Roy
+  Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+
+### Examples
+
+- [toggle light switch](https://editor.p5js.org/enickles/sketches/Ur_IxdHyA)
+- [bouncing ball](https://editor.p5js.org/enickles/sketches/QRCiSkAyf)
+- [anatomy of a for loop](https://editor.p5js.org/enickles/sketches/waJZquqcO)
+- [drawing columns with a for loop - counting by columns](https://editor.p5js.org/enickles/sketches/okJ4DkOxX)
+- [drawing columns with a for loop - counting by pixels](https://editor.p5js.org/enickles/sketches/Vs9qkUPvt)
+- [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/)
+  ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital
+  by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) |
+  [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by
+  Dave
+  Whyte](https://feralfile.com/explore/series/shimmer-2nu?viewMode=Grid)
+  | [Quarantena generativa {2020} by Anna
+  Carreras](https://www.annacarreras.com/quarantena-generativa/) | [おかず / Okazz](https://x.com/okazz_)
+
+### Assignment due the night before our next class (DUE NEXT TUESDAY)
+
+- PRACTICE • [Week 4 Worksheet](https://docs.google.com/document/d/166JMWjlSWV9QBui_7pIYdzEpUBD79TSUK6AZ634_U4I/edit?tab=t.0)
+- CREATE • PATTERNS
+  - We humans have a tendency to look for patterns everywhere. We see patterns
+    in nature and on the urban streets of New York. We rely on patterns we’ve
+    detected in life to make predictions and acquire knowledge. Computation is
+    all about patterns.
+  - Observe, both outside (your surroundings) and inside (your history of
+    thoughts and feelings), make a sketch about a specific pattern you find.
+  - Get creative. Think about how you can tell the unique story of the pattern
+    using code.
+  - Submit on [our assignment form](https://forms.gle/zhjy1qiPfzH5SvqG6).
+- WATCH
+  - [Coding Train Videos
+    5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about functions and [Videos
+    7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about arrays ~55min
+  - Optional: Patt Vira’s tutorials on
+      [Function](https://www.pattvira.com/intro-to-creative-coding/function),
+      [Array](https://www.pattvira.com/intro-to-creative-coding/array), and
+      [Changing Size of Array](https://www.pattvira.com/intro-to-creative-coding/changing-size-of-array) ~28min
+  - [A Brief Introduction to Debugging Parts
+    1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these
+    tips are universal for all programming languages!) ~15min
+- READ • p5 Tutorial: [A Field Guide to
+  Debugging](https://archive.p5js.org/learn/debugging.html)
+- NEXT WEEK: We meet on **Wednesday, Oct 14** because Monday is a holiday
