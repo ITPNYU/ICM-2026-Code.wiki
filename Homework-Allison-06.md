@@ -119,11 +119,11 @@ Optional: [Week 4 worksheet](https://drive.google.com/drive/folders/1kbK2lLtg2kc
 ### Inspiration
 
 * [10 PRINT](https://www.youtube.com/watch?v=m9joBLOZVEo) ([Shiffman's sample implementations in p5.js](https://gist.github.com/shiffman/e683b93f5600dbb7495f)); ([video by Casey Reas](http://reas.com/yesno_s2/))
-* [Casey Reas Process 6](http://reas.com/p6_images1_p/)
+* [Casey Reas' Process works](https://reas.com/process)
 * [Gerhard Richter Color
-  Charts](https://www.gerhard-richter.com/en/art/paintings/abstracts/colour-charts-12)
+  Charts](https://www.sothebys.com/en/articles/4096-farben)
 * [Taroko Gorge by Nick Montfort](http://nickm.com/taroko_gorge/)
-* [Repetition with variation mood board](https://www.google.com/search?q=repetition+with+variation&safe=off&source=lnms&tbm=isch).
+* [Manfred Mohr's Cubic Limit](https://www.emohr.com/ww4_out.html)
 * [Vera Molnar](https://web.archive.org/web/20190829030707/http://www.seniorandshopmaker.com/exhibitions/2015/3/18/vera-molnar-regarding-the-infinite)
 
 ### Read and watch for next week
