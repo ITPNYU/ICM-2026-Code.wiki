@@ -81,4 +81,26 @@
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
+## Week 5 (Oct 6)
+
+* TEST YOURSELF
+   - Complete the [Worksheet](https://docs.google.com/document/d/15lYgsMF9vXZHM_EynV3ovcrxMJXIN22R/edit#heading=h.gjdgxs)
+
+* DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
+   * **Take time to name your functions well.** In class we will comment out function calls one at a time and see if we can predict what will stop working.
+   * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
+   * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
+
+* READ / WATCH
+   - [Video 2.3 on JavaScript Object Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY&t=148s) (~10m)
+   - [Videos 6.1-6.3, 7.1-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro)(~2h)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
                                                                                                                      
