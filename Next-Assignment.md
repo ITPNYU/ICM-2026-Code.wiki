@@ -13,9 +13,9 @@
 
 * DO: BREAK YOUR CODE 
    * Prepare a 5-minute live code demo of your sketch. No reading from a script.
+   * Identify 1-2 lines of code that are responsible for some aspect of your sketch that is interesting to you.
    * Make 3 code changes during your demo to change its behavior. 
       * Explain what the code you're about to change does before you change it. 
-   * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch that is interesting to you.
    * See if you discover something interesting along the way.
    * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
    * OPTIONS FOR WHAT TO DO:
