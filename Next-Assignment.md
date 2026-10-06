@@ -12,12 +12,12 @@
    * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
 * DO: BREAK YOUR CODE 
-   * Prepare a 5-minute live code demo of your sketch.
-   * Make 3 code changes during your demo to change its behavior. Explain what the code you're about to change does before you change it. 
+   * Prepare a 5-minute live code demo of your sketch. No reading from a script.
+   * Make 3 code changes during your demo to change its behavior. 
+      * Explain what the code you're about to change does before you change it. 
    * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch that is interesting to you.
    * See if you discover something interesting along the way.
    * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
-   * No reading from notes.
    * OPTIONS FOR WHAT TO DO:
       * Take this opportunity to clean-up your code. You don’t even need to add any functionality!
          * Add descriptive comments.
