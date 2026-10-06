@@ -38,6 +38,7 @@
    * Mason -- [Week 5 Blog](https://app.notion.com/p/[Week5](https://app.notion.com/p/Week5-3e7d91e0118a80fd93b2d6c0a895bad8?source=copy_link)-3e7d91e0118a80fd93b2d6c0a895bad8?source=copy_link), [Night House](https://editor.p5js.org/Masonli1203/sketches/fWmhhVrDx)
 * Riya -- [Ratlantic Avenue](https://editor.p5js.org/RiyaLalchandani/sketches/3vkowS0yK)
 * Jin -- [Week 5 blog](https://docs.google.com/document/d/1c8sTumRmXA9KRdJSx3D0KgtkuLjNEllMvjUBfHcgSj0/edit?tab=t.0)
+* Brooklyn -- [Week 5 blog](https://app.notion.com/p/Week-5-3dc65c570df680e59c99d8de523b49ca?source=copy_link)
 ***
 
 
