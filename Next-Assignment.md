@@ -12,7 +12,7 @@
    * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
 * DO: BREAK YOUR CODE 
-   * Prepare a 5-minute live coded demo of your sketch.
+   * Prepare a 5-minute live code demo of your sketch.
    * Make 3 code changes during your demo that help you (and us) understand what makes your sketch work the way it does. 
    * Zero in on the 1-2 lines of code that are responsible for some aspect of your sketch that is interesting to you.
    * Articulate a question you have or someone might have about how it works: Why does it...? How does it...? What about this is making...?
