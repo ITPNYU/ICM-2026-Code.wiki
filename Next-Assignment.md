@@ -11,13 +11,15 @@
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
-* DO: BREAK YOUR CODE 
-   * Prepare a 5-minute live code demo of your sketch. No reading from a script.
-   * Identify 1-2 lines of code that are responsible for some aspect of your sketch that is interesting to you.
-   * Make 3 code changes during your demo to change their behavior. 
+* DO: DISCOVER SOMETHING IN YOUR CODE
+   * Prepare a 5-minute live code demo of your sketch.
+      * Handwritten notes are ok, but pls don't read from a script.
+   * Take something you've already done.
+   * Make changes to it until you feel like you've discovered something that perhaps also deepens your understanding.
+   * Retrace your steps so you can walk us through how you made your discovery.
       * Explain what the code does before you change it. 
-      * Explain the change as best you can.
-   * See if you discover something interesting along the way.
+      * Think about why the change has the effect that it does.
+   * Focus on just a few lines of code. (It could be just 1!)
    * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
    * OPTIONS FOR WHAT TO DO:
       * Take this opportunity to clean-up your code. You don’t even need to add any functionality!
