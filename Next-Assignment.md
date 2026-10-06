@@ -19,10 +19,12 @@
    * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
    * No reading from notes.
    * OPTIONS FOR WHAT TO DO:
-      * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
+      * Take this opportunity to clean-up your code. You don’t even need to add any functionality!
          * Add descriptive comments.
-         * Carefully name your variables and functions. 
-         * Remove unnecessary repetition.
+         * Name your variables and functions to reflect what they represent and do in your sketch.
+         * Replace in-line calculations with named variables: e.g. width/10 --> w
+         * Organize and modularize your code with functions.
+         * Remove unnecessary repetition with variables and reusable functions.
       * Mash up a couple of your past assignments into a new sketch.
       * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
       * IF you are already working with classes/objects and arrays:
