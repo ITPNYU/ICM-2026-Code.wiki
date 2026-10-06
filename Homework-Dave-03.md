@@ -39,6 +39,7 @@
 * Riya -- [Ratlantic Avenue](https://editor.p5js.org/RiyaLalchandani/sketches/3vkowS0yK)
 * Jin -- [Week 5 blog](https://docs.google.com/document/d/1c8sTumRmXA9KRdJSx3D0KgtkuLjNEllMvjUBfHcgSj0/edit?tab=t.0)
 * Brooklyn -- [Week 5 blog](https://app.notion.com/p/Week-5-3dc65c570df680e59c99d8de523b49ca?source=copy_link)
+* Shelia -- [Week 5 blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [kaleidoscope](https://editor.p5js.org/Shelia/sketches/sseMVSAFL)
 ***
 
 
