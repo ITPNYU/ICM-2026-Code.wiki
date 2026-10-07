@@ -30,7 +30,7 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    * Yuyuan -- For worksheet Q3 ,Why can a function return  result of an operation, such as a + b, directly without first creating a variable such as Sum? [Detailed question in blog](https://app.notion.com/p/Week5-3ed33caa0afd80da8b1ec81836542720?source=copy_link)
    * Kate - [Question regarding flickering tomato](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link#3ef3d290f79480ae8a30ca5bcd30450b), [Question regardindg bouncing ball](https://app.notion.com/p/kateju/Week-5-Class-elegant-code-and-animation-3ed3d290f7948033af7ee8954bafbc05?source=copy_link#3ef3d290f79480888771ee5a0cf1a79a)
-  * Colin - Is is possible to have a specific thing occur when TWO keys are pressed at once? (if (key === 's' && key ==='d'){...)
+  * Colin - Is is possible to have a specific thing occur when TWO keys are pressed at once? (if (key === 's' && key ==='d'){...) [Snake Sketch](https://editor.p5js.org/ColinTP/sketches/f-zFs537D) & [Pre Snake Sketch](https://editor.p5js.org/ColinTP/sketches/Rj6ZcDOcp)
   * Shelby - in [this sketch](https://editor.p5js.org/sa-ITP/sketches/5nwRJVUbE), I was hoping to be able to use a variable from my 'for' loop in another function, BECAUSE I was using the function inside the for loop - but I had an error. What am I misunderstanding? 
 
 #### Homework Links
