@@ -41,6 +41,7 @@
    * Shelby -- [Homework](https://editor.p5js.org/sa-ITP/sketches/dQDtVaH8Z)
    * Shengzhe -- [Work](https://editor.p5js.org/x530312536/sketches/cj-qMLcO9)
    * Hanna -- [Homework](https://editor.p5js.org/zw3122/sketches/747LcwAfr)
+   * Yulan -- [Bunny](https://editor.p5js.org/YulanS/sketches/-d1kkTQCG)
 ***
 
 
