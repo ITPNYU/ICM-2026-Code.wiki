@@ -15,8 +15,8 @@
    * Prepare a 5-minute live code demo of your sketch.
       * Handwritten notes are ok, but pls don't read from a script.
    * Take something you've already done.
-   * Make changes to it until you feel like you've discovered something that perhaps also deepens your understanding.
-   * Retrace your steps so you can walk us through how you made your discovery.
+   * Make changes to it until you feel like you've discovered something that also deepens your understanding of the code.
+   * Make at least 3 code changes to walk us through how you made your discovery.
       * Explain what the code does before you change it. 
       * Think about why the change has the effect that it does.
    * Focus on just a few lines of code. (It could be just 1!)
