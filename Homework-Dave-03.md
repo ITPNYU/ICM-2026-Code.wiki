@@ -45,6 +45,7 @@
 * Yuhang Zhang -- [Catch the Spider](https://editor.p5js.org/YuhangZhang116/sketches/cK7o4Atwm)
 * Hailey Park -- [Week5](https://app.notion.com/p/Week-5-3f2397d761ad80829cfbfa03f6e58eb1?source=copy_link), [Be here now](https://editor.p5js.org/hp3062/sketches/EWusnjWsM)
 * Madina -- [Week 5 Blog](https://docs.google.com/presentation/d/10Ee2YpYK4CQPGpx_3AR04-WPaS1ZFrTaqNhjqqMuSfw/edit?usp=sharing), [Carpet Sketch](https://editor.p5js.org/madina_nyu/sketches/EModq0Ha_)
+* Kai -- [Week 5 Blog](https://app.notion.com/p/0930-Week-05-3d281d2cbc2780be902ceeca382ef413?source=copy_link), [Whack A Mole](https://editor.p5js.org/kc6538/sketches/tyjZ0wKf3)
 
 
 
