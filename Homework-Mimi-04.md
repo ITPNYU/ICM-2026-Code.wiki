@@ -44,6 +44,7 @@
    * Shengzhe -- [Work](https://editor.p5js.org/x530312536/sketches/cj-qMLcO9)
    * Hanna -- [Homework](https://editor.p5js.org/zw3122/sketches/747LcwAfr)
    * Yulan -- [Bunny](https://editor.p5js.org/YulanS/sketches/-d1kkTQCG)
+   * Siyin-- [Self-Portrait] (https://editor.p5js.org/ade-triphosphate/sketches/et3tJ_qpk);     [Blog- see tab "week 5" and "week 6"](https://docs.google.com/document/d/1EzAq50CZRsU00Hcux8c2xZc7QyTFG2oezqFLotUgDQA/edit?tab=t.yeu1nrz6zv3x)
 ***
 
 
