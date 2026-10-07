@@ -11,7 +11,7 @@
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
-* DO: DISCOVER SOMETHING IN YOUR CODE
+* DO: BREAK YOUR CODE TO DISCOVER SOMETHING
    * Prepare a 5-minute live code demo of your sketch.
       * Handwritten notes are ok, but pls don't read from a script.
    * Take something you've already done.
