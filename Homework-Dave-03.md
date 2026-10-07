@@ -42,7 +42,7 @@
 * Shelia -- [Week 5 blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [kaleidoscope](https://editor.p5js.org/Shelia/sketches/sseMVSAFL)
 * Alex -- [Week 5 Blog](https://chisel-notebook-1aa.notion.site/Week-5-Blog-3ea95f6db7328044b91cff80d07562a4?source=copy_link), [Goldfish](https://editor.p5js.org/rootallroot/sketches/cZLs0rKzu) 
 * Pia -- [Week5](https://app.notion.com/p/Week-5-Function-3eb2f384fa4c80df8a90eea95402f516?source=copy_link), [Sun, Earth and Moon](https://editor.p5js.org/PiaCha/full/yvdgI6vX7)
-***
+* Yuhang Zhang -- [Catch the Spider](https://editor.p5js.org/YuhangZhang116/sketches/cK7o4Atwm)
 
 
 
