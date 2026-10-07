@@ -1,3 +1,62 @@
+# Week 6
+* RESOURCES FROM CLASS
+   * [Dave's Class Notes](https://colonelpanix.notion.site/ICM-Fall-2026-Week-6-Arrays-and-Objects-2631fa2e49d9815fa1dfde8f05c2d085?source=copy_link)
+
+
+* EXAMPLE CODE TO CHECK OUT
+   * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
+   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
+   * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
+   * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
+   * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
+   * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
+   * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
+
+* TEST YOURSELF
+   * [Worksheet]()
+
+* DO: DISCOVER SOMETHING IN YOUR CODE
+   * Prepare a 5-minute live code demo of your sketch.
+      * Handwritten notes are ok, but pls don't read from a script.
+   * Take something you've already done.
+   * Make changes to it until you feel like you've discovered something that also deepens your understanding of the code.
+   * Make at least 3 code changes to walk us through how you made your discovery.
+      * Explain what the code does before you change it. 
+      * Think about why the change has the effect that it does.
+   * Focus on just a few lines of code. (It could be just 1!)
+   * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
+   * OPTIONS FOR WHAT TO DO:
+      * Take this opportunity to clean-up your code. You don’t even need to add any functionality!
+         * Add descriptive comments.
+         * Name your variables and functions to reflect what they represent and do in your sketch.
+         * Replace in-line calculations with named variables: e.g. width/10 --> w
+         * Organize and modularize your code with functions.
+         * Remove unnecessary repetition with variables and reusable functions.
+      * Mash up a couple of your past assignments into a new sketch.
+      * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+
+* READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * Focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+* ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+ 
+* Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+
+***
+
+
 ## Week 5
 * Notes from Class:
   * [Dave's Notes](https://colonelpanix.notion.site/ICM-Fall-2026-Week-5-Functions-Transformations-Review-2631fa2e49d9818a888bcf74b1b9d6c7?pvs=74)
