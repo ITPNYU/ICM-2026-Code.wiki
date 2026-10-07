@@ -36,7 +36,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Kaisheng Cheng -- [Week 5 Blog](https://app.notion.com/p/Week-5-Blog-3ec633737af68026bfbad67a7bdab4af), [No labor Pyramid](https://editor.p5js.org/kc5049/sketches/skXlwv65j)
    * Mason -- [Week 5 Blog](https://app.notion.com/p/Week5-3e7d91e0118a80fd93b2d6c0a895bad8?source=copy_link), [Night House](https://editor.p5js.org/Masonli1203/sketches/fWmhhVrDx)
-* Riya -- [Ratlantic Avenue](https://editor.p5js.org/RiyaLalchandani/sketches/3vkowS0yK)
+* Riya -- [Week 5 blog](https://app.notion.com/p/ICM-Week-5-3f10edd9c8458056914eee9a0ba9128c?source=copy_link) [Ratlantic Avenue](https://editor.p5js.org/RiyaLalchandani/sketches/3vkowS0yK)
 * Jin -- [Week 5 blog](https://docs.google.com/document/d/1c8sTumRmXA9KRdJSx3D0KgtkuLjNEllMvjUBfHcgSj0/edit?tab=t.0)
 * Brooklyn -- [Week 5 blog](https://app.notion.com/p/Week-5-3dc65c570df680e59c99d8de523b49ca?source=copy_link)
 * Shelia -- [Week 5 blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?source=copy_link), [kaleidoscope](https://editor.p5js.org/Shelia/sketches/sseMVSAFL)
