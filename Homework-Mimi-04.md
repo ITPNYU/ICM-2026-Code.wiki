@@ -1,3 +1,55 @@
+# Week 6
+* RESOURCES FROM CLASS
+   * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
+   * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
+   * Recursive functions:   
+      * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
+      * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
+
+* TEST YOURSELF
+   * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true): Qs 1-3 required. But you can do as many as you want.
+
+* DO: BREAK YOUR CODE TO DISCOVER SOMETHING
+   * Prepare a 5-minute live code demo of your sketch.
+      * Handwritten notes are ok, but pls don't read from a script.
+   * Take something you've already done.
+   * Make changes to it until you feel like you've discovered something that also deepens your understanding of the code.
+   * Make at least 3 code changes to walk us through how you made your discovery.
+      * Explain what the code does before you change it. 
+      * Think about why the change has the effect that it does.
+   * Focus on just a few lines of code. (It could be just 1!)
+   * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
+   * OPTIONS FOR WHAT TO DO:
+      * Take this opportunity to clean-up your code. You don’t even need to add any functionality!
+         * Add descriptive comments.
+         * Name your variables and functions to reflect what they represent and do in your sketch.
+         * Replace in-line calculations with named variables: e.g. width/10 --> w
+         * Organize and modularize your code with functions.
+         * Remove unnecessary repetition with variables and reusable functions.
+      * Mash up a couple of your past assignments into a new sketch.
+      * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+
+* READ / WATCH (Optional - If you would like to learn about how the web browser works.)
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * Focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+* ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+ 
+* Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+
+***
+
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Counting Columns v Pixels](https://editor.p5js.org/icm4.0/sketches/PTurI-lAo)
