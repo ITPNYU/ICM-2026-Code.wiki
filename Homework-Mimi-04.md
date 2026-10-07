@@ -39,6 +39,7 @@
    * Doha -- [Blog](https://app.notion.com/p/W5_ICM_From-Line-298-to-Line-169-3f02ecda6110800e8d89d93619163b2b?source=copy_link),[Self-Portrait Revision](https://editor.p5js.org/doha5021dh/sketches/oFdADs0Eo)
    * Shuyu -- [[Blog](https://app.notion.com/p/Week-5-Blog-3f0c2fddfb2b80289950f5d9b46c49b5?v=3eac2fddfb2b80769a09000ca588c7b3&source=copy_link)], [[Random Face](https://editor.p5js.org/LinSHU0901/sketches/enyEYBhlC)]
    * Shelby -- [Homework](https://editor.p5js.org/sa-ITP/sketches/dQDtVaH8Z)
+   * Shengzhe -- [Work](https://editor.p5js.org/x530312536/sketches/cj-qMLcO9)
 ***
 
 
