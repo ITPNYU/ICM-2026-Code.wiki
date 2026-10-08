@@ -46,6 +46,8 @@ Bruce -- [Blog](https://app.notion.com/p/Week-5-Blog-3f3ed30db34680578cfeea48fed
 Zoe -- [W5 blog](https://held-kilometer-678.notion.site/Week5-a3a5d5966185829fb5b5810598eacd29), [Ripple](https://editor.p5js.org/zy13140119008/sketches/_Z87xOYml)
 
 Qinjie -- [W5 blog](https://aquatic-parcel-29f.notion.site/Week5-3f3b2b9f19b7806995b6c9c3b35d28e7),[strokes ep function](https://editor.p5js.org/jessy_chen/sketches/kKszcTaHz)
+
+Leyto -- [week5](https://aquatic-parcel-29f.notion.site/Week5-3f3b2b9f19b7806995b6c9c3b35d28e7),[fuction](https://editor.p5js.org/Leyto0325/sketches/oLouCbOR1)
 ***
 
 ## Week 4
