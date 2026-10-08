@@ -50,6 +50,8 @@ Qinjie -- [W5 blog](https://aquatic-parcel-29f.notion.site/Week5-3f3b2b9f19b7806
 Leyto -- [week5](https://app.notion.com/p/[week5](https://app.notion.com/p/week5-3f3f18411fac8084862ee0503112a684?source=copy_link)-3f3f18411fac8084862ee0503112a684?source=copy_link),[fuction](https://editor.p5js.org/Leyto0325/sketches/oLouCbOR1)
 ***
 
+Sam -- ​​[p5.js Spongebob](https://editor.p5js.org/samuelgoldman/sketches/VWjacCpCO), [Week 5: Blog Post](https://wp.nyu.edu/samuelgoldman/week-5-intro-to-comp-media/)
+
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
