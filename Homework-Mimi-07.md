@@ -47,7 +47,7 @@ Zoe -- [W5 blog](https://held-kilometer-678.notion.site/Week5-a3a5d5966185829fb5
 
 Qinjie -- [W5 blog](https://aquatic-parcel-29f.notion.site/Week5-3f3b2b9f19b7806995b6c9c3b35d28e7),[strokes ep function](https://editor.p5js.org/jessy_chen/sketches/kKszcTaHz)
 
-Leyto -- [week5](https://aquatic-parcel-29f.notion.site/Week5-3f3b2b9f19b7806995b6c9c3b35d28e7),[fuction](https://editor.p5js.org/Leyto0325/sketches/oLouCbOR1)
+Leyto -- [week5](https://app.notion.com/p/[week5](https://app.notion.com/p/week5-3f3f18411fac8084862ee0503112a684?source=copy_link)-3f3f18411fac8084862ee0503112a684?source=copy_link),[fuction](https://editor.p5js.org/Leyto0325/sketches/oLouCbOR1)
 ***
 
 ## Week 4
