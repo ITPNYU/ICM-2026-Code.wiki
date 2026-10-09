@@ -235,7 +235,7 @@ Wenjing You & Yi Zhou[Blog](https://held-kilometer-678.notion.site/Week3-Group-w
    - Isabelle -- [blog post](https://app.notion.com/p/e0f08846994782ff868e81d27089bb02?v=ac9088469947822db9970841ca2c08d5&p=3d408846994780348671de38d291ad18&pm=s), p5[[zoog](https://editor.p5js.org/lwang62/sketches/ss3oSYQVM)]
    - Sumru Deniz [blog](https://app.notion.com/p/2ndWeek-HW-3db6ea97e8fe80718ba8dd5a97e0b343?source=copy_link), [self-portrait trial1](https://editor.p5js.org/sd6424-stack/sketches/BPpJkwG42),[self portrait trial2](https://editor.p5js.org/sd6424-stack/sketches/XPtpgS1IB)
 ***
-   - Leyto [blog week2](https://app.notion.com/p/ICM-week2-Blog-3dcf18411fac80918482dfda7abca4ca?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
+   - Leyto [blog week2](https://app.notion.com/p/[week2](https://app.notion.com/p/week2-3e4f18411fac80fdaf56f8bb1c31e0dc?source=copy_link)-3e4f18411fac80fdaf56f8bb1c31e0dc?source=copy_link)，[self-portrait move version](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
    - Zoe Zhou [blog](https://held-kilometer-678.notion.site/WEEK-2-BLOG-3e05d596618583d6b1928119d6346856), [portrait](https://editor.p5js.org/zy13140119008/sketches/ekCGidDUA)
    - Bruce [Week 2 Blog](https://app.notion.com/p/Week-2-Blog-3dded30db346804da4f3e5a3dd5d62c0?source=copy_link), [Portrait](https://editor.p5js.org/Bruce04117/sketches/c2a-0WPpJ)
    - Samuel Goldman -- [p5.js Design](https://editor.p5js.org/samuelgoldman/sketches/AX22IYiGz), [Week 2: Blog Post](https://wp.nyu.edu/samuelgoldman/week-2-intro-to-comp-media/)
@@ -286,7 +286,7 @@ Wenjing You & Yi Zhou[Blog](https://held-kilometer-678.notion.site/Week3-Group-w
    * Qinjie Chen -- [Blog Post Week 1](https://aquatic-parcel-29f.notion.site/Intro-to-Comp-Media-5b6b2b9f19b7828d9b4381f918ab9cf3), [Portrait](https://editor.p5js.org/chilli2004/sketches/XqFA6vMVq)
    * Isabelle Wang -- [0903 Week 01 Blog](https://app.notion.com/p/0903-Week-01-Blog-3d40884699478081af77d05f8ef262e6?source=copy_link), [Felyne cat portrait](https://editor.p5js.org/lwang62/sketches/QSY_Rd9y0)
    * Samuel Goldman -- [p5.js Portrait](https://editor.p5js.org/samuelgoldman/sketches/CAyR-rlmO), [Week 1: Blog Post](https://wp.nyu.edu/samuelgoldman/week1/)
-   * Ziyang Zeng — [Week1 Blog](https://github.com/Leyto0325/icm_blog01/wiki/Ziyang-Zeng-%E2%80%94-%5BWeek1-Blog%5D), [Ghost](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
+   * Ziyang Zeng — [Week1 Blog](https://app.notion.com/p/[week1](https://app.notion.com/p/week1-3e4f18411fac8036a2cee2f3cbf514f9?source=copy_link)-3e4f18411fac8036a2cee2f3cbf514f9?source=copy_link), [Ghost](https://editor.p5js.org/Leyto0325/sketches/Hg2Yr-bth)
    * Tianxu Li -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d5ed30db346806ba809e9fce16494f5?source=copy_link), [Minion Bruce](https://editor.p5js.org/Bruce04117/sketches/UalHg7COH)
    * Yi Zhou -- [Week 1 Blog](https://held-kilometer-678.notion.site/ICM-Week1-BLOG-3d45d59661858095a192c102d8f37796), [Portrait](https://editor.p5js.org/zy13140119008/sketches/6e7H2G_RW)
    * You WENJING -- [Week 1 Blog](https://app.notion.com/p/Week-1-Blog-3d6da9e3a0c58066a123d0a9b0548373?source=copy_link),[Portrait](https://editor.p5js.org/Jocelyn678/sketches/WVcX73ich)
