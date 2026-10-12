@@ -7,7 +7,7 @@
       * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html) | [Mondrian Version](https://editor.p5js.org/icm4.0/sketches/_aXG98IR1)
 
 * TEST YOURSELF
-   * [Worksheet](https://docs.google.com/document/d/1j7nRe0chJoJ1TqI3jAT1AauJ-fOLz1cW/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true): Qs 1-3 required. But you can do as many as you want.
+   * [Worksheet](https://docs.google.com/document/d/1_LLhkSFaAsoxaUjEsCfn5O_xgLfNsGDB/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true): Qs 1-3 required. But you can do as many as you want.
 
 * DO: BREAK YOUR CODE TO DISCOVER SOMETHING
    * Prepare a 5-minute live code demo of your sketch.
