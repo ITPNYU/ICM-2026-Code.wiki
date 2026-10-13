@@ -341,7 +341,7 @@ What could the code look like?
 
 # --
 
-## Week 5 • Oct 6 • Organization with Functions
+## Week 5 • Oct 14 • Organization with Functions
 
 
 ### Examples:
