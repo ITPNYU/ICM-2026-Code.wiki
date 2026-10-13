@@ -67,6 +67,7 @@
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Shelby -- [Don't Backseat Me!! (blog)](https://docs.google.com/document/d/14DLPZn0pzPOTxUxpw9wN_nUDqkfMXgN9kLJRr-C-SbY/edit?usp=sharing), [Midterm: Remix of grid + alphabet](https://editor.p5js.org/sa-ITP/sketches/JPkJ1W-hC)
 
 ***
 
