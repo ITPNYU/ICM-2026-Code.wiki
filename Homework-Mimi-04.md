@@ -56,6 +56,7 @@
    * Hanna -- [Blue Chick](https://editor.p5js.org/zw3122/sketches/w0LwEp3Xk)、
    * Yuyuan --[Code Demo](https://editor.p5js.org/yj3612/sketches/LxmlTtwrD)
    * Colin -- [Blog](https://app.notion.com/p/Colin-s-ICM-Blog-3d508175b219801a904dcfc155300668?source=copy_link), [Midterm SUPER Ball](https://editor.p5js.org/ColinTP/sketches/CgbKdtqrO)
+  *Siyin-- [midterm demo] (https://editor.p5js.org/ade-triphosphate/sketches/A-Byjkuiz)
  
 
 ***
