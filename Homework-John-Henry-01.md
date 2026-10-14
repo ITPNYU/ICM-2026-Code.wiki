@@ -364,7 +364,7 @@ What could the code look like?
 - CREATE • Functions
   - Part 1: Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? Add comments and use well named functions and variables to help explain your code.
   - Part 2: Make your sketch canvas size independent. We should be able to adjust the canvas size with reasonable values.
-  - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works.
+  - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works in dialog with you. Comment your code with reviewers questions and descriptions.
   - Be sure to cite the source of any material / code you use.
   - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
 - WATCH •
