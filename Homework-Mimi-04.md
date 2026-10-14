@@ -70,7 +70,7 @@
    * Shelby -- [Don't Backseat Me!! (blog)](https://docs.google.com/document/d/14DLPZn0pzPOTxUxpw9wN_nUDqkfMXgN9kLJRr-C-SbY/edit?usp=sharing), [Midterm: Remix of grid + alphabet](https://editor.p5js.org/sa-ITP/sketches/JPkJ1W-hC)
 
    * Doha -- [Blog](https://app.notion.com/p/W6_ICM_Midterm-Project-3f92ecda611080aca1ccd8f67ca29702?source=copy_link), [Midterm Project](https://editor.p5js.org/doha5021dh/sketches/Y5zL68mEH)
-   * Kate -- [Blog](https://app.notion.com/p/kateju/Week-6-The-art-of-breaking-3f43d290f79480e6a052f2f2fb66c1c4?source=copy_link)
+   * Kate -- [Blog](https://app.notion.com/p/kateju/Week-6-The-art-of-breaking-3f43d290f79480e6a052f2f2fb66c1c4?source=copy_link), [Code demo](https://editor.p5js.org/kakateju/sketches/Qbp6xPsCt)
    * Steven -- [live code demo](https://editor.p5js.org/x530312536/sketches/binw_zEWn)
    * Shuyu -- [Blog](https://app.notion.com/p/Week-6-Blog-Midterm-Homework-3f8c2fddfb2b805fbe37c5ea9cf3d6cc?source=copy_link), [Midterm code](https://editor.p5js.org/LinSHU0901/sketches/enyEYBhlC)
  
