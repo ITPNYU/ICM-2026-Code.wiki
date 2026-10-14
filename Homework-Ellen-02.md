@@ -393,6 +393,7 @@ The field of creative technology thrives on community and the open sharing of co
 
 - [Week 5 Syllabus
   Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/05_functions.md)
+- [Coding Train: Polar Coordinates](https://thecodingtrain.com/tracks/the-nature-of-code-2/noc/3-angles/4-polar-coordinates) with sin() and cos() (don't worry about the mention of vectors)
 
 ### Examples
 
