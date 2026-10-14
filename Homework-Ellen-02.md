@@ -15,7 +15,7 @@
 - [Week 2 • Sept 21 • Animation with Variables](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-2--sept-21--animation-with-variables)
 - [Week 3 • Sept 28 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-3--sept-28--interaction-with-conditionals)
 - [Week 4 • Oct 5 • Repetition with Loops](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-4--oct-5--repetition-with-loops)
-- Week 5 • Oct 14 • Organization with Functions
+- Week 5 • Oct 14 • Organization with Arrays and Functions
 - Week 6 • Oct 19 • More Repetition with Classes
 - Week 7 • Oct 26 • Share Assignments / AI-Assisted Coding
 
@@ -377,3 +377,54 @@ The field of creative technology thrives on community and the open sharing of co
 - READ • p5 Tutorial: [A Field Guide to
   Debugging](https://archive.p5js.org/learn/debugging.html)
 - NEXT WEEK: We meet on **Wednesday, Oct 14** because Monday is a holiday
+
+## Week 5 • Oct 14 • Organization with Arrays and Functions
+
+### In class
+
+- Introduction to arrays
+- Share homework
+- Define functions to perform tasks
+- Call functions with and without arguments
+- Functions that calculate values for us
+- Anonymous check-in survey
+
+### Resources
+
+- [Week 5 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/05_functions.md)
+
+### Examples
+
+- [random name generator (part 1)](https://editor.p5js.org/enickles/sketches/b1TB25WEH)
+- [face without functions](https://editor.p5js.org/enickles/sketches/IlOe2IiLn)
+- [face with functions (part 1)](https://editor.p5js.org/enickles/sketches/km5sx4YLy)
+- [face with functions (part 2)](https://editor.p5js.org/enickles/sketches/rPAnSBehN)
+- [p5 functions that return values](https://editor.p5js.org/enickles/sketches/MSRUA5bh-)
+
+### Assignment due the night before our next class 
+
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/1OdVz7SN0uAVaHZPuqJhBqYie84zNNJ3HCXc19Cw07qs/edit?tab=t.0)
+- CREATE • TIME
+  - This week’s computational theme is organization. In what ways do we conceive
+    of and organize time? Create a sketch to represent “time”. Think about what
+    quality of time you would like to portray. A few ideas to consider:
+    - The passing of time through change, motion, or accumulation of elements
+    - The relativity of time
+    - Time twisted
+    - Capturing time
+    - The stillness of time
+    - …what else?
+    - Inspiration from Jeff Feddersen's course,
+      [Time](https://www.fddrsn.net/teaching/time/)?
+  - Submit on [our assignment form](https://forms.gle/zhjy1qiPfzH5SvqG6).
+- WATCH
+  - [Coding Train Videos
+    6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    and
+    [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about writing classes to create many objects, mouse interacting with those
+    objects, and objects communicating with each other ~1hr 40min
+  - Patt Vira’s tutorials on [Object-oriented Programming](https://www.pattvira.com/intro-to-creative-coding/objectoriented-programming) and [Array of
+    Objects](https://www.pattvira.com/intro-to-creative-coding/array-of-objects)
+    ~20 min
