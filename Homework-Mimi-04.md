@@ -67,10 +67,9 @@
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Shelby -- [Don't Backseat Me!! (blog)]
-   * Doha -- [Blog](https://app.notion.com/p/W6_ICM_Midterm-Project-3f92ecda611080aca1ccd8f67ca29702?source=copy_link), [Midterm Project](https://editor.p5js.org/doha5021dh/sketches/Y5zL68mEH)
+   * Shelby -- [Don't Backseat Me!! (blog)](https://docs.google.com/document/d/14DLPZn0pzPOTxUxpw9wN_nUDqkfMXgN9kLJRr-C-SbY/edit?usp=sharing), [Midterm: Remix of grid + alphabet](https://editor.p5js.org/sa-ITP/sketches/JPkJ1W-hC)
 
-(https://docs.google.com/document/d/14DLPZn0pzPOTxUxpw9wN_nUDqkfMXgN9kLJRr-C-SbY/edit?usp=sharing), [Midterm: Remix of grid + alphabet](https://editor.p5js.org/sa-ITP/sketches/JPkJ1W-hC)
+   * Doha -- [Blog](https://app.notion.com/p/W6_ICM_Midterm-Project-3f92ecda611080aca1ccd8f67ca29702?source=copy_link), [Midterm Project](https://editor.p5js.org/doha5021dh/sketches/Y5zL68mEH)
  
 
 ***
