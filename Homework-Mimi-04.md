@@ -73,6 +73,7 @@
    * Kate -- [Blog](https://app.notion.com/p/kateju/Week-6-The-art-of-breaking-3f43d290f79480e6a052f2f2fb66c1c4?source=copy_link), [Code demo](https://editor.p5js.org/kakateju/sketches/Qbp6xPsCt)
    * Steven -- [live code demo](https://editor.p5js.org/x530312536/sketches/binw_zEWn)
    * Shuyu -- [Blog](https://app.notion.com/p/Week-6-Blog-Midterm-Homework-3f8c2fddfb2b805fbe37c5ea9cf3d6cc?source=copy_link), [Midterm code](https://editor.p5js.org/LinSHU0901/sketches/enyEYBhlC)
+   * Hanna -- [Blue Chick](https://editor.p5js.org/zw3122/sketches/w0LwEp3Xk)
  
 
 ***
