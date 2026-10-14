@@ -15,7 +15,7 @@
 - [Week 2 • Sept 21 • Animation with Variables](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-2--sept-21--animation-with-variables)
 - [Week 3 • Sept 28 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-3--sept-28--interaction-with-conditionals)
 - [Week 4 • Oct 5 • Repetition with Loops](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-4--oct-5--repetition-with-loops)
-- Week 5 • Oct 14 • Organization with Arrays and Functions
+- [Week 5 • Oct 14 • Organization with Arrays and Functions](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-5--oct-14--organization-with-arrays-and-functions)
 - Week 6 • Oct 19 • More Repetition with Classes
 - Week 7 • Oct 26 • Share Assignments / AI-Assisted Coding
 
