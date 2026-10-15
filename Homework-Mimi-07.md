@@ -52,6 +52,7 @@
    * Bruce -- [Blog](https://app.notion.com/p/Week-6-Blog-3f9ed30db34680e681a6c5263e86133c?source=copy_link); [Initial Code](https://editor.p5js.org/Bruce04117/sketches/RwMO1s8xk); [After 3 changes](https://editor.p5js.org/Bruce04117/sketches/PKriwSoGu)
    * You Wenjing -- [Change](https://editor.p5js.org/Jocelyn678/sketches/N6zoMcexM)
    * Qinjie Chen -- [New Version](https://editor.p5js.org/jessy_chen/sketches/WiKphYnnx)
+ * Jiani Wu -- [week7](https://editor.p5js.org/jw10271/sketches/C4_wrn7Wg)
 ***
 
 ## Week 5
