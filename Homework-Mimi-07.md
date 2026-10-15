@@ -48,6 +48,7 @@
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Isabelle [homework](https://editor.p5js.org/lw3981/sketches/wwv0esDKY)[blog](https://app.notion.com/p/e0f08846994782ff868e81d27089bb02?v=ac9088469947822db9970841ca2c08d5)
+   * Zoe Zhou -- [Week6 Blog](https://held-kilometer-678.notion.site/week6-3f95d5966185803ba909f6c3d5c95282), [Ripple](https://editor.p5js.org/zy13140119008/sketches/tYESs7EjK) 
 ***
 
 ## Week 5
