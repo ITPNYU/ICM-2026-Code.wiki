@@ -56,7 +56,7 @@
    * Samuel Goldman --[Sam Goldman](https://editor.p5js.org/samuelgoldman/sketches/wgHVKa0EC)
    * Leyto -- [midterm](https://editor.p5js.org/Leyto0325/sketches/tisoRARFx); [midterm2](https://editor.p5js.org/Leyto0325/sketches/rxMeKyQXh)
    * Sumru [sketch-itself](https://editor.p5js.org/sd6424-stack/sketches/5K2HA_tmb) [pupil-porblem](https://editor.p5js.org/sd6424-stack/sketches/X7kxUuPQb) [bounce-text problem](https://editor.p5js.org/sd6424-stack/sketches/cJ0Ehff5V)
-   * kim - [midterm] (https://editor.p5js.org/yupokok/sketches/kqNZnuDzz)
+   * kim - [midterm](https://editor.p5js.org/yupokok/sketches/kqNZnuDzz)
 
 
 ***
