@@ -54,6 +54,7 @@
    * Qinjie Chen -- [New Version](https://editor.p5js.org/jessy_chen/sketches/WiKphYnnx)
    * Jiani Wu -- [week7](https://editor.p5js.org/jw10271/sketches/C4_wrn7Wg)
    * Samuel Goldman --[Sam Goldman](https://editor.p5js.org/samuelgoldman/sketches/wgHVKa0EC)
+   * Leyto -- [midterm](https://editor.p5js.org/Leyto0325/sketches/tisoRARFx); [midterm2](https://editor.p5js.org/Leyto0325/sketches/rxMeKyQXh)
 ***
 
 ## Week 5
