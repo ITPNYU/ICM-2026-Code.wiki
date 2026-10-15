@@ -35,24 +35,25 @@
    * Prepare a 5-minute live code demo of your sketch.
       * Handwritten notes are ok, but pls don't read from a script.
    * Take something you've already done.
-   * Make changes to it until you feel like you've discovered something that also deepens your understanding of the code.
-   * Make at least 3 code changes to walk us through how you made your discovery.
+   * Identify something in your code you would like to understand better.
+   * Make changes to it until you feel like you've discovered something that also deepens your understanding how or why things work the way they do.
+   * Walk us through how you made your discovery with at least 3 code changes.
+      * Include at least 1 change to the logic (as opposed to changing hard-coded number values).
       * Explain what the code does before you change it. 
-      * Think about why the change has the effect that it does.
+      * Reflect on why the change has the effect that it does.
    * Focus on just a few lines of code. (It could be just 1!)
    * Use your ([vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)) words!!!
-   * OPTIONS FOR WHAT TO DO:
-      * Take this opportunity to clean-up your code. You don’t even need to add any functionality!
+   * PROCESS:
+      * First clean-up your code. No need to add any functionality!
          * Add descriptive comments.
          * Name your variables and functions to reflect what they represent and do in your sketch.
          * Replace in-line calculations with named variables: e.g. width/10 --> w
          * Organize and modularize your code with functions.
          * Remove unnecessary repetition with variables and reusable functions.
-      * Mash up a couple of your past assignments into a new sketch.
-      * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
-      * IF you are already working with classes/objects and arrays:
-         1. Re-organize / break-down your classes into the "smallest functional units" possible.
-         1. Try different ways to have your objects "communicate" with each other in some way.
+      * Bonus: Mash up a couple of your past assignments into a new sketch.
+      * Bonus: Use arrays and classes with a sketch that has lots of something (balls, sheep, eyes). 
+         * Re-organize / break-down your classes into the "smallest functional units" possible.
+         * Try different ways to have your objects "communicate" with each other in some way.
 
 * READ / WATCH
    * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
