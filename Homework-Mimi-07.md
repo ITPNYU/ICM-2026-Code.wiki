@@ -51,6 +51,7 @@
    * Zoe Zhou -- [Week6 Blog](https://held-kilometer-678.notion.site/week6-3f95d5966185803ba909f6c3d5c95282), [Ripple](https://editor.p5js.org/zy13140119008/sketches/tYESs7EjK) 
    * Bruce -- [Blog](https://app.notion.com/p/Week-6-Blog-3f9ed30db34680e681a6c5263e86133c?source=copy_link); [Initial Code](https://editor.p5js.org/Bruce04117/sketches/RwMO1s8xk); [After 3 changes](https://editor.p5js.org/Bruce04117/sketches/PKriwSoGu)
    * You Wenjing -- [Change](https://editor.p5js.org/Jocelyn678/sketches/N6zoMcexM)
+   * Qinjie Chen -- [New Version](https://editor.p5js.org/jessy_chen/sketches/WiKphYnnx)
 ***
 
 ## Week 5
