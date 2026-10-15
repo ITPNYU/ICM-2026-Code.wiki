@@ -50,6 +50,7 @@
    * Isabelle [homework](https://editor.p5js.org/lw3981/sketches/wwv0esDKY)[blog](https://app.notion.com/p/e0f08846994782ff868e81d27089bb02?v=ac9088469947822db9970841ca2c08d5)
    * Zoe Zhou -- [Week6 Blog](https://held-kilometer-678.notion.site/week6-3f95d5966185803ba909f6c3d5c95282), [Ripple](https://editor.p5js.org/zy13140119008/sketches/tYESs7EjK) 
    * Bruce -- [Blog](https://app.notion.com/p/Week-6-Blog-3f9ed30db34680e681a6c5263e86133c?source=copy_link); [Initial Code](https://editor.p5js.org/Bruce04117/sketches/RwMO1s8xk); [After 3 changes](https://editor.p5js.org/Bruce04117/sketches/PKriwSoGu)
+   * You Wenjing -- [Change](https://editor.p5js.org/Jocelyn678/sketches/N6zoMcexM)
 ***
 
 ## Week 5
