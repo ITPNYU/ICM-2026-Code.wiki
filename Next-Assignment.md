@@ -35,8 +35,8 @@
    * Prepare a 5-minute live code demo of your sketch.
       * Handwritten notes are ok, but pls don't read from a script.
    * Take something you've already done.
-   * Identify something in your code you would like to understand better.
-   * Make changes to it until you feel like you've discovered something that also deepens your understanding how or why things work the way they do.
+   * Identify the part of your code you understand the least.
+   * Make changes to it until you feel like you've discovered something that deepens your understanding how or why it works the way it does. Keep making changes until you discover a new behavior that's different from what it was originally doing but maybe more interesting to you. Break your code along the way and show yourself that you can recover from it. 
    * Walk us through how you made your discovery with at least 3 code changes.
       * Include at least 1 change to the logic (as opposed to changing hard-coded number values).
       * Explain what the code does before you change it. 
