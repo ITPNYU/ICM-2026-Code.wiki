@@ -429,3 +429,84 @@ The field of creative technology thrives on community and the open sharing of co
   - Patt Vira’s tutorials on [Object-oriented Programming](https://www.pattvira.com/intro-to-creative-coding/objectoriented-programming) and [Array of
     Objects](https://www.pattvira.com/intro-to-creative-coding/array-of-objects)
     ~20 min
+
+## Week 6 • Oct 19 • More Repetition with Classes
+
+### In class
+
+- Share homework
+- Intro to objects
+- Intro to classes to make objects
+- Make objects from a class with mouse press
+- [Anonymous check-in survey](https://forms.gle/A1ZrAWoP5oCcqyLh6)
+
+### Resources
+
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/main/weeks/06_objects.md)
+
+### Examples
+
+- [random name generator (part 2)](https://editor.p5js.org/enickles/sketches/B0P0fvuhf)
+- [one object literal](https://editor.p5js.org/enickles/sketches/CMgsw3e7d)
+- [many object literals](https://editor.p5js.org/enickles/sketches/_oeAl-Gal)
+- [make objects from a class](https://editor.p5js.org/enickles/sketches/Vg8TAEgCt)
+- [make objects from a class on mouse press](https://editor.p5js.org/enickles/sketches/X6S39T2Sg)
+- [Arrels by Anna
+  Carreras](https://feralfile.com/explore/series/arrels-y0v?viewMode=Grid)
+  | [uneasy dream by Manolo Gamboa
+  Naon](https://feralfile.com/explore/series/uneasy-dream-asj?viewMode=Grid) | [Delicate
+  Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/) | Ellen's [Limits of Perception (Ever-changing Columns)](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+
+### Assignment due the night before our next class
+
+- PART 1 • PRACTICE 
+  - [Week 6 Worksheet](https://docs.google.com/document/d/19i0ApImGKabg76tZrnub1vsMdy40kmvLuvul0AcKpLM/edit?tab=t.0)
+- PART 2 • CLEAN UP OR CREATE
+  - Take a sketch you've already made.
+  - Bonus:
+    - Mash up a couple of your past assignments into a new sketch.
+    - Use arrays and classes with a sketch that has lots of something (balls,
+      sheep, eyes).
+      - Reorganize your classes into the "smallest functional units" possible.
+      - Try different ways to have your objects "communicate" with each other.
+  - Clean up your code. No need to add any functionality!
+    - Add descriptive comments.
+    - Name your variables and functions to reflect what they represent and do
+      in your sketch.
+    - Replace in-line calculations with named variables, e.g. `width/10` → `w`
+    - Organize and modularize your code with functions.
+    - Remove unnecessary repetition with variables and reusable functions.
+  - Record a short video walking through your cleaned-up code.
+    - Explain what each part does and how the parts work together.
+    - Notice where your explanation gets fuzzy. That's likely the part you
+      understand the least, and where the "magic" happens. Remember this for
+      PART 3.
+    - Make sure the video is shared for public viewing!
+  - Submit on [our assignment form](https://forms.gle/zhjy1qiPfzH5SvqG6).
+- PART 3 • BREAK YOUR CODE TO DISCOVER SOMETHING
+  - Before you start, duplicate your sketch (File > Duplicate) so you can
+    always go back.
+  - Make changes until you discover something that deepens your
+    understanding of how or why the code works the way it does.
+  - Keep going until you find a new behavior that's different from the
+    original, and maybe more interesting to you. It doesn't have to be
+    orderly or pretty!
+  - Break your code along the way, and show yourself that you can recover
+    from it.
+- PART 4 • PRESENT
+  - Prepare a 5-minute live code demo to share with the class next week.
+  - Start with one sentence about what your sketch does.
+  - Walk us through how you made your discovery with at least 3 code changes.
+    - Include at least 1 change to the logic (not just changing hard-coded
+      numbers).
+    - For each change:
+      1. Explain what the code does before you change it.
+      2. Make the change and show us the result.
+      3. Reflect on why the change has the effect that it does.
+  - Focus on just a few lines of code. (It could be just 1!) There won't be
+    time to show ALL of the code.
+  - This is another opportunity to practice any new
+    [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)
+    you've acquired for talking about technical work.
+  - Handwritten notes are okay, but please don't read from a script.
+  - Practice and time yourself to prepare.
