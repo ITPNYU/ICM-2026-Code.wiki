@@ -455,6 +455,7 @@ The field of creative technology thrives on community and the open sharing of co
   | [uneasy dream by Manolo Gamboa
   Naon](https://feralfile.com/explore/series/uneasy-dream-asj?viewMode=Grid) | [Delicate
   Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/) | Ellen's [Limits of Perception (Ever-changing Columns)](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+- [Oliver's comparison questions](https://editor.p5js.org/Oliver-da-best/sketches/JZsG42GEA)
 
 ### Assignment due the night before our next class
 
