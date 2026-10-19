@@ -391,7 +391,7 @@ What could the code look like?
 - [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/06_objects.md)
 - DOM by example (from Ellen)
   - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
-= **review**
+- **review**
 - **Variables and Expressions** 
 - [circleX remainder](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
 - [circleX buttons](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK) Buttons to change variables
