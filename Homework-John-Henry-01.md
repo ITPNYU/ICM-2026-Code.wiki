@@ -16,7 +16,7 @@
 - [Week 3 • Sept 28 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-3--sept-28--interaction-with-conditionals)
 - [Week 4 • Oct 5 • Repetition with Loops](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-4--oct-5--repetition-with-loops)
 - [Week 5 • Oct 14 • Organization with Functions](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-5--oct-14--organization-with-functions)
-- [Week 6 • Oct 19 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-6--oct-14--more-repetition-with-classes)
+- [Week 6 • Oct 19 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-6--oct-19--more-repetition-with-classes)
 - Week 7 • Oct 26 • The DOM: HTML and CSS
 - Week 8 - 14 • Media
 
