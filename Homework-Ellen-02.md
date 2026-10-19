@@ -492,6 +492,7 @@ The field of creative technology thrives on community and the open sharing of co
     orderly or pretty!
   - Break your code along the way, and show yourself that you can recover
     from it.
+  - [Quick demo from class](https://editor.p5js.org/enickles/sketches/X6S39T2Sg)
 - PART 4 • PRESENT
   - Prepare a 5-minute live code demo to share with the class next week.
   - Start with one sentence about what your sketch does.
