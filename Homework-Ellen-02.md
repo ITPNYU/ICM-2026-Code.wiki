@@ -438,7 +438,6 @@ The field of creative technology thrives on community and the open sharing of co
 - Intro to objects
 - Intro to classes to make objects
 - Make objects from a class with mouse press
-- [Anonymous check-in survey](https://forms.gle/A1ZrAWoP5oCcqyLh6)
 
 ### Resources
 
