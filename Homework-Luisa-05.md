@@ -142,4 +142,16 @@
    * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
+# Week 7 (Oct 20)
+
+* TEST YOURSELF
+   * [Continue to work on Arrays + Objects Worksheet](https://docs.google.com/document/d/1cXevkApUiseo6ZWK1niZZzmUfXU3UjI3/edit#heading=h.gjdgxs)
+
+READ / WATCH
+[Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3 (~25 minutes)
+Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+[More than you ever wanted to know about loading images](https://www.youtube.com/watch?v=0Ad5Frf8NBM) | p5Ref: [loadImage()](https://p5js.org/reference/p5/loadImage/) + [async await](https://p5js.org/reference/p5/async_await/)
+[p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
+[Full Resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
+
                                                                                                                      
