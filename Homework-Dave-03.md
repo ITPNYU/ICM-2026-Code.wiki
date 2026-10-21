@@ -53,7 +53,7 @@
    * yuhang zhang-“What’s the difference between changing a ball’s **position directly and changing its velocity**?” when we want to move balls and also If I have 20 balls, **how can I make only one of them follow the mouse while the others keep bouncing**?  also another question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?”**
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Shelia -- [buddha](https://editor.p5js.org/Shelia/full/h7Kulp0fq), 
+   * Shelia -- [buddha](https://editor.p5js.org/Shelia/full/h7Kulp0fq)
    *yuhang zhang-- [color](https://editor.p5js.org/YuhangZhang116/sketches/BiJtaci0V)
 ***
 
