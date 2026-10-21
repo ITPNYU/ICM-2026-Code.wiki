@@ -56,6 +56,7 @@
    * Shelia -- [buddha](https://editor.p5js.org/Shelia/full/h7Kulp0fq)
    * Yuhang zhang-- [color](https://editor.p5js.org/YuhangZhang116/sketches/BiJtaci0V),[blog](https://app.notion.com/p/ICM-4000d66bb9d0809d8dd6fa0a1e294273?source=copy_link)
    * Mason -- [Week 6 Blog](https://app.notion.com/p/3f2d91e0118a80be8d09d1ecf157c17e), [Night House — Remembering the Lights](https://editor.p5js.org/Masonli1203/sketches/d5oFTiy0f)
+   * Pia -- [Blog](https://app.notion.com/p/Week-6-Class-Object-Arrays-4002f384fa4c8016adecfadd728ba150), [MondrianDot](https://editor.p5js.org/PiaCha/full/fM7NSK5E9)
 ***
 
 
