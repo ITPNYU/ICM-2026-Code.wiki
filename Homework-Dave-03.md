@@ -50,7 +50,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
-   * yuhang zhang-“What’s the difference between changing a ball’s **position directly and changing its velocity**?” when we want to move balls and also If I have 20 balls, **how can I make only one of them follow the mouse while the others keep bouncing**?  also another question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?”**
+   * yuhang zhang- question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?” and ****“Why do we need color(colors[i]) instead of just colors[i]?****”**
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Shelia -- [buddha](https://editor.p5js.org/Shelia/full/h7Kulp0fq)
