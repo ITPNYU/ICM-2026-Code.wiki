@@ -84,6 +84,7 @@
    * KaiSheng Cheng -- [Catch me if you can (updated ver.)](https://editor.p5js.org/kc5049/sketches/nmbqzzCh4)
   * Liang -- [Crochet Clean up](https://editor.p5js.org/Liang_hahaha/sketches/A1REROj6W)
    * Madina -- [Carpet](https://editor.p5js.org/madina_nyu/sketches/RW4wY_t7H)
+   * Hailey -- [Love is scattering](https://editor.p5js.org/hp3062/sketches/4Tl9_pNfw)
  * Brooklyn -- [Balloon](https://app.notion.com/p/Week-6-3dc65c570df68080b0a8e1d8eb73d662?source=copy_link)
 ***
 
