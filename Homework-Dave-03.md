@@ -51,12 +51,15 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
    * yuhang zhang- question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?” and ****“what's the different between color(colors[i]) and colors[i]?****”**
+   * What is the difference of using a while loop and using an if statment in draw() (and maybe setting the i variable as a global variable) since draw() kind of acts like a loop?
+
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Shelia -- [buddha](https://editor.p5js.org/Shelia/full/h7Kulp0fq)
    * Yuhang zhang-- [color](https://editor.p5js.org/YuhangZhang116/sketches/BiJtaci0V),[blog](https://app.notion.com/p/ICM-4000d66bb9d0809d8dd6fa0a1e294273?source=copy_link)
    * Mason -- [Week 6 Blog](https://app.notion.com/p/3f2d91e0118a80be8d09d1ecf157c17e), [Night House — Remembering the Lights](https://editor.p5js.org/Masonli1203/sketches/d5oFTiy0f)
    * Pia -- [Blog](https://app.notion.com/p/Week-6-Class-Object-Arrays-4002f384fa4c8016adecfadd728ba150), [MondrianDot](https://editor.p5js.org/PiaCha/full/fM7NSK5E9)
+   * KaiSheng Cheng -- [Catch me if you can (updated ver.)](https://editor.p5js.org/kc5049/sketches/nmbqzzCh4)
 ***
 
 
