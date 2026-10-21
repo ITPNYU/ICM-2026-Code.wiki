@@ -73,6 +73,7 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
    * yuhang zhang- question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?” and ****“what's the different between color(colors[i]) and colors[i]?****”**
    * What is the difference of using a while loop and using an if statment in draw() (and maybe setting the i variable as a global variable) since draw() kind of acts like a loop?
+   * Madina - I there a way to do an arc of lets say 270 degress circle arc without using the arc function? How would you draw round horns on my sketch?
 
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
