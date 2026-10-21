@@ -50,7 +50,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
-   * yuhang zhang- question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?” and ****“Why do we need color(colors[i]) instead of just colors[i]?****”**
+   * yuhang zhang- question about **“If I click a ball to make it follow the mouse, then click another ball, how should I keep track of which ball is selected and make the previous one bounce again?” and ****“what's the different between color(colors[i]) and colors[i]?****”**
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Shelia -- [buddha](https://editor.p5js.org/Shelia/full/h7Kulp0fq)
