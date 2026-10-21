@@ -81,6 +81,7 @@
    * Mason -- [Week 6 Blog](https://app.notion.com/p/3f2d91e0118a80be8d09d1ecf157c17e), [Night House — Remembering the Lights](https://editor.p5js.org/Masonli1203/sketches/d5oFTiy0f)
    * Pia -- [Blog](https://app.notion.com/p/Week-6-Class-Object-Arrays-4002f384fa4c8016adecfadd728ba150), [MondrianDot](https://editor.p5js.org/PiaCha/full/fM7NSK5E9)
    * KaiSheng Cheng -- [Catch me if you can (updated ver.)](https://editor.p5js.org/kc5049/sketches/nmbqzzCh4)
+  * Liang -- [Crochet Clean up](https://editor.p5js.org/Liang_hahaha/sketches/A1REROj6W)
 ***
 
 
