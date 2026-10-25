@@ -440,7 +440,7 @@ What could the code look like?
 - Optional: EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to your sketch.
   The DOM elements should control some key aspect of the sketch.
   See if you can learn something new about your sketch thru interactive controls.
-  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+  - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
 
 - WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 - 11.3
   - [thecodingtrain createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
