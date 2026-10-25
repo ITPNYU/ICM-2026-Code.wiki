@@ -449,6 +449,6 @@ What could the code look like?
 
 ## Preview of Media Weeks
 
-- [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2025-Media)
-- [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md)
+- [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2026-Media)
+- [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
 - [thecodingtrain pixels](https://thecodingtrain.com/tracks/pixels)
