@@ -1,11 +1,11 @@
-| Section 01 Info   | ICM Section 01 with JHT |
-| :---------------- | -------- |
-| Meeting Time      | Monday 9:30am - 12:00pm  |
-| Location          | Room 412 |
-| Contact           | jht9629@nyu.edu   |
-| My Office Hours     | Tuesday & Wednesday [Sign up here](https://calendar.app.google/5nCCZmxPQipKhbPP8) |
-| Extra Support     | ICM Help Sessions Friday 1:00pm - 3:00pm @ Rm 450 <br>[Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions) |
-| Our Section       | [Submit assignments here](https://forms.gle/w3gvkGhtxdb3g6N66)<br>[See everyone's responses](https://docs.google.com/spreadsheets/d/1vk8YIO0GnkYVhIAmOtOu1IzODF5CAywfib3d_QqJ6HE/edit?resourcekey=&gid=1504175443#gid=1504175443)<br> [Course syllabus](https://github.com/ITPNYU/ICM-2026-Code)   |
+| Section 01 Info   | ICM Section 01 with JHT                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| :---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Meeting Time      | Monday 9:30am - 12:00pm                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Location          | Room 412                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Contact           | jht9629@nyu.edu                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| My Office Hours   | Tuesday & Wednesday [Sign up here](https://calendar.app.google/5nCCZmxPQipKhbPP8)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Extra Support     | ICM Help Sessions Friday 1:00pm - 3:00pm @ Rm 450 <br>[Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions)                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Our Section       | [Submit assignments here](https://forms.gle/w3gvkGhtxdb3g6N66)<br>[See everyone's responses](https://docs.google.com/spreadsheets/d/1vk8YIO0GnkYVhIAmOtOu1IzODF5CAywfib3d_QqJ6HE/edit?resourcekey=&gid=1504175443#gid=1504175443)<br> [Course syllabus](https://github.com/ITPNYU/ICM-2026-Code)                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | General Resources | p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/) |
 
 ## Contents
@@ -17,7 +17,7 @@
 - [Week 4 • Oct 5 • Repetition with Loops](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-4--oct-5--repetition-with-loops)
 - [Week 5 • Oct 14 • Organization with Functions](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-5--oct-14--organization-with-functions)
 - [Week 6 • Oct 19 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-6--oct-19--more-repetition-with-classes)
-- Week 7 • Oct 26 • The DOM: HTML and CSS
+- [Week 7 • Oct 26 • The DOM: HTML and CSS](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-7--oct-26--the-dom)
 - Week 8 - 14 • Media
 
 ## About Our Section
@@ -202,6 +202,7 @@ The field of creative technology thrives on community and the open sharing of co
 ### Functions + object literals
 
 Grouping variables into object literals and passing to functions as parameter variables.
+
 - [two circles object literal](https://editor.p5js.org/jht1493/sketches/LpHeTo9Hl)
 - [many circles object literal](https://editor.p5js.org/jht9629-nyu/sketches/mupQOIvCw)
 
@@ -217,7 +218,7 @@ Grouping variables into object literals and passing to functions as parameter va
   - One element controlled by the mouse.
   - One element that changes over time, independently of the mouse.
   - One element that is different every time you run the sketch.
-  You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+    You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
   - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
 - WATCH, READ, RUN CODE:
   - [Coding Train Videos 3.1 conditionals](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)
@@ -227,9 +228,8 @@ Grouping variables into object literals and passing to functions as parameter va
   - total time: ~1hour | **Watch with active attention. Take notes. Exclusive focus - no multitasking.**
 
   ### Get Code
-
-    - [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-    - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
+  - [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
   - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
 
@@ -337,12 +337,11 @@ What could the code look like?
   - [Coding Train Videos 5.3 - Functions & Return](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/3-return)
   - [Coding Train Videos 7.1 - Arrays](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays)
   - [Coding Train Videos 7.2 - Arrays and Loops](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/2-arrays-loops)
-    - ~55 min  | **Watch with active attention. Take notes. Exclusive focus - no multitasking.**
+    - ~55 min | **Watch with active attention. Take notes. Exclusive focus - no multitasking.**
 
 # --
 
 ## Week 5 • Oct 14 • Organization with Functions
-
 
 ### Examples:
 
@@ -392,7 +391,7 @@ What could the code look like?
 - DOM by example (from Ellen)
   - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
 - **review**
-- **Variables and Expressions** 
+- **Variables and Expressions**
 - [circleX remainder](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
 - [circleX buttons](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK) Buttons to change variables
 - [circleX follow](https://editor.p5js.org/jht9629-nyu/sketches/qmtBJEwMe) An algorithm to follow the mouse
@@ -416,3 +415,38 @@ What could the code look like?
   - [Coding Train Videos 8.1-8.10 - Enter the DOM!](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
   - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
 
+# --
+
+## Week 7 • Oct 26 • The DOM: HTML and CSS
+
+### In class:
+
+- The DOM
+
+### Examples
+
+- [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/07_dom.md)
+- [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
+- [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • Complete previous worksheets
+
+- CREATE • Complete your array of objects two week assignment.
+
+- Optional: EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to your sketch.
+  The DOM elements should control some key aspect of the sketch.
+  See if you can learn something new about your sketch thru interactive controls.
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 - 11.3
+  - [thecodingtrain createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
+  - [thecodingtrain video-photobooth](https://thecodingtrain.com/tracks/pixels/pixels/video-photobooth)
+  - [thecodingtrain pixel-array](https://thecodingtrain.com/tracks/pixels/more-p5/pixel-array)
+
+## Preview of Media Weeks
+
+- [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2025-Media)
+- [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md)
+- [thecodingtrain pixels](https://thecodingtrain.com/tracks/pixels)
