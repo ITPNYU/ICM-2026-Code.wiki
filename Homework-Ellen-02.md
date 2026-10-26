@@ -17,7 +17,7 @@
 - [Week 4 • Oct 5 • Repetition with Loops](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-4--oct-5--repetition-with-loops)
 - [Week 5 • Oct 14 • Organization with Arrays and Functions](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-5--oct-14--organization-with-arrays-and-functions)
 - [Week 6 • Oct 19 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-6--oct-19--more-repetition-with-classes)
-- Week 7 • Oct 26 • Share Assignments / AI-Assisted Coding
+- [Week 7 • Oct 26 • Share Assignments / AI-Assisted Coding](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-Ellen-02#week-7--oct-26--share-assignments--ai-assisted-coding)
 
 ## About Our Section
 
