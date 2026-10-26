@@ -431,6 +431,8 @@ What could the code look like?
 - [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
 - [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
 
+- [random student 2026 v3](https://editor.p5js.org/jht9629-nyu/sketches/LAgezfM0Z)
+
 ### Assignment due the night before our next class:
 
 - PRACTICE • Complete previous worksheets
