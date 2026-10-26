@@ -511,3 +511,96 @@ The field of creative technology thrives on community and the open sharing of co
     you've acquired for talking about technical work.
   - Handwritten notes are okay, but please don't read from a script.
   - Practice and time yourself to prepare.
+
+## Week 7 • Oct 26 • Share Assignments / AI-Assisted Coding
+
+### In class
+
+- Share our homework
+- AI Lab: AI-Assisted Coding
+- [Anonymous check-in survey](https://forms.gle/A1ZrAWoP5oCcqyLh6)
+
+### Resources
+
+- [Week 7 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/07_dom.md)
+- Vera Molnar, pioneer of algorithmic art
+  - [The Art of Vera Molnár
+    1947-1974](https://www.gorillasun.de/blog/the-art-of-vera-molnar/)
+  - [An Interview with Vera Molnár](https://www.rightclicksave.com/article/an-interview-with-vera-molnar)
+  - [Works at the Digital Art Musuem](https://dam.org/museum/artists_ui/artists/molnar-vera/)
+- Videos
+  - [How large language models work, a visual intro to
+    transformers](https://www.youtube.com/watch?v=wjZofJX0v4M) by 3Blue1Brown
+  - Patt Vira on collaborating with AI (Processing Foundation’s New Neighbors:
+    Local/Global Exchange) ~9 min
+- NYU Guides
+  - [FAQ About Teaching and
+    AI](https://www.nyu.edu/faculty/teaching-and-learning-resources/teaching-with-generative-tools/frequently-asked-questions.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1)
+  - [Generative AI and Large Language Models (LLMs): Generative
+    AI](https://guides.nyu.edu/chatgpt)
+  - [Machines and Society Guide: Nuts and bolts of using
+    LLMs](https://guides.nyu.edu/c.php?g=1308742&p=10961261)
+  - Office of Sustainability: [3 Ways to Reduce Your Environmental
+    Impact While Using
+    AI](https://www.nyu.edu/life/sustainability/resources/ai---sustainability.html)
+    and [AI LLM
+      FAQ](https://www.nyu.edu/life/sustainability/resources/ai---sustainability/ai--specifically-large-language-models--and-sustainability-faq.html)
+- Prompt engineering
+  - OpenAI's [Best practices for prompt engineering with the OpenAI
+    API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api)
+  - Google’s [Prompt engineering: overview and guide](https://developers.google.com/machine-learning/resources/prompt-eng)
+  - Anthropic’s [Prompting best practices](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/claude-4-best-practices)
+
+### Assignment due the night before class
+
+- CREATE • ITERATION
+  - Last week you started with code and discovered where it could go. This week
+    you start with where you want to go and figure out the code to get there.
+  - Think back to a previous open-ended, creative assignment. Is there something
+    you left unfinished? A feature you wanted but ran out of time for? A glitch
+    you couldn’t solve? Or, take the accident you discovered last week, make
+    it on purpose, and push it further.
+  - PLAN FIRST
+    - Write down your goal as specifically as you can. Your plan can also be a drawing or map. What will be different when you’re finished? 
+    - List the steps to get there from your current code, just as we did with
+      the Molnár pieces in class. Do your best to keep each step small enough that you could explain the
+      change it makes.
+  - OPTION 1: ITERATE WITH AI
+    - Start with our [starter
+      prompt](https://docs.google.com/document/d/1C4fqX1ebdLQaNEWX_WbJKi_2zGkSLHpQXnOVo4FmTwo/edit?tab=t.0#heading=h.kc2vfi1kpba8),
+      filled in with your goal and your code.
+    - Prompt one step at a time. Before running each change, predict what will
+      happen.
+    - Feel free to revise your plan along the way, but you decide each step.
+  - OPTION 2: ITERATE WITHOUT AI
+    - Work through your plan one step at a time on your own, using the
+      reference, examples, student hours, residents, coding lab mentors, and classmates.
+    - Before running each change, predict what will happen.
+- VIDEO WALKTHROUGH
+  - Record a short video of your process.
+  - Start by showing your goal and your plan.
+  - Walk through your steps. For each one, show what you predicted, what
+    actually happened, and what changed in the code and where.
+  - Point out where your plan changed and why. Compare where you ended up to where you meant to go.
+  - If you used AI, you are responsible for explaining every part, including
+    the line you didn’t write. If you can’t explain it, find out or take it
+    out.
+  - Close with a reflection:
+    - Option 1: How closely did the AI follow your steps? Which decisions did
+      you make, and which did it make? How well do you understand this code
+      compared to the code you cleaned up last week?
+    - Option 2: How did your plan hold up? Where did you get stuck, and what
+      got you unstuck?
+  - Submit on [our assignment
+    form](https://docs.google.com/forms/d/e/1FAIpQLScywBD_92MwVLGP3IcmuEdgyH9a-N9AA29Mi2tc2MuZl_LZzA/viewform).
+- READ / INTERACT / WATCH
+  - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
+  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
+  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects ~17min
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40min
+
+
+***
+Starting Week 8 (Nov 2) we'll use the [ICM-2026-Media Homework Ellen
+Wiki](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02)
