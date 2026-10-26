@@ -430,7 +430,6 @@ What could the code look like?
 - [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/07_dom.md)
 - [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
 - [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
-
 - [random student 2026 v3](https://editor.p5js.org/jht9629-nyu/sketches/LAgezfM0Z)
 - [3.5 DOM Kit slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
 <!-- - [3.5 circleX ui span buttons slider checkbox](https://editor.p5js.org/jht9629-nyu/sketches/bG2JhGUBX) -->
@@ -444,7 +443,6 @@ What could the code look like?
   See if you can learn something new about your sketch thru interactive controls.
   - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
   - if you use AI document which AI used and record all prompts issued to it.
-
 - WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 - 11.3
   - [thecodingtrain createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
   - [thecodingtrain video-photobooth](https://thecodingtrain.com/tracks/pixels/pixels/video-photobooth)
