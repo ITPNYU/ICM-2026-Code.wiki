@@ -432,6 +432,7 @@ What could the code look like?
 - [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
 
 - [random student 2026 v3](https://editor.p5js.org/jht9629-nyu/sketches/LAgezfM0Z)
+- [3.5 circleX ui span buttons slider checkbox](https://editor.p5js.org/jht9629-nyu/sketches/bG2JhGUBX)
 
 ### Assignment due the night before our next class:
 
