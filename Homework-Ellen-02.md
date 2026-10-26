@@ -518,12 +518,12 @@ The field of creative technology thrives on community and the open sharing of co
 
 - Share our homework
 - AI Lab: AI-Assisted Coding
-- [Anonymous check-in survey](https://forms.gle/A1ZrAWoP5oCcqyLh6)
 
 ### Resources
 
 - [Week 7 Syllabus
   Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/07_dom.md)
+- [In Defense of the Detour: On craft, A.I. and what gets lost when we skip the slow part.](https://www.nytimes.com/interactive/2026/09/27/opinion/ai-art-creativity.html?smid=url-share) by Giorgia Lupi
 - Vera Molnar, pioneer of algorithmic art
   - [The Art of Vera Molnár
     1947-1974](https://www.gorillasun.de/blog/the-art-of-vera-molnar/)
@@ -554,13 +554,13 @@ The field of creative technology thrives on community and the open sharing of co
 
 ### Assignment due the night before class
 
+- 👉 [QUICK ANONYMOUS CHECK-IN SURVEY](https://forms.gle/A1ZrAWoP5oCcqyLh6) • Please submit your feedback for the second half of the semester.
 - CREATE • ITERATION
   - Last week you started with code and discovered where it could go. This week
     you start with where you want to go and figure out the code to get there.
   - Think back to a previous open-ended, creative assignment. Is there something
     you left unfinished? A feature you wanted but ran out of time for? A glitch
-    you couldn’t solve? Or, take the accident you discovered last week, make
-    it on purpose, and push it further.
+    you couldn’t solve? Or, take the accident you discovered last week and see how far you can push it.
   - PLAN FIRST
     - Write down your goal as specifically as you can. Your plan can also be a drawing or map. What will be different when you’re finished? 
     - List the steps to get there from your current code, just as we did with
