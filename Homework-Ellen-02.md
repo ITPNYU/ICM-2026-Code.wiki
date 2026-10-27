@@ -554,47 +554,13 @@ The field of creative technology thrives on community and the open sharing of co
 
 ### Assignment due the night before class
 
-- 👉 [QUICK ANONYMOUS CHECK-IN SURVEY](https://forms.gle/A1ZrAWoP5oCcqyLh6) • Please submit your feedback for the second half of the semester.
+- 👉 [QUICK ANONYMOUS CHECK-IN SURVEY](https://forms.gle/A1ZrAWoP5oCcqyLh6)
+  - Please submit your feedback for the second half of the semester.
+  - Help me help you.
 - CREATE • ITERATION
-  - Last week you started with code and discovered where it could go. This week
-    you start with where you want to go and figure out the code to get there.
-  - Think back to a previous open-ended, creative assignment. Is there something
-    you left unfinished? A feature you wanted but ran out of time for? A glitch
-    you couldn’t solve? Or, take the accident you discovered last week and see how far you can push it.
-  - PLAN FIRST
-    - Write down your goal as specifically as you can. Your plan can also be a drawing or map. What will be different when you’re finished? 
-    - List the steps to get there from your current code, just as we did with
-      the Molnár pieces in class. Do your best to keep each step small enough that you could explain the
-      change it makes.
-  - OPTION 1: ITERATE WITH AI
-    - Start with our [starter
-      prompt](https://docs.google.com/document/d/1C4fqX1ebdLQaNEWX_WbJKi_2zGkSLHpQXnOVo4FmTwo/edit?tab=t.0#heading=h.kc2vfi1kpba8),
-      filled in with your goal and your code.
-    - Prompt one step at a time. Before running each change, predict what will
-      happen.
-    - Feel free to revise your plan along the way, but you decide each step.
-  - OPTION 2: ITERATE WITHOUT AI
-    - Work through your plan one step at a time on your own, using the
-      reference, examples, student hours, residents, coding lab mentors, and classmates.
-    - Before running each change, predict what will happen.
-- VIDEO WALKTHROUGH
-  - Record a short video of your process.
-  - Start by showing your goal and your plan.
-  - Walk through your steps. For each one, show what you predicted, what
-    actually happened, and what changed in the code and where.
-  - Point out where your plan changed and why. Compare where you ended up to where you meant to go.
-  - If you used AI, you are responsible for explaining every part, including
-    the line you didn’t write. If you can’t explain it, find out or take it
-    out.
-  - Close with a reflection:
-    - Option 1: How closely did the AI follow your steps? Which decisions did
-      you make, and which did it make? How well do you understand this code
-      compared to the code you cleaned up last week?
-    - Option 2: How did your plan hold up? Where did you get stuck, and what
-      got you unstuck?
-  - Submit on [our assignment
-    form](https://docs.google.com/forms/d/e/1FAIpQLScywBD_92MwVLGP3IcmuEdgyH9a-N9AA29Mi2tc2MuZl_LZzA/viewform).
-- READ / INTERACT / WATCH
+  - Updating this assignment based on our class today. Will post soon. 
+  - In the meantime, please complete the survey.
+- READ / INTERACT / WATCH FOR NEXT WEEK
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
   - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects ~17min
