@@ -1,4 +1,4 @@
-- All in-class notes are [here](https://docs.google.com/document/d/10D0VTNbmZrBQ71ymiH7Oz0us4tnvKmF8GuONDTJFFoQ/edit?tab=t.0)
+- In-class notes and code example links are [here](https://docs.google.com/document/d/10D0VTNbmZrBQ71ymiH7Oz0us4tnvKmF8GuONDTJFFoQ/edit?tab=t.0)
 - [Submit your assignments using this form](https://docs.google.com/forms/d/e/1FAIpQLScGqB0cqCAFKWgXMTIzJGxWQqRigSXid_uzSTo3JzcAmEYDVA/viewform?usp=dialog). 
 - You can see your peers' work on [this spreadsheet](https://docs.google.com/spreadsheets/d/1um_KkSvezwi04d3NRpEXIp4NK2B9Ki5jdLMJk1xiP80/edit?resourcekey#gid=196398129) 
 - [Sign up for office hours here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ta2a4u-gElsSrutc42qq-OKV9FO41M19nl6rRjit-0b9huzFI_nlm-4mCxmeqxXQsAzpEFbOX?gv=true)
