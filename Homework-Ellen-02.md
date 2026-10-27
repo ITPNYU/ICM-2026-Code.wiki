@@ -554,18 +554,14 @@ The field of creative technology thrives on community and the open sharing of co
 
 ### Assignment due the night before class
 
-- 👉 [QUICK ANONYMOUS CHECK-IN SURVEY](https://forms.gle/A1ZrAWoP5oCcqyLh6)
-  - Please submit your feedback for the second half of the semester.
-  - Help me help you.
 - CREATE • ITERATION
-  - Updating this assignment based on our class today. Will post soon. 
+  - Updating this assignment based on our class this week. Will post soon. 
   - In the meantime, please complete the survey.
 - READ / INTERACT / WATCH FOR NEXT WEEK
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
   - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects ~17min
   - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40min
-
 
 ***
 Starting Week 8 (Nov 2) we'll use the [ICM-2026-Media Homework Ellen
