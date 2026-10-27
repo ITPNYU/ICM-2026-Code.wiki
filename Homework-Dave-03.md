@@ -1,5 +1,6 @@
 ## Week 7
 ### RESOURCES FROM CLASS 10/21
+  * [Notes from Class - we hardly covered anything I wanted to due to presentations](https://colonelpanix.notion.site/ICM-Fall-2026-Week-7-HTML-CSS-Bootstrap-28d1fa2e49d980c09056dfbca059437e?pvs=74)
 
 #### TEST YOURSELF
    * [Continue to work on Arrays + Objects Worksheet](https://docs.google.com/document/d/1GVnLJ3fYH7tV-AwgCSnAyht0K9N7wVr4/edit#heading=h.gjdgxs)
