@@ -2,7 +2,7 @@
 ### RESOURCES FROM CLASS 10/21
 
 #### TEST YOURSELF
-   * [Continue to work on Arrays + Objects Worksheet]()
+   * [Continue to work on Arrays + Objects Worksheet](https://docs.google.com/document/d/1GVnLJ3fYH7tV-AwgCSnAyht0K9N7wVr4/edit#heading=h.gjdgxs)
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
