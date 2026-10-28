@@ -556,7 +556,6 @@ The field of creative technology thrives on community and the open sharing of co
 
 - CREATE • ITERATION
   - Updating this assignment based on our class this week. Will post soon. 
-  - In the meantime, please complete the survey.
 - READ / INTERACT / WATCH FOR NEXT WEEK
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
