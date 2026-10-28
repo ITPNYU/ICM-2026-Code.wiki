@@ -559,7 +559,7 @@ The field of creative technology thrives on community and the open sharing of co
     explored questions about systems, creative decisions, and authorship that
     are also relevant in the age of AI.
   - Explore the [Digital Art Museum](https://dam.org/museum/artists_ui/artists/)
-    and select an early algorithmic artwork to recreate or reinterpret in p5.js.
+    and select an early algorithmic artwork to recreate or reinterpret in p5.js. [Example from class](https://docs.google.com/document/d/1C4fqX1ebdLQaNEWX_WbJKi_2zGkSLHpQXnOVo4FmTwo/edit?tab=t.0).
   - Before coding, break the artwork down into smaller steps. What shapes or
     patterns do you notice? What appears systematic? What appears random? What rules or instructions might have generated this? How could you
     translate those rules into code?
