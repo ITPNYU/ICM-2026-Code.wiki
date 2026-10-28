@@ -5,7 +5,7 @@
 | Contact | [ellen.nickles@nyu.edu](mailto:ellen.nickles@nyu.edu)<br>On weekdays I aim to respond within 24 hours |
 | Student Hours  | Monday 1:00pm – 3:00pm [Sign up here](https://calendar.google.com/calendar/u/0/appointments/AcZssZ2nxjeYXV4KB9fwbbOC8YwHfwNY-TVN4s0voJk=)|
 | Extra Support | ICM Help Sessions Friday 1:00pm - 3:00pm @ Rm 450<br>[Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions) |
-| Our Section  | [Submit assignments here](https://forms.gle/zhjy1qiPfzH5SvqG6)<br>[See everyone's responses](https://docs.google.com/spreadsheets/d/1NWMoXxqP8zw5zHWzdMCaefp8diYqIBZ4tjqIJrRqysU/edit?usp=sharing)<br>[Our Miro board](https://tinyurl.com/icm26-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2026-Code) |
+| Our Section  | [Submit assignments here Weeks 1-6](https://forms.gle/zhjy1qiPfzH5SvqG6)<br>[See everyone's responses Weeks 1-6](https://docs.google.com/spreadsheets/d/1NWMoXxqP8zw5zHWzdMCaefp8diYqIBZ4tjqIJrRqysU/edit?usp=sharing)<br>[Our Miro board](https://tinyurl.com/icm26-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2026-Code) |
 | General Resources | p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
 
 ## Contents
@@ -554,8 +554,31 @@ The field of creative technology thrives on community and the open sharing of co
 
 ### Assignment due the night before class
 
-- CREATE • ITERATION
-  - Updating this assignment based on our class this week. Will post soon. 
+- CREATE • SHARE YOUR PROCESS
+  - How does a set of instructions become an artwork? Early algorithmic artists
+    explored questions about systems, creative decisions, and authorship that
+    are also relevant in the age of AI.
+  - Explore the [Digital Art Museum](https://dam.org/museum/artists_ui/artists/)
+    and select an early algorithmic artwork to recreate or reinterpret in p5.js.
+  - Before coding, break the artwork down into smaller steps. What shapes or
+    patterns do you notice? What appears systematic? What appears random? What rules or instructions might have generated this? How could you
+    translate those rules into code?
+  - Draw on the programming concepts we've practiced so far. Your goal isn't a
+    perfect reproduction, but to understand how the code works together to
+    create the artwork.
+  - **Using AI is optional.** If you do use it, consider trying the (updated)
+    [starter prompt](https://docs.google.com/document/d/1C4fqX1ebdLQaNEWX_WbJKi_2zGkSLHpQXnOVo4FmTwo/edit?tab=t.0) from class, adapting it, or developing your own approach. **For this exercise, please don't upload the artwork as an image prompt.** The challenge is to observe the artwork yourself, identify its underlying rules, and figure out how to translate them into code. This is the thinking that we are practicing.
+  - On Monday, we started discovering how differently we all approach working
+    with code, and we have a lot to learn from each other. As you work, pay attention to:
+    - Where did you begin? What did you try?
+    - Where did you get stuck, and how did you move forward?
+    - If you used AI, how did you work with it and evaluate its suggestions?
+    - What did you learn about coding or your own process?
+  - Submit your sketch and a short video walkthrough on the [new Week 7
+    assignment form](). Focus on sharing your process, explaining how your code
+    works, and highlighting something your classmates might learn from your
+    approach.
+  - [See everyone's responses to Week 7]()
 - READ / INTERACT / WATCH FOR NEXT WEEK
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
