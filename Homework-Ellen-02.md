@@ -575,10 +575,10 @@ The field of creative technology thrives on community and the open sharing of co
     - If you used AI, how did you work with it and evaluate its suggestions?
     - What did you learn about coding or your own process?
   - Submit your sketch and a short video walkthrough on the [new Week 7
-    assignment form](). Focus on sharing your process, explaining how your code
+    assignment form](https://forms.gle/vqjZVevWRt8TWJCq6). Focus on sharing your process, explaining how your code
     works, and highlighting something your classmates might learn from your
     approach.
-  - [See everyone's responses to Week 7]()
+  - [See everyone's responses to Week 7](https://docs.google.com/spreadsheets/d/19o4tTF4L-hprvcHPKd0HYzfBQdovatIP9SFdb-C8r9w/edit?resourcekey=&gid=1250751715#gid=1250751715)
 - READ / INTERACT / WATCH FOR NEXT WEEK
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
