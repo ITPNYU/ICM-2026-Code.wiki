@@ -10,6 +10,7 @@
 
 #### Questions ([example questions](Example-Questions))
 - How can I write the logic to delete two colliding objects from an array at the same time?
+-I understand the concepts of classes, objects, and arrays individually, but I struggle to put everything together. How do I know where to place each piece of code and in what order should I write it?
 
 ### READ / WATCH
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3 (~25 minutes)
