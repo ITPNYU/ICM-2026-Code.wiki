@@ -567,8 +567,8 @@ The field of creative technology thrives on community and the open sharing of co
     perfect reproduction, but to understand how the code works together to
     create the artwork.
   - **Using AI is optional.** If you do use it, consider trying the (updated)
-    [starter prompt](https://docs.google.com/document/d/1C4fqX1ebdLQaNEWX_WbJKi_2zGkSLHpQXnOVo4FmTwo/edit?tab=t.0) from class, adapting it, or developing your own approach. **For this exercise, please don't upload the artwork as an image prompt.** The exercise is to observe the artwork yourself, identify its underlying rules, figure out how to translate them into code, and share your thinking and process with the rest of the class.
-  - On Monday, we started discovering how differently we all approach working
+    [starter prompt](https://docs.google.com/document/d/1C4fqX1ebdLQaNEWX_WbJKi_2zGkSLHpQXnOVo4FmTwo/edit?tab=t.0) from class, adapting it, or developing your own approach. The heart of the exercise is observing the artwork yourself, identifying its underlying rules, figuring out how to translate them into code, and sharing your thinking and process with the class. Once you have your own version, try uploading the image as a prompt for code and see how the two compare.
+  - In class, we started discovering how differently we all approach working
     with code, and we have a lot to learn from each other. As you work, pay attention to:
     - Where did you begin? What did you try?
     - Where did you get stuck, and how did you move forward?
