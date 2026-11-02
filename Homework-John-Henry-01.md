@@ -479,6 +479,8 @@ What could the code look like?
 - Pixel manipulation
 - Pixel regions
 - Objects with images
+- [cat pixelate loadImage get() v2](https://editor.p5js.org/jht9629-nyu/sketches/vZHbbF27w)
+- [Pixelated video mirror v4](https://editor.p5js.org/jht9629-nyu/sketches/kc1uv-iXu)
 
 ### Resources
 
