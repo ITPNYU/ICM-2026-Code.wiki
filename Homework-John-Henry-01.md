@@ -496,8 +496,7 @@ What could the code look like?
 
 ### Examples
 
-<details>
-<summary>p5 examples</summary>
+- **p5 examples**
 - Rotating shapes/images demo series
   - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
   - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
@@ -531,10 +530,7 @@ What could the code look like?
     generator](https://editor.p5js.org/enickles/sketches/BFv381r6_)
   - [Computational
     color](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
-</details>
-
-<details>
-<summary>Related projects</summary>
+- **Related projects**
 - Parts of Whole assignment by
   [Callie](https://callies-page.notion.site/Parts-of-a-whole-18d949c57beb800085efc5d0a8834145),
   [Surya](https://surya.website/a-blog/thershold-based-segmenting-icm-w8), and [Omi](https://editor.p5js.org/omi99/sketches/goECzoEGe)
@@ -566,7 +562,6 @@ What could the code look like?
 - \*Free NYTimes subscription via
   [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
 
-</details>
 
 ### Assignment due the night before our next class
 
