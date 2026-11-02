@@ -464,7 +464,7 @@ What could the code look like?
 
 ## Week 8 • Nov 2 • Pixels: Pixels as Data
 
-- [thank you Ellen](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-8--oct-27--images-pixels-color)
+- [thank you Ellen](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Ellen-02#week-8--nov-2--images-and-pixels)
 
 ### Review
 
@@ -474,94 +474,91 @@ What could the code look like?
 
 ### In class
 
-- Overview of ICM Media
-  - [ICM-2026-media syllabus](https://github.com/ITPNYU/ICM-2026-media)
 - Image files
   - [Download Cat Image](https://drive.google.com/file/d/1F2ixQU2tzRn9tYiTjnQPFrStkF8kdaJG/view?usp=sharing)
-- Objects with images
 - Pixel regions
 - Pixel manipulation
+- Objects with images
 
 ### Resources
 
-<!-- - Syllabus resources
-  - [Pixels as Data](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
-  - [Computational Color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
-- [Image Manipulation with p5](https://awdriggs-teach.github.io/p5art/imageman/images.html) by Adam Driggers, IMA Low Res '25 -->
+- Syllabus resources
+  - [Pixels as
+  Data](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
+  - [Computational
+    Color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+- [Image Manipulation with
+  p5](https://awdriggs-teach.github.io/p5art/imageman/images.html) by Adam
+  Driggers, IMA Low Res '25 (uses p5 version 1 for uploading image files)
 - Media resources
-  - [Supported media type and formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+  - [Supported media type and
+  formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
   - Image sources: [Pxhere](https://pxhere.com/) |
-    [Unsplash](https://unsplash.com/) | [Wikimedia
-    Commons](https://commons.wikimedia.org/wiki/Main_Page) and/or your own?
+  [Unsplash](https://unsplash.com/) | [Wikimedia
+  Commons](https://commons.wikimedia.org/wiki/Main_Page) and/or your own?
 
 ### Examples
+  
+<details>
 
-- **p5 examples**
+<summary>p5 examples</summary>
+
 - Rotating shapes/images demo series
   - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
   - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
   - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
   - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
 - [All the ways to create
-  images](https://docs.google.com/document/d/1xDKKYGmtY-IrgqN-FEIOnktDSXYflylJ/edit#heading=h.gjdgxs)
-- [Getting started with image
-  files](https://editor.p5js.org/enickles/sketches/d8a2T036R)
-- [Animating images](https://editor.p5js.org/enickles/sketches/uyKCj60qp)
-- [Objects with the same
-  image](https://editor.p5js.org/enickles/sketches/CX-RwZskP)
-- [Working with many
-  images](https://editor.p5js.org/enickles/sketches/W9eD1fNb7)
-- [Pixel and pixel region
-  info](https://editor.p5js.org/enickles/sketches/eJAm5i7KZ)
-- [Objects of pixel
-  regions](https://editor.p5js.org/enickles/sketches/ug-kuaXAU)
-- [Demonstrating alpha](https://editor.p5js.org/enickles/sketches/ZR_h8Czou)
+images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
+- [Getting started with image files](https://editor.p5js.org/enickles/sketches/HyVqgmgbv)
+- [Animating images](https://editor.p5js.org/enickles/sketches/vwWMY7btr)
+- [Objects with the same image](https://editor.p5js.org/enickles/sketches/l7EHGfJyW)
+- [Pixel and pixel region info](https://editor.p5js.org/enickles/sketches/zMlkr-BtI)
+- [Objects of pixel regions](https://editor.p5js.org/enickles/sketches/ug-kuaXAU)
+- [Review alpha](https://editor.p5js.org/enickles/sketches/c1prGZ1R3)
 - [Canvas pixel array](https://editor.p5js.org/enickles/sketches/q3XM4m0Ho)
-- [Image pixel array - change pixel
-  color](https://editor.p5js.org/enickles/sketches/RGih8Ady8)
-- [Pixelated image using pixel array - get pixel
-  color to draw a shape](https://editor.p5js.org/enickles/sketches/3RIc7vnVje)
-- Color
-  - [Color functions](https://editor.p5js.org/enickles/sketches/WqqRmtUVK)
-  - [HSB vs HSL](https://editor.p5js.org/enickles/sketches/Yig1zl6EK)
-  - [Walking color space with HSB and
-    mouseX](https://editor.p5js.org/enickles/sketches/PUNHWLcz7)
-  - [Simple palette
-    generator](https://editor.p5js.org/enickles/sketches/BFv381r6_)
-  - [Computational
-    color](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
-- **Related projects**
+- [Image pixel array - change pixel color](https://editor.p5js.org/enickles/sketches/7HG5T1gsu)
+- [Pixelated image using pixel array - get pixel color to draw a shape](https://editor.p5js.org/enickles/sketches/32OSO6LZ5)
+- [Computational color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+
+</details>
+
+<details>
+
+<summary>Related projects</summary>
+
 - Parts of Whole assignment by
   [Callie](https://callies-page.notion.site/Parts-of-a-whole-18d949c57beb800085efc5d0a8834145),
   [Surya](https://surya.website/a-blog/thershold-based-segmenting-icm-w8), and [Omi](https://editor.p5js.org/omi99/sketches/goECzoEGe)
 - [gämma](https://feralfile.com/explore/series/18-gdw?viewMode=Grid#collectionv) by p1xelfool
 - [Kim Asendorf](https://teh.kim/)
 - [#dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch) by Joiri Minaya
-- [Photomontage](https://www.nytimes.com/interactive/2021/10/06/magazine/sohei-nishino-waves-photographs.html)\* by Sohei
-  Nishino
+- [Photomontage](https://www.nytimes.com/interactive/2021/10/06/magazine/sohei-nishino-waves-photographs.html)* by Sohei
+Nishino
 - [Four Artworks for The Myth of
-  Asian American
-  Identity](https://www.nytimes.com/2021/10/05/magazine/asian-american-identity.html)\* by Kensuke Koike, Photographs by Tommy Kha
+Asian American
+Identity](https://www.nytimes.com/2021/10/05/magazine/asian-american-identity.html)* by Kensuke Koike, Photographs by Tommy Kha
 - [The Constructed Self](https://www.karennavarroph.com/the-constructed-self) by Karen
-  Navarro
+Navarro
 - [The Moment We Meet](https://www.youtube.com/watch?v=AvHYZO3yKD4) by Hsin-Chien
-  Huang
+Huang
 - [Joiners](https://www.google.com/search?q=David+Hockney%E2%80%99s+%E2%80%9CJoiners%E2%80%9D&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyz_m4idPsAhVEMt8KHRFxA_kQ_AUoAXoECA4QAw&biw=1304&bih=938) by David
-  Hockney
+Hockney
 - [Garbage Selfie](https://www.jennyodell.com/garbage.html) by Jenny Odell
 - First 1/3 of [Coding Challenge: Slitscan Time Displacement
-  Effect](https://thecodingtrain.com/challenges/164-slitscan) using the
-  [`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images by Coding Train
+Effect](https://thecodingtrain.com/challenges/164-slitscan) using the
+[`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images by Coding Train 
 - [Interactive Easter Egg using `copy()`](https://www.instagram.com/nahuel.gerth/p/C0tLOBzsKTu/?img_index=2) by Nahuel Gerth
 - [Pushin' Pusheen Pixels Tutorial](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md) by August
-  Luhrs
+Luhrs | [Sketch ported to p5 version 2](https://editor.p5js.org/enickles/sketches/p-d6YIUNp)
 - [2D Water Ripple Coding
-  Challenge](https://thecodingtrain.com/challenges/102-2d-water-ripple) by Coding Train, [p5
-  version](https://editor.p5js.org/enickles/sketches/fQw37M5rs) by Lisa
-  Jamhoury
-- \*Free NYTimes subscription via
-  [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
+Challenge](https://thecodingtrain.com/challenges/102-2d-water-ripple) by Coding Train, [p5
+version](https://editor.p5js.org/enickles/sketches/fQw37M5rs) by Lisa
+Jamhoury
+- *Free NYTimes subscription via
+[NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
 
+</details>
 
 ### Assignment due the night before our next class
 
@@ -583,22 +580,22 @@ What could the code look like?
     - Content: Subject, background, foreground, people, story, mood/feeling,
       symbol/metaphor, style, genre, artist's intention/purpose, meaning -->
 - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
-- **READ**
-- [Working with video](https://creative-coding.decontextualize.com/video/)
-  tutorial by Allison Parrish
-- **WATCH**
-  <!-- - [Coding Train Video 11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
-    on capturing your webcam ~10min -->
-- [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
-  (OPTIONAL) video photo booths, pixel mirrors, painting with pixels, slit-scan video
-- Video with machine learning pose estimation
-  - Technical context: [A visual and intuitive understanding of deep learning from Octavio
+- READ
+  - [Working with video](https://creative-coding.decontextualize.com/video/)
+    tutorial by Allison Parrish
+- WATCH
+  - [Coding Train Video
+    11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+    on capturing your webcam ~10min
+  - Video with machine learning pose estimation
+    - Technical context: [A visual and intuitive understanding of deep learning from Octavio
     Good](https://www.youtube.com/watch?v=Oqm9vsf_hvU) (0:00 - 9:40) ~10min
-  - Coding Train:
-    - [(Introducing) ml5.js 1.0 (using FaceMesh)](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira)
-      - Part 1: Intro by Dan Shiffman ~20min
-      - Part 2: Guest Conductor Patt Vira ~35min (OPTIONAL, uses vectors)
-    - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
-    - [Hand Pose Detection with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/hand-pose) ~16min
-    <!-- - [Hand Pose Detection with ml5.js](https://www.youtube.com/watch?v=vfNHdVbE-l4) ~16min -->
-
+    - Coding Train:
+      - [(Introducing) ml5.js 1.0 (using FaceMesh)](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira)
+        - Part 1: Intro by Dan Shiffman ~20min
+        - Part 2: Guest Conductor Patt Vira ~35min (OPTIONAL, uses vectors)
+      - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
+      - [Hand Pose Detection with ml5.js](https://www.youtube.com/watch?v=vfNHdVbE-l4) ~16min
+  - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
+    on video photo booths, pixel mirrors, painting with pixels, and slit-scan
+    video ~1hr 20min
