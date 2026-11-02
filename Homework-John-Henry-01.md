@@ -570,7 +570,7 @@ What could the code look like?
 
 ### Assignment due the night before our next class
 
-- PRACTICE • [Week 8 Worksheet](https://docs.google.com/document/d/1pnWdGn9MGQtsNhymP0OA_9NrgXmtY4RH6AbpBLmwltY/edit?tab=t.0#heading=h.gjdgxs)
+<!-- - PRACTICE • [Week 8 Worksheet](https://docs.google.com/document/d/1pnWdGn9MGQtsNhymP0OA_9NrgXmtY4RH6AbpBLmwltY/edit?tab=t.0#heading=h.gjdgxs) -->
 - CREATE • PARTS OF A WHOLE
   - Create and/or manipulate an image (or images) using pixel regions and/or
     individual pixels to create an alternative reality than depicted in the
