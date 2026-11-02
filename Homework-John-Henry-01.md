@@ -476,8 +476,8 @@ What could the code look like?
 
 - Image files
   - [Download Cat Image](https://drive.google.com/file/d/1F2ixQU2tzRn9tYiTjnQPFrStkF8kdaJG/view?usp=sharing)
-- Pixel regions
 - Pixel manipulation
+- Pixel regions
 - Objects with images
 
 ### Resources
