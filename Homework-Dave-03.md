@@ -1,3 +1,47 @@
+
+## Week 9 _ ICM 2026 Media
+
+* RESOURCES FROM CLASS:
+   - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
+   - [push() pop()](https://editor.p5js.org/icm4.0/sketches/Ry2caYVmD)
+   - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
+   - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
+   - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD) <-- Using p5 v.1
+   - [Time Delay: Caching video frames](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
+   - [createVideo(): Loading video file](https://editor.p5js.org/icm4.0/sketches/BFgBA8oI4)
+   - [Color Theory Examples](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+   - Rothko's Cat: [p5 v2 code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ) || [p5 v1 code](https://editor.p5js.org/icm4.0/sketches/dGiRlKA72) <-- Use p5 v1 version by duplicating it into your p5 account.
+
+* DO:
+   - Work in pairs. Due next week. Manipulate an image or video **at the pixel level*** to create an alternative reality to the one depicted in the original image. No sound. The image should change over the course of the minute. What is revealed? What is obscured? Use the properties of color to focus our attention. 
+   - Demo your experience in class:
+      - If you use `noise()` or `random()`, use `noiseSeed(0)` and `randomSeed(0)` so you generate the same series of numbers each time you run the sketch.
+      - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
+      - Use the p5 editor's _**fullscreen**_ link to show your project fullscreen. You can access it through the File >> Share menu.
+      - Use `createCanvas(windowWidth, windowHeight);`
+      - Position and size screen elements in relation to the canvas width and height.
+      - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
+      - Look at Rothko's Cat for [v2 code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ) || [v1 code](https://editor.p5js.org/icm4.0/sketches/dGiRlKA72)
+   - Create a blog post documenting your process. Address / include the following:
+      - How did you work together? What did each of you do independently? What did you do together? There should be some of both.
+      - Sit together with your partner and work through each of the [Color Theory](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color) examples. Identify 2-3 things you noticed that might be interesting to explore.
+      - Iterate on your algorithm at least 3 times. Each time, write down what you changed and how it affected the output. Pick one iteration to post below.
+      - Watch your project at least 3 times with a timer. Each time, write down everything you notice along with a timestamp in seconds. 
+      - Compile your iterations + observations on [this spreadsheet](https://docs.google.com/spreadsheets/d/1E28Ouo0sLRHv-xuX1m833IoPS0OQay0r3gqrVm7nZsE/edit?gid=0#gid=0).
+      - Include references to other projects that inspired or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
+
+* READ AND WATCH:
+   * [Sound Videos](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing) Focus on: Loading + Playing, Timing, Jumps + Cues, Amplitude Analysis, Mic Input, Sound Viz | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+      * Beware: loadSound() now works differently in p5 v2.0 using async/await instead of preload() | See [documentation].(https://p5js.org/reference/p5/loadSound/)
+   *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+   * [More sound stuff](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
+
+
 ## Week 8 ICM-2026-MEDIA
 
 ### RESOURCES FROM CLASS 10/28
