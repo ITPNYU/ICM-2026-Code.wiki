@@ -14,7 +14,7 @@
    - [HSB background](https://editor.p5js.org/icm4.0/sketches/HyqN7eujX)  | [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
  
 * DO:
-   - [Complete this worksheet]().
+   - [Complete this worksheet](https://docs.google.com/document/d/14nzLj6Q2QwaSE0__abbFk21lrWUtxYUY/edit).
    - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video to create an alternative to the reality depicted in the source image. We will look at it/watch it for 1 minute, 2 times in class.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
 
