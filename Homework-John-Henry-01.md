@@ -611,6 +611,8 @@ Jamhoury
 
 - [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
 - [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
+- [p5videoKit](https://github.com/molab-itp/p5videoKit)
+- [faceMesh](https://jht9629-nyu.github.io/faceMesh/src/index.html?&group=s1)
 
 #### latest ml5js tutorials
 
