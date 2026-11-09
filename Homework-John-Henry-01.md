@@ -19,12 +19,12 @@
 - [Week 6 • Oct 19 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-6--oct-19--more-repetition-with-classes)
 - [Week 7 • Oct 26 • The DOM: HTML and CSS](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-7--oct-26--the-dom)
 - [Week 8 • Nov 2 • Pixels: Pixels as Data](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-8--nov-2--pixels-pixels-as-data)
-<!-- - [Week 9 • Nov 3 • Video](#week-9--nov-3--video)
-- [Week 10 • Nov 10 • Sound Analysis](#week-10-nov-10--sound-analysis)
-- [Week 11 • Nov 17 • Sound Synthesis](#week-11-nov-17--sound-synthesis)
-- [Week 12 • Nov 24 • Text Data](#week-12-nov-24--text-data)
-- [Week 13 • Dec 1 • prototype presentation](#week-13--dec-1--prototype-presentation)
-- Week 14 • Dec 8 • Final Project Presentation -->
+- [Week 9 • Nov 9 • Video](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-9--nov-9--video)
+<!-- - [Week 10 • Nov 10 • Sound Analysis](#week-10-nov-10--sound-analysis) -->
+<!-- - [Week 11 • Nov 17 • Sound Synthesis](#week-11-nov-17--sound-synthesis) -->
+<!-- - [Week 12 • Nov 24 • Text Data](#week-12-nov-24--text-data) -->
+<!-- - [Week 13 • Dec 1 • prototype presentation](#week-13--dec-1--prototype-presentation) -->
+<!-- - Week 14 • Dec 8 • Final Project Presentation -->
 
 ## About Our Section
 
@@ -602,3 +602,52 @@ Jamhoury
   - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
     on video photo booths, pixel mirrors, painting with pixels, and slit-scan
     video ~1hr 20min
+
+# --
+
+## Week 9 • Nov 9 • Video
+
+### Resources
+
+- [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/01_pixels.md)
+- [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
+
+#### latest ml5js tutorials
+
+- [ml5.js 1.0 and Guest Conductor Patt Vira](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira) ~55min
+  - [FaceMesh (Lips)](https://editor.p5js.org/codingtrain/sketches/LdEmvXdGI)
+- [A Beginner's Guide to Machine Learning in JavaScript with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
+- [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
+- [Hand Pose Detection with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/hand-pose) ~16min
+- [Face Mesh with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/facemesh)
+
+<!-- - [image-classification](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/1-classification/image-classification) ~31min -->
+<!-- - [pose-detection](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~21min -->
+
+#### latest ml5js documentation
+
+- [ml5js.org](https://docs.ml5js.org/#/)
+- [bodypose example](https://docs.ml5js.org/#/reference/bodypose)
+
+### Class Exercise
+
+- composing and re-mixing algorithms
+- DOM Kit
+  - [3.5 DOM Kit slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
+- pixel algorithms
+  - [11.3 The Pixel Array](https://editor.p5js.org/jht9629-nyu/sketches/a0HDzoroq)
+  - [11.4 Brightness Mirror](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)
+  - [11.6 Painting with Pixels](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)
+      <!-- - [103-fire-effect](https://thecodingtrain.com/tracks/pixels/103-fire-effect) -->
+    <!-- - [Other sketches ICM-Week-9-Class](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE) -->
+
+### Assignment due the night before our next class:
+
+- CREATE •
+  - Create and/or manipulate an image or video at the pixel level. Consider using DOM input elements or ml5js to control some parameter in your sketch. Create a blog post documenting your work.
+- Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
+- READ AND WATCH:
+  - [Sound Videos](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing) Focus on: Loading + Playing, Timing, Jumps + Cues, Amplitude Analysis, Mic Input, Sound Viz | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+  - Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+- [Additional sound resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/03_sound.md)
+
