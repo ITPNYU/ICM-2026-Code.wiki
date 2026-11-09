@@ -323,7 +323,7 @@ What could the code look like?
 ### Patterns with Loops
 
 - Resources :
-  - [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2025-Code/blob/master/weeks/04_loops.md)
+  - [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2026-Code/blob/master/weeks/04_loops.md)
   - [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
   - [p5 Tutorial: A Field Guide to Debugging](https://archive.p5js.org/learn/debugging.html)
   - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
@@ -649,5 +649,5 @@ Jamhoury
 - READ AND WATCH:
   - [Sound Videos](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing) Focus on: Loading + Playing, Timing, Jumps + Cues, Amplitude Analysis, Mic Input, Sound Viz | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
   - Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
-- [Additional sound resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/03_sound.md)
+- [Additional sound resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md)
 
