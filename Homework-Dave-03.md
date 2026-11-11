@@ -31,6 +31,7 @@
       - Include references to other projects that inspired or deal with similar ideas as your piece.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
 
+
 * READ AND WATCH:
    * [Sound Videos](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing) Focus on: Loading + Playing, Timing, Jumps + Cues, Amplitude Analysis, Mic Input, Sound Viz | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
       * Beware: loadSound() now works differently in p5 v2.0 using async/await instead of preload() | See [documentation].(https://p5js.org/reference/p5/loadSound/)
