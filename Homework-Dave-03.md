@@ -95,6 +95,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * When we are loading multiple pictures (or potentially video captures) into our applications is there anything we can do to prevent our program from being laggy?
 
 #### Questions ([example questions](Example-Questions))
 - How can I write the logic to delete two colliding objects from an array at the same time?
