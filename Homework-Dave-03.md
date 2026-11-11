@@ -1,6 +1,9 @@
 
 ## Week 9 _ ICM 2026 Media
 
+* CLASS NOTES from Nov 4:
+   - [Dave's Notes](https://colonelpanix.notion.site/ICM-Code-2025-Week-9-Images-v2-Body-Tracking-Module-2631fa2e49d9819291ebdafc7fd98b68?source=copy_link)
+
 * RESOURCES FROM CLASS:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
    - [push() pop()](https://editor.p5js.org/icm4.0/sketches/Ry2caYVmD)
