@@ -31,7 +31,7 @@
       - Include references to other projects that inspired or deal with similar ideas as your piece.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/02_pixels.md)
 
-#### ASK
+* ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    * When we are loading multiple pictures (or potentially video captures) into our applications is there anything we can do to prevent our program from being laggy?
 
