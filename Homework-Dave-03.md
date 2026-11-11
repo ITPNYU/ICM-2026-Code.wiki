@@ -54,6 +54,7 @@
    * Pia -- [Blog Pia and Liang](https://app.notion.com/p/Week-8-Pixels-and-group-work-and-sushi-4112f384fa4c80e6badde9d3df3cecc4?source=copy_link), [Sushi](https://editor.p5js.org/PiaCha/full/ALap22dJ1)
    * Madina and Riya -- [ITP Class Wall Pixilation Sketch](https://editor.p5js.org/madina_nyu/sketches/dHwYLt0E8)
    * Brooklyn,Jin and Alex -- [blog](https://app.notion.com/p/Week-9-3dc65c570df680d5ab62c6e529a05aa5?source=copy_link)
+   * Mason & Yuhang -- [Pixel Group Work](https://app.notion.com/p/Week-10-414d91e0118a800bac61f5c77f51655b?source=copy_link)
 
 
 
