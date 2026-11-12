@@ -17,6 +17,12 @@
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1v0RjoJMxdsUWmlM9kkWXg617Xu-QJLjF/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true).
    - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1ZHbl285I_O6GarTE64-YD_8sU9qDac08?usp=sharing).
+   - Team up with one of your classmates. I would like you to split the task of creating a sketch:
+       - One of you should create an audio visualization (using either Amplitude or FFT)
+       - One of you should create approximately 2 minutes of audio. (Either using Samples or Oscillators). Note that if you use Samples, it should involve more than just playing a single sound. Use some effects or play/control multiple sounds.
+       - Together, put the sketch together and write a blog post about the process. Not only describe the part you make, but describe what was involved to combine both of your contributions into one sketch? (For instance, did you think about coding it a certain way so it was easy to combine? what was involved?)
+
+   
 
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s) (00:26 to 01:14 ~48min)
