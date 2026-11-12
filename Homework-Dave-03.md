@@ -42,7 +42,7 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 #### Homework Links
-* Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+* Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 
 
 ## Week 9 _ ICM 2026 Media
