@@ -1,7 +1,36 @@
 ## Week 10
-
 * CLASS NOTES from Nov 11:
+
   - [Dave's Notes](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-4151fa2e49d98058ab62e0cd32ed6178?pvs=74)
+
+* ADDITIONAL RESOURCES:
+   - [Dave's p5sound.com site] (https://www.p5sound.com)
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
+   - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
+   - [loadSound()](https://editor.p5js.org/icm4.0/sketches/ihHM4sthU)
+   - [Mic p5.FFT() p5v1.0](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG) | [Mic Amp p5v2.0](https://editor.p5js.org/icm4.0/sketches/6XCqY2UbS)
+   - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+   - [Oscillator Melodies: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
+
+* DO:
+   - [Complete this worksheet]().
+   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1ZHbl285I_O6GarTE64-YD_8sU9qDac08?usp=sharing).
+
+* READ AND WATCH:
+   * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s) (00:26 to 01:14 ~48min)
+      * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
+      * [Pitch, rhythm and timbre.](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1940s)
+      * [Is rhythm different across cultures?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2335s)
+      * [Comparing musical predictions across cultures](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2700s)
+      * [Bobby McFerrin demonstrates the power of the pentatonic](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3534s)
+      * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
+   * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
+   * Short videos and articles:
+      * [Why repeating words sound like music to your brain](https://en.wikipedia.org/wiki/Speech-to-song_illusion) | [Listen to sound recording.](https://drive.google.com/file/d/1XXrvO38nHJ6qS3ZyDd-pt0eNIw9Rjapk/view?usp=sharing) 
+      * [The Brain Injury that made Edward Freytag a Musical Genius](https://www.nytimes.com/interactive/2026/11/02/magazine/brain-injury-music-perfect-pitch-edward-freytag.html?unlocked_article_code=1.NlE.4fCD.5BHirmO13W1a&smid=url-share) | [Amadeus Dictation Scene with Animated Score](https://www.youtube.com/watch?v=dJ0AkP_BFhs)
+   * If you're unfamiliar with solfege: [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * If you're unfamiliar with noise(): [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
 
 ## Week 9 _ ICM 2026 Media
 
