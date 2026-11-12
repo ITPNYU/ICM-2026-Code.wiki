@@ -5,6 +5,8 @@
 
 * ADDITIONAL RESOURCES:
    - Dave's p5sound.com site [Understand up to Sample Playback](https://p5sound.com/files-playback/index.html)
+   - Dave's p5sound.com site [Amplitude Analysis](https://p5sound.com/analysis-amplitude/index.html) and [FFT Analysis](https://p5sound.com/analysis-amplitude/index.html)
+   - Dave's p5sound.com site [Oscillators and Noise](https://p5sound.com/synth-oscillators/index.html) and [Envelopes](https://p5sound.com/synth-envelopes/index.html)
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
    - [loadSound()](https://editor.p5js.org/icm4.0/sketches/ihHM4sthU)
