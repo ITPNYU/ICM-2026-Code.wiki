@@ -39,6 +39,9 @@
    * If you're unfamiliar with solfege: [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
    * If you're unfamiliar with noise(): [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
 
+#### ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
 #### Homework Links
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 
