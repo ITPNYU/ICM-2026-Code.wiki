@@ -40,6 +40,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * When we are loading multiple pictures (or potentially video captures) into our applications is there anything we can do to prevent our program from being laggy?
 
 #### Homework Links
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
