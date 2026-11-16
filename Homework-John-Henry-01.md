@@ -709,5 +709,7 @@ Jamhoury
     - [Sound: Analysis](https://github.com/ITPNYU/ICM-2026-Media/blob/main/weeks/03_sound.md)
     - [Sound: Synthesis](https://github.com/ITPNYU/ICM-2026-Media/blob/main/weeks/04_sound.md)
   - Create an audio experience using the sound library. Create a blog post documenting your work. For next week be prepared to show and discuss your progress.
+  - consider first creating a dashboard to explore some aspect of sound analysis/synthesis you find interesting
+  - then apply sound effects to a prior sketch/sample code
 - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
 
