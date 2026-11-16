@@ -20,7 +20,7 @@
 - [Week 7 • Oct 26 • The DOM: HTML and CSS](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-7--oct-26--the-dom)
 - [Week 8 • Nov 2 • Pixels: Pixels as Data](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-8--nov-2--pixels-pixels-as-data)
 - [Week 9 • Nov 9 • Video](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-9--nov-9--video)
-- [Week 10 • Nov 16 • Sound Analysis](#https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#eek-10-nov-16--sound-analysis)
+- [Week 10 • Nov 16 • Sound Analysis](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#eek-10-nov-16--sound-analysis)
 <!-- - [Week 11 • Nov 17 • Sound Synthesis](#week-11-nov-17--sound-synthesis) -->
 <!-- - [Week 12 • Nov 24 • Text Data](#week-12-nov-24--text-data) -->
 <!-- - [Week 13 • Dec 1 • prototype presentation](#week-13--dec-1--prototype-presentation) -->
