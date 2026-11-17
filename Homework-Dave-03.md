@@ -44,7 +44,7 @@
 
 #### Homework Links
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-* Pia and Liang -- [Blog],[No name for now](https://editor.p5js.org/Liang_hahaha/full/NsMOdOyJm)
+* Pia and Liang -- [Blog](https://app.notion.com/p/Sound-407db2bf01c0804ea089d8dabdcb9a3a?source=copy_link),[No name for now](https://editor.p5js.org/Liang_hahaha/full/NsMOdOyJm)
 
 
 ## Week 9 _ ICM 2026 Media
