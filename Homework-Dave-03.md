@@ -46,6 +46,7 @@
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 * Pia and Liang -- [Blog](https://app.notion.com/p/Sound-407db2bf01c0804ea089d8dabdcb9a3a?source=copy_link),[No name for now](https://editor.p5js.org/Liang_hahaha/full/NsMOdOyJm)
 * Shelia -- [Blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [Audio Project](https://editor.p5js.org/Shelia/sketches/NPvlWrqgC)
+* Kaisheng Cheng -- [Week 10 Blog](https://app.notion.com/p/Week-10-Blog-41b633737af6809f9d70ea58ae42b55b), [visualizer](https://editor.p5js.org/hbfs666/sketches/oJuL74j7C)
 
 
 
