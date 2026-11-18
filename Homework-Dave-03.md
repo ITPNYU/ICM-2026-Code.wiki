@@ -49,7 +49,7 @@
 * Kaisheng Cheng -- [Week 10 Blog](https://app.notion.com/p/Week-10-Blog-41b633737af6809f9d70ea58ae42b55b), [visualizer](https://editor.p5js.org/hbfs666/sketches/uMSQrKWGh), [ver2](https://editor.p5js.org/hbfs666/sketches/oJuL74j7C)
 * Brooklyn,Jin,Alex -- [Week 10 Blog](https://app.notion.com/p/Week-10-3dc65c570df680c5a391ee38f3f40754?source=copy_link)
 * Riya -- [Light Tunel](https://editor.p5js.org/RiyaLalchandani/sketches/mNw6Y7_2J) [Week 10 Blog](https://app.notion.com/p/ICM-week-9-Understanding-Sound-41a0edd9c84580f4bc4ad4ae41947dc8?source=copy_link)
-* Your Names -- [Remix](https://editor.p5js.org/Masonli1203/sketches/i4bvLvb10), [Week 10 Blog](https://app.notion.com/p/Week-10-41cd91e0118a804cbb84c8ba6dcdc3a5?source=copy_link)
+* Mason & Yuhang -- [Remix](https://editor.p5js.org/Masonli1203/sketches/i4bvLvb10), [Week 10 Blog](https://app.notion.com/p/Week-10-41cd91e0118a804cbb84c8ba6dcdc3a5?source=copy_link)
 
 
 
