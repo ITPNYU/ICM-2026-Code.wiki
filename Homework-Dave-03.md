@@ -46,7 +46,7 @@
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 * Pia and Liang -- [Blog](https://app.notion.com/p/Sound-407db2bf01c0804ea089d8dabdcb9a3a?source=copy_link),[No name for now](https://editor.p5js.org/Liang_hahaha/full/NsMOdOyJm)
 * Shelia -- [Blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [Audio Project](https://editor.p5js.org/Shelia/sketches/NPvlWrqgC)
-* Kaisheng Cheng -- [Week 10 Blog](https://app.notion.com/p/Week-10-Blog-41b633737af6809f9d70ea58ae42b55b), [visualizer](https://editor.p5js.org/hbfs666/sketches/oJuL74j7C), [ver2](https://editor.p5js.org/hbfs666/sketches/uMSQrKWGh)
+* Kaisheng Cheng -- [Week 10 Blog](https://app.notion.com/p/Week-10-Blog-41b633737af6809f9d70ea58ae42b55b), [visualizer](https://editor.p5js.org/hbfs666/sketches/uMSQrKWGh), [ver2](https://editor.p5js.org/hbfs666/sketches/oJuL74j7C)
 * Brooklyn,Jin,Alex -- [Week 10 Blog](https://app.notion.com/p/Week-10-3dc65c570df680c5a391ee38f3f40754?source=copy_link)
 * Riya -- [Light Tunel](https://editor.p5js.org/RiyaLalchandani/sketches/mNw6Y7_2J) [Week 10 Blog](https://app.notion.com/p/ICM-week-9-Understanding-Sound-41a0edd9c84580f4bc4ad4ae41947dc8?source=copy_link)
 
