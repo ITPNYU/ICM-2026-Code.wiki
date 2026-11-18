@@ -1,4 +1,9 @@
 ## Week 10
+* CLASS NOTES from Nov 18:
+
+- [Dave's Notes](https://colonelpanix.notion.site/ICM-2026-Game-Objects-41c1fa2e49d980e6b845f139d3ee8fe1?source=copy_link)
+
+## Week 10
 * CLASS NOTES from Nov 11:
 
   - [Dave's Notes](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-4151fa2e49d98058ab62e0cd32ed6178?pvs=74)
