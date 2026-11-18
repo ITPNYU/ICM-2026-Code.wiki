@@ -55,6 +55,7 @@
 * Brooklyn,Jin,Alex -- [Week 10 Blog](https://app.notion.com/p/Week-10-3dc65c570df680c5a391ee38f3f40754?source=copy_link)
 * Riya -- [Light Tunel](https://editor.p5js.org/RiyaLalchandani/sketches/mNw6Y7_2J) [Week 10 Blog](https://app.notion.com/p/ICM-week-9-Understanding-Sound-41a0edd9c84580f4bc4ad4ae41947dc8?source=copy_link)
 * Mason & Yuhang -- [Remix](https://editor.p5js.org/Masonli1203/sketches/i4bvLvb10), [Week 10 Blog](https://app.notion.com/p/Week-10-41cd91e0118a804cbb84c8ba6dcdc3a5?source=copy_link)
+* Hailey -- [Mandala + Sound Generator](https://editor.p5js.org/hp3062/sketches/J0RumBzQB), [Blog](https://app.notion.com/p/Week-10-41c397d761ad8011a2ced24b9e665548?source=copy_link)
 
 
 
