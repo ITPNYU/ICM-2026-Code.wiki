@@ -110,7 +110,7 @@
    * Madina and Riya -- [ITP Class Wall Pixilation Sketch](https://editor.p5js.org/madina_nyu/sketches/dHwYLt0E8)
    * Brooklyn,Jin and Alex -- [blog](https://app.notion.com/p/Week-9-3dc65c570df680d5ab62c6e529a05aa5?source=copy_link)
    * Mason & Yuhang -- [Pixel Group Work](https://app.notion.com/p/Week-10-414d91e0118a800bac61f5c77f51655b?source=copy_link)
-   * Hailey -- [Mandala Generator](https://app.notion.com/p/Week-9-41c397d761ad80ec9d8bc2a3d865f9f4?source=copy_link)
+   * Hailey -- [Mandala Generator](https://editor.p5js.org/hp3062/sketches/AxN2NqChL),[Blog](https://app.notion.com/p/Week-9-41c397d761ad80ec9d8bc2a3d865f9f4?source=copy_link)
 
 
 
@@ -245,7 +245,7 @@
    * KaiSheng Cheng -- [Catch me if you can (updated ver.)](https://editor.p5js.org/kc5049/sketches/nmbqzzCh4)
   * Liang -- [Crochet Clean up](https://editor.p5js.org/Liang_hahaha/sketches/A1REROj6W)
    * Madina -- [Carpet](https://editor.p5js.org/madina_nyu/sketches/RW4wY_t7H)
-   * Hailey -- [Love is scattering](https://editor.p5js.org/hp3062/sketches/4Tl9_pNfw) (https://app.notion.com/p/Week-6-Midterm-41c397d761ad80428dcddfc4febbf60c?source=copy_link)
+   * Hailey -- [Love is scattering](https://editor.p5js.org/hp3062/sketches/4Tl9_pNfw),[Blog](https://app.notion.com/p/Week-6-Midterm-41c397d761ad80428dcddfc4febbf60c?source=copy_link)
  * Brooklyn -- [Balloon](https://app.notion.com/p/Week-6-3dc65c570df68080b0a8e1d8eb73d662?source=copy_link)
 ***
 
