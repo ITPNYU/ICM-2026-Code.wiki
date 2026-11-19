@@ -3,6 +3,7 @@
   - [Dave's Notes](https://colonelpanix.notion.site/ICM-2026-Game-Objects-41c1fa2e49d980e6b845f139d3ee8fe1?source=copy_link)
 
 * ADDITIONAL RESOURCES:
+  - Watch: [So you want to make games?](https://www.youtube.com/watch?v=yYYtBFSxoCg)
   - Review the following sections of GameObjects web site
     - [Game Objects](https://gameobjects.org/docs/game-objects.html)
     - [Movement](https://gameobjects.org/docs/movement.html)
