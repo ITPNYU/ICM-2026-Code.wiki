@@ -4,7 +4,7 @@
 
 * ADDITIONAL RESOURCES:
   - Watch: [So you want to make games?](https://www.youtube.com/watch?v=yYYtBFSxoCg)
-  - Review the following sections of GameObjects web site. (I realize there is a lot here, I would suggest that you skim over everything to see what is available to you, then start the homework problems, then work on the game sketch)
+  - Review the following sections of GameObjects web site. (I realize there is a lot here, I would suggest that you skim over everything to see what is available to you, then start the homework problems, then work on the game sketch. Come back to the areas in the documentation that you need in order to complete your game sketch)
     - [Game Objects](https://gameobjects.org/docs/game-objects.html)
     - [Movement](https://gameobjects.org/docs/movement.html)
     - [Physics](https://gameobjects.org/docs/physics.html)
