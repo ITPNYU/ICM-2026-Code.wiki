@@ -20,6 +20,11 @@
 
 * DO:
   - [Complete this Worksheet](https://docs.google.com/document/d/1nQeYQKYCurngAUOUwfeVAhEnFDhKDMTS/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+  - Create a small game (or game scene), interactive artwork or sound sculpture using the GameObjects library. Note that this does not need to be a complete game, in fact it doesn't need to be a game at all, but it should make use of many of the GameObjects features such as images/sounds, motion, interactivity, physics and collisions. Feel free to work together with a classmate. Next week we will have a show-and-tell where the class will take 25 minutes playing each others games.
+
+
+#### Homework Links
+* Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 
 
 ## Week 10
@@ -44,6 +49,7 @@
        - One of you should create an audio visualization (using either Amplitude or FFT)
        - One of you should create approximately 2 minutes of audio. (Either using Samples or Oscillators). Note that if you use Samples, it should involve more than just playing a single sound. Use some effects or play/control multiple sounds.
        - Together, put the sketch together and write a blog post about the process. Not only describe the part you make, but describe what was involved to combine both of your contributions into one sketch? (For instance, did you think about coding it a certain way so it was easy to combine? what was involved?)
+
 
    
 
