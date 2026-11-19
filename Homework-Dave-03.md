@@ -1,10 +1,16 @@
 ## Week 11
 * CLASS NOTES from Nov 18:
+  - [Dave's Notes](https://colonelpanix.notion.site/ICM-2026-Game-Objects-41c1fa2e49d980e6b845f139d3ee8fe1?source=copy_link)
 
-- [Dave's Notes](https://colonelpanix.notion.site/ICM-2026-Game-Objects-41c1fa2e49d980e6b845f139d3ee8fe1?source=copy_link)
+* ADDITIONAL RESOURCES:
+  - Review the following sections of GameObjects web site
+    - [Game Objects](https://gameobjects.org/docs/game-objects.html)
+    - [Movement](https://gameobjects.org/docs/movement.html)
+    - [Physics](https://gameobjects.org/docs/physics.html)
+    - [Collisions and Overlaps](https://gameobjects.org/docs/collisions.html)
 
-* Do:
-- [Complete this Worksheet](https://docs.google.com/document/d/1nQeYQKYCurngAUOUwfeVAhEnFDhKDMTS/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+* DO:
+  - [Complete this Worksheet](https://docs.google.com/document/d/1nQeYQKYCurngAUOUwfeVAhEnFDhKDMTS/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
 
 
 ## Week 10
