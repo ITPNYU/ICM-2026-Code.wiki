@@ -7,7 +7,11 @@
     - [Game Objects](https://gameobjects.org/docs/game-objects.html)
     - [Movement](https://gameobjects.org/docs/movement.html)
     - [Physics](https://gameobjects.org/docs/physics.html)
+    - [Groups of GameObjects](https://gameobjects.org/docs/groups.html)
     - [Collisions and Overlaps](https://gameobjects.org/docs/collisions.html)
+    - [Player Input and Camera](https://gameobjects.org/docs/input-camera.html)
+    - [Managing your Game](https://gameobjects.org/docs/levels-score.html)
+
 
 * DO:
   - [Complete this Worksheet](https://docs.google.com/document/d/1nQeYQKYCurngAUOUwfeVAhEnFDhKDMTS/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
