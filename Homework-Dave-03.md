@@ -25,7 +25,7 @@
 
 #### Homework Links
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-* Mason -- [Title of Blog Post](Link to Blog Post), [NaiLong Run](https://editor.p5js.org/Masonli1203/full/GShgb6u6f)
+* Mason -- [Blog](https://app.notion.com/p/Week-11-420d91e0118a808f8d99d35462bbd083?source=copy_link), [NaiLong Run](https://editor.p5js.org/Masonli1203/full/GShgb6u6f)
 
 
 
