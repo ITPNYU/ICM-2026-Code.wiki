@@ -21,7 +21,7 @@
 - [Week 8 • Nov 2 • Pixels: Pixels as Data](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-8--nov-2--pixels-pixels-as-data)
 - [Week 9 • Nov 9 • Video](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-9--nov-9--video)
 - [Week 10 • Nov 16 • Sound Analysis](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-10-nov-16--sound-analysis)
-<!-- - [Week 11 • Nov 17 • Sound Synthesis](#week-11-nov-17--sound-synthesis) -->
+- [Week 11 • Nov 23 • Sound Synthesis](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-11-nov-23--sound-synthesis)
 <!-- - [Week 12 • Nov 24 • Text Data](#week-12-nov-24--text-data) -->
 <!-- - [Week 13 • Dec 1 • prototype presentation](#week-13--dec-1--prototype-presentation) -->
 <!-- - Week 14 • Dec 8 • Final Project Presentation -->
@@ -711,5 +711,93 @@ Jamhoury
   - Create an audio experience using the sound library. Create a blog post documenting your work. For next week be prepared to show and discuss your progress.
   - consider first creating a dashboard to explore some aspect of sound analysis/synthesis you find interesting
   - then apply sound effects to a prior sketch/sample code
+- Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
+
+# --
+
+## Week 11 • Nov 23 • Sound Synthesis
+
+### Sound Synthesis Resources:
+
+- [thecodingtrain.com sound-synthesis](https://thecodingtrain.com/tracks/sound/sound/6-sound-synthesis)
+- [Week 11 Sound: Synthesis - syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/04_sound.md)
+- [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/yKaB3Zfsm)
+- [p5 sound reference](https://p5js.org/reference/#/libraries/p5.sound)
+
+### Other Sound Synthesis Resources
+
+from Ellen p5 demos:
+- Making notes:
+  - `yourSoundFile.rate()`, note ratios
+    - [Pitch Slider](https://editor.p5js.org/enickles/sketches/kV3sPUMaX)
+    - [Note Ratios Columns](https://editor.p5js.org/enickles/sketches/CD6EdHq3X)
+  - p5.Oscillator, note frequencies
+    - [Sine Wave Oscillator](https://editor.p5js.org/enickles/sketches/UTtSFolwq)
+    - [Different Wave Types](https://editor.p5js.org/enickles/sketches/PDdR3nCMo)
+    - [Note Frequencies Columns](https://editor.p5js.org/enickles/sketches/6jh-N5RXY)
+  - p5.Oscillator, note ratios
+    - [Melody using Random](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+    - [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe)
+    - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+- Sound effects:
+  - p5.Envelope (ADSR)
+    - [With Oscillator](https://editor.p5js.org/enickles/sketches/Y7f8nKr_l)
+    - [With Sample](https://editor.p5js.org/enickles/sketches/naDH3d9hS)
+  - p5 effects
+    - [p5.Delay](https://editor.p5js.org/enickles/sketches/9ZPgG_lr5)
+    - [p5.Reverb](https://editor.p5js.org/enickles/sketches/O3BmSl6Zm)
+    - [p5.Distortion](https://editor.p5js.org/enickles/sketches/KHcDAExYk)
+    - [p5.Filter](https://editor.p5js.org/enickles/sketches/5uGLo3DSS)
+- Timing and patterns:
+  - frameCount and Modulo
+    - [MIDI Sequencer](https://editor.p5js.org/enickles/sketches/Z3tuXo9uB)
+    - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+    - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+    - [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV)
+  - p5.SoundLoop
+    - [Random Sample Sequencer](https://editor.p5js.org/enickles/sketches/FODaYyGa9)
+    - [Polyrhythm Sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
+- Other examples:
+  - [Record and Loop](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
+  - [Granular Synthesis](https://editor.p5js.org/enickles/sketches/PoH3QwsI_)
+  - [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk))
+
+### Possible inspiration:
+
+- [jazz.computer](http://jazz.computer/)
+- [Plink by DinahMoe](http://dinahmoelabs.com/_plink/)
+- [Writing Music in Light](https://interlude.hk/writing-music-light/)
+- [Music Eclipticalis by Brian Foo](https://eclipticalis.brianfoo.com/)
+- [Listen to Wikipedia by Hatnote, Stephen LaPorte, and Mahmoud Hashemi](http://listen.hatnote.com/)
+- [Troupe-like in p5.js by Cassie Tarakajian](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl) based on [Trope app by Brian Eno and Peter Chilvers](https://generativemusic.com/trope.html)
+- [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments)
+<!-- - [Symphonies of the Planets by Joohyun Park](https://www.parkjoohyun.com/symphonies-of-the-planets) -->
+- PoseNet-related
+  - [Code Music by Tero Parviainen](https://codepen.io/teropa/full/QxLrMp)
+  - [Semi-Conductor](https://semiconductor.withgoogle.com/)
+  - [Body Synth](https://experiments.withgoogle.com/body-synth)
+
+#### fourier-transform
+
+- [Coding Challenge 130.2: Drawing with Fourier Transform and Epicycles](https://editor.p5js.org/codingtrain/sketches/jawHqwfda)
+- [drawing-with-fourier-transform-and-epicycles](https://thecodingtrain.com/challenges/130-drawing-with-fourier-transform-and-epicycles)
+- [p5moLibrary FourierPoints](https://molab-itp.github.io/p5moLibrary/src/demo/FourierPoints/?v=119)
+  - [source](https://github.com/molab-itp/p5moLibrary/tree/main/src/demo/FourierPoints)
+
+### example sketches
+
+- https://editor.p5js.org/jht1493/sketches/QWKytZi9v
+  - play 3 scales and graph amplitude using layers
+- https://editor.p5js.org/jht1493/sketches/IFght-gvV
+  - Play a series of notes and graph FFT
+- https://editor.p5js.org/jht1493/sketches/S47diDJcd
+  - keyPressed 1QAZ FFT
+
+### Assignment due the night before our next class:
+
+- CREATE/EXPLORE
+  - Consult the Sound: Synthesis - syllabus resources
+  - Complete your audio experience using the sound library started last week.
+    - Create a blog post documenting your work.
 - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
 
