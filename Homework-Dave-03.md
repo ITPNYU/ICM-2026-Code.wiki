@@ -26,7 +26,7 @@
 #### Homework Links
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 * Mason -- [Blog](https://app.notion.com/p/Week-11-420d91e0118a808f8d99d35462bbd083?source=copy_link), [NaiLong Run](https://editor.p5js.org/Masonli1203/full/GShgb6u6f)
-* Kaisheng Cheng [Week 11 Blog](https://app.notion.com/p/Week-11-Blog-421633737af6806ab584da8fd5f80172), [Deadly Rhythm](https://editor.p5js.org/hbfs666/sketches/VWPGett-v)
+* Kaisheng Cheng [Week 11 Blog](https://app.notion.com/p/Week-11-Blog-421633737af6806ab584da8fd5f80172), [Deadly Rhythm](https://editor.p5js.org/hbfs666/sketches/VWPGett-v), [lower fps ver.](https://editor.p5js.org/hbfs666/sketches/tD8pnDRnA)
 
 
 
