@@ -753,7 +753,7 @@ from Ellen p5 demos:
     - [MIDI Sequencer](https://editor.p5js.org/enickles/sketches/Z3tuXo9uB)
     - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
     - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
-    - [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV)
+    <!-- - [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV) -->
   - p5.SoundLoop
     - [Random Sample Sequencer](https://editor.p5js.org/enickles/sketches/FODaYyGa9)
     - [Polyrhythm Sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
@@ -771,7 +771,6 @@ from Ellen p5 demos:
 - [Listen to Wikipedia by Hatnote, Stephen LaPorte, and Mahmoud Hashemi](http://listen.hatnote.com/)
 - [Troupe-like in p5.js by Cassie Tarakajian](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl) based on [Trope app by Brian Eno and Peter Chilvers](https://generativemusic.com/trope.html)
 - [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments)
-<!-- - [Symphonies of the Planets by Joohyun Park](https://www.parkjoohyun.com/symphonies-of-the-planets) -->
 - PoseNet-related
   - [Code Music by Tero Parviainen](https://codepen.io/teropa/full/QxLrMp)
   - [Semi-Conductor](https://semiconductor.withgoogle.com/)
