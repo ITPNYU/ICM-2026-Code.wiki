@@ -726,7 +726,7 @@ Jamhoury
 
 ### Other Sound Synthesis Resources
 
-from Ellen p5 demos:
+- from Ellen p5 demos:
 - Making notes:
   - `yourSoundFile.rate()`, note ratios
     - [Pitch Slider](https://editor.p5js.org/enickles/sketches/kV3sPUMaX)
@@ -772,8 +772,8 @@ from Ellen p5 demos:
 - [Troupe-like in p5.js by Cassie Tarakajian](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl) based on [Trope app by Brian Eno and Peter Chilvers](https://generativemusic.com/trope.html)
 - [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments)
 - PoseNet-related
-  - [Code Music by Tero Parviainen](https://codepen.io/teropa/full/QxLrMp)
-  - [Semi-Conductor](https://semiconductor.withgoogle.com/)
+  <!-- - [Code Music by Tero Parviainen](https://codepen.io/teropa/full/QxLrMp) -->
+  <!-- - [Semi-Conductor](https://semiconductor.withgoogle.com/) -->
   - [Body Synth](https://experiments.withgoogle.com/body-synth)
 
 #### fourier-transform
