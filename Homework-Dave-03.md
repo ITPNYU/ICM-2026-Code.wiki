@@ -27,7 +27,7 @@
 * Your Names -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 * Mason -- [Blog](https://app.notion.com/p/Week-11-420d91e0118a808f8d99d35462bbd083?source=copy_link), [NaiLong Run](https://editor.p5js.org/Masonli1203/full/GShgb6u6f)
 * Kaisheng Cheng [Week 11 Blog](https://app.notion.com/p/Week-11-Blog-421633737af6806ab584da8fd5f80172), [Deadly Rhythm](https://editor.p5js.org/hbfs666/sketches/VWPGett-v) [lower fps ver.](https://editor.p5js.org/hbfs666/sketches/tD8pnDRnA)
-* Alex -- [Week 11 Blog](https://chisel-notebook-1aa.notion.site/Week-11-Blog-42295f6db73280dc9168c1ba383903fe?source=copy_link), [Shooting love]([Peter-shooting-love by rootallroot -p5.js Web Editor](https://editor.p5js.org/rootallroot/sketches/sZUpD4g1W)); [Human Tennis](https://editor.p5js.org/rootallroot/full/w5XKoWp02)
+* Alex -- [Week 11 Blog](https://chisel-notebook-1aa.notion.site/Week-11-Blog-42295f6db73280dc9168c1ba383903fe?source=copy_link), [Shooting love](https://editor.p5js.org/rootallroot/sketches/sZUpD4g1W); [Human Tennis](https://editor.p5js.org/rootallroot/full/w5XKoWp02)
 
 
 
