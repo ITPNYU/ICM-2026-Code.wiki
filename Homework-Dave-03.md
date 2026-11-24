@@ -29,6 +29,7 @@
 * Kaisheng Cheng [Week 11 Blog](https://app.notion.com/p/Week-11-Blog-421633737af6806ab584da8fd5f80172), [Deadly Rhythm](https://editor.p5js.org/hbfs666/sketches/VWPGett-v) [lower fps ver.](https://editor.p5js.org/hbfs666/sketches/tD8pnDRnA)
 * Alex -- [Week 11 Blog](https://chisel-notebook-1aa.notion.site/Week-11-Blog-42295f6db73280dc9168c1ba383903fe?source=copy_link), [Shooting love](https://editor.p5js.org/rootallroot/sketches/sZUpD4g1W); [Human Tennis](https://editor.p5js.org/rootallroot/full/w5XKoWp02)
 * Shelia -- [Week 11 Blog](https://app.notion.com/p/Intro-to-Comp-Media_-Shelia-3d69fe6e8cc580058984d2e01ab576eb?v=3d89fe6e8cc580e1be53000c6f1b8894&source=copy_link), [Christmas tree](https://editor.p5js.org/Shelia/sketches/GELI0gdAF)
+* Jin -- [Week 11 Blog](), [Treats time] (https://editor.p5js.org/sevensevencoffee/sketches/ixpVjNWb2)
 
 
 
