@@ -68,6 +68,7 @@
 * Pia -- [Ball Way](https://editor.p5js.org/PiaCha/full/_SzsaBJ3P), [Shooting Game](https://editor.p5js.org/PiaCha/full/_SzsaBJ3P)
 * Hailey -- [Thread of Melody](https://editor.p5js.org/hp3062/sketches/uhi7dsfJu)
 * brooklyn -- [Week 11 Blog](https://app.notion.com/p/Week-11-3dc65c570df680508c7dd709b3b4ddd9?source=copy_link), [Catch the stars](https://editor.p5js.org/Zihuanyang/sketches/cbVnUSJ6Y)
+* kai --[blocks...](https://editor.p5js.org/kc6538/sketches/2x89xILVH)
 
 
 ## Week 10
