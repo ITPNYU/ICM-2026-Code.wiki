@@ -32,6 +32,7 @@
 * Jin -- [Week 11 Blog](https://docs.google.com/document/d/1twog23jdigGzTwynCXNILr8yfvN5rkgsbr0efHI_puc/edit?tab=t.0), [Treats time](https://editor.p5js.org/sevensevencoffee/sketches/ixpVjNWb2)
 * Liang -- [BigBigJuice](https://editor.p5js.org/Liang_hahaha/sketches/VzqKBviAf)
 * Pia -- [Ball Way](https://editor.p5js.org/PiaCha/full/_SzsaBJ3P), [Shooting Game](https://editor.p5js.org/PiaCha/full/_SzsaBJ3P)
+* Hailey -- [Thread of Melody](https://editor.p5js.org/hp3062/sketches/uhi7dsfJu)
 
 
 
