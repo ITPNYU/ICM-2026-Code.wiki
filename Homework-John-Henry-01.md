@@ -24,8 +24,8 @@
 - [Week 11 • Nov 23 • Sound Synthesis](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-11-nov-23--sound-synthesis)
 - [Week 12 • Nov 30 • Text Data](#week-12-nov-24--text-data)
 - Week 13 • Dec 7 • prototype presentation
-<!-- - [Week 13 • Dec 7 • prototype presentation](#week-13--dec-7--prototype-presentation) -->
 - Week 14 • Dec 14 • Final Project Presentation
+<!-- - [Week 13 • Dec 7 • prototype presentation](#week-13--dec-7--prototype-presentation) -->
 <!-- - [Week 14 • Dec 14 • Final Project Presentation]() -->
 
 ## About Our Section
