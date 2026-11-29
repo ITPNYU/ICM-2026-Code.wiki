@@ -817,10 +817,6 @@ Jamhoury
 
 ### Resources:
 
-### Syllabus Examples:
-
-from Ellen (mostly).
-
 #### Text
 
 - [Text Syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md)
@@ -829,13 +825,14 @@ from Ellen (mostly).
 
 <summary>More Text Resources</summary>
 
+from Ellen (mostly)
+
   - [text points perlin noise](https://editor.p5js.org/jht9629-nyu/sketches/ayJgJmo1h)
   - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
   - [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
   - [Random story starters](https://editor.p5js.org/enickles/sketches/Y3GIzQA1e)
   - [Draw with lines from a poem](https://editor.p5js.org/enickles/sketches/PdtF99FVE)
   - [Book word and keyword count](https://editor.p5js.org/enickles/sketches/RwPOY9R2F)
-  <!-- - Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/) -->
   - Alllison Parrish's [Interactive Type Examples](http://comptypo.decontextualize.com/public/interactive-demos.html)
   - Generative Design [P.3. Type Examples](http://www.generative-gestaltung.de/2/)
 - Font resources
@@ -862,6 +859,8 @@ from Ellen (mostly).
 <details>
 
 <summary>More Data & APIs Resources</summary>
+
+from Ellen (mostly)
 
 - p5 examples
   - [loadJSON covid-19](https://editor.p5js.org/jht1493/sketches/JG-Wh7SQz)
@@ -918,3 +917,4 @@ from Ellen (mostly).
 - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project.
 - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
 
+  <!-- - Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/) -->
