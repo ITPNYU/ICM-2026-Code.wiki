@@ -817,16 +817,18 @@ Jamhoury
 
 ### Resources:
 
-- [Text Syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md)
-- [Data Syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/06_data.md)
-
 ### Syllabus Examples:
 
 from Ellen (mostly).
 
 #### Text
 
-- p5 examples
+- [Text Syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md)
+
+<details>
+
+<summary>Resources</summary>
+
   - [text points perlin noise](https://editor.p5js.org/jht9629-nyu/sketches/ayJgJmo1h)
   - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
   - [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
@@ -851,9 +853,16 @@ from Ellen (mostly).
   - [Writing with the Machine with Robin Sloan](https://vimeo.com/232545219)
   - [Google Experiments AI + Writing Collection](https://experiments.withgoogle.com/collection/aiwriting)
 
+</details>
+
 #### Data & APIs
 
 - [Data Syllabus resources](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/06_data.md)
+
+<details>
+
+<summary>Resources</summary>
+
 - p5 examples
   - [loadJSON covid-19](https://editor.p5js.org/jht1493/sketches/JG-Wh7SQz)
   - [loadJSON covid19 graph](https://editor.p5js.org/jht1493/sketches/1ZajWH3S8)
@@ -889,6 +898,8 @@ from Ellen (mostly).
   - [Heartmonic (heart+harmonic)](https://www.thelisapark.com/work/heartmonic) and [Eunoia (Version 2)](https://www.thelisapark.com/work/eunoia2) by [Lisa Park](https://www.thelisapark.com/)
   - [Engaging the Data Science Community with Met Open Access API](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-computer-learning)
   <!-- - [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/) -->
+
+</details>
 
 ### Final Project Assignment
 
