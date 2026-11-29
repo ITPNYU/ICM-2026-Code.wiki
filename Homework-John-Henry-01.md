@@ -827,7 +827,7 @@ from Ellen (mostly).
 
 <details>
 
-<summary>Resources</summary>
+<summary>Text Resources</summary>
 
   - [text points perlin noise](https://editor.p5js.org/jht9629-nyu/sketches/ayJgJmo1h)
   - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
@@ -861,7 +861,7 @@ from Ellen (mostly).
 
 <details>
 
-<summary>Resources</summary>
+<summary>Data & APIs Resources</summary>
 
 - p5 examples
   - [loadJSON covid-19](https://editor.p5js.org/jht1493/sketches/JG-Wh7SQz)
