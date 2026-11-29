@@ -867,7 +867,8 @@ from Ellen (mostly).
   - [Coding Train Intro to Data and APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
 - Data sources
   - You!
-  - [Static Corpora](https://github.com/dariusk/corpora/tree/master/data)
+  - [Static Corpora](https://github.com/dariusk/corpora)
+    - [data](https://github.com/dariusk/corpora/tree/master/data)
   - [Public APIs](https://github.com/public-apis/public-apis)
   <!-- - [Data is Plural](https://tinyletter.com/data-is-plural/archive) -->
 - Related projects
