@@ -22,7 +22,7 @@
 - [Week 9 • Nov 9 • Video](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-9--nov-9--video)
 - [Week 10 • Nov 16 • Sound Analysis](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-10-nov-16--sound-analysis)
 - [Week 11 • Nov 23 • Sound Synthesis](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-11-nov-23--sound-synthesis)
-- [Week 12 • Nov 30 • Text Data](#week-12-nov-24--text-data)
+- [Week 12 • Nov 30 • Text Data](https://github.com/ITPNYU/ICM-2026-Code/wiki/Homework-John-Henry-01#week-12-nov-30--text-data)
 - Week 13 • Dec 7 • prototype presentation
 - Week 14 • Dec 14 • Final Project Presentation
 <!-- - [Week 13 • Dec 7 • prototype presentation](#week-13--dec-7--prototype-presentation) -->
