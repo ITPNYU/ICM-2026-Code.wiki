@@ -916,5 +916,4 @@ from Ellen (mostly)
 - Begin your final project, submit work in progress for review in next class.
 - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project.
 - Submit your assignment on [our homework form](https://forms.gle/w3gvkGhtxdb3g6N66).
-
-  <!-- - Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/) -->
+<!-- - Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/) -->
