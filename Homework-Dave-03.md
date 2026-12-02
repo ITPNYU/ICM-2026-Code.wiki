@@ -1,3 +1,8 @@
+## Week 13
+
+* RESOURCES FROM CLASS:
+   - [Class Notes](https://app.notion.com/p/colonelpanix/Teachable-Machines-Dec-2-42a1fa2e49d98012894ffdf5440fd7d9)
+
 ## Week 12
 
 * RESOURCES FROM CLASS:
