@@ -6,6 +6,7 @@
 ## Week 12
 
 * RESOURCES FROM CLASS:
+   - [Class Notes](https://app.notion.com/p/colonelpanix/ICM-Media-Week-12-Working-with-Text-2631fa2e49d981eeb5caf94559aed810)
    - [Text](https://github.com/ITPNYU/ICM-2026-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regex101.com/substitution)
